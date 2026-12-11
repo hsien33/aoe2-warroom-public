@@ -220,3 +220,31 @@
 .civ-overview-grid .civilization-card:not(.is-expanded) .civ-open-hint{margin-top:auto}
 .civ-overview-grid .civilization-card .civ-heading{min-height:52px}
 @media(max-width:600px){.civ-overview-grid{grid-auto-rows:minmax(170px,auto)}.civ-overview-grid .civilization-card:not(.is-expanded) .civ-trigger{min-height:170px}.civ-overview-grid .civilization-card .civ-heading{min-height:45px}}
+
+/* Civilization index: legible single-line names and correctly matched unique-unit portraits. */
+.civ-overview-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,242px),1fr));gap:15px;grid-auto-rows:minmax(218px,auto)}
+.civ-overview-grid .civilization-card .civ-trigger{min-height:218px;padding:16px;gap:10px}
+.civ-overview-grid .civilization-card .civ-heading{display:flex;align-items:center;flex-wrap:nowrap;gap:11px;min-height:58px;min-width:0}
+.civ-overview-grid .civ-heading>div{min-width:0;flex:1}
+.civ-overview-grid .civ-heading h2{min-width:0;font-size:1.04rem;line-height:1.3;letter-spacing:-.025em}
+.civ-overview-grid .civ-heading .entry-name-zh{display:block;white-space:nowrap;word-break:keep-all;overflow:visible;font-size:1.12rem}
+.civ-overview-grid .civ-heading .entry-name-en{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.8rem}
+.civ-overview-grid .civ-heading img{width:52px;height:52px;flex:0 0 52px}
+.civ-overview-grid .civilization-card:not(.is-expanded) .civ-unit-brief{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-height:75px}
+.civ-unit-label{color:#b4cbbd;font-size:.78rem}
+.civ-unique-unit{display:flex;align-items:center;gap:9px;max-width:100%;color:#e0ebe3;font-weight:650;font-size:.86rem;line-height:1.4}
+.civ-unique-unit img{height:30px;width:30px;object-fit:contain;border-radius:5px;background:#102017;flex:0 0 30px}
+.civ-unique-unit span{min-width:0;overflow-wrap:anywhere}
+.civ-unit-none{font-size:.8rem;color:#aec5b7}
+.civ-overview-grid .civilization-card:not(.is-expanded) .civ-open-hint{margin-top:auto}
+@media(max-width:600px){
+ .civ-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;grid-auto-rows:minmax(204px,auto)}
+ .civ-overview-grid .civilization-card .civ-trigger{min-height:204px;padding:10px;gap:7px}
+ .civ-overview-grid .civ-heading img{width:36px;height:36px;flex-basis:36px}
+ .civ-overview-grid .civilization-card .civ-heading{gap:6px;min-height:42px}
+ .civ-overview-grid .civ-heading .entry-name-zh{font-size:clamp(.79rem,3.5vw,.96rem);letter-spacing:-.04em}
+ .civ-overview-grid .civ-heading .entry-name-en{font-size:.7rem}
+ .civ-unique-unit{font-size:.76rem;gap:5px}
+ .civ-unique-unit img{width:26px;height:26px;flex-basis:26px}
+ .civ-overview-grid .civilization-card:not(.is-expanded) .civ-unit-brief{min-height:80px}
+}

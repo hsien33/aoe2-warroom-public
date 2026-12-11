@@ -353,8 +353,17 @@ trigger.type='button';trigger.setAttribute('aria-expanded','false');
 trigger.setAttribute('aria-label','展開 '+labelZh+' / '+labelEn+' 文明介紹');
 heading.classList.add('civ-heading');trigger.append(heading);
 const hint=el('span',item.type||'文明','civ-brief');
-const unitNames=(item.unique_units||[]).map(x=>String(x).split(' (')[0].split(String.fromCharCode(10))[0]).filter(Boolean);
-const unitSummary=el('span',unitNames.length?'特殊兵種：'+unitNames.join('、'):'查看文明資訊','civ-unit-brief');
+const unitSummary=el('div',undefined,'civ-unit-brief');
+const unitLabel=el('span','特殊兵種','civ-unit-label');unitSummary.append(unitLabel);
+if(item.unique_unit_icons?.length){
+ for(const unit of item.unique_unit_icons.slice(0,4)){
+  const chip=el('span',undefined,'civ-unique-unit');
+  const img=image(unit.image,unit.name);if(img)chip.append(img);
+  chip.append(el('span',unit.name));unitSummary.append(chip);
+ }
+}else{
+ unitSummary.append(el('span',(item.unique_units?.length?'查看特殊兵種':'此文明無專屬兵種'),'civ-unit-none'));
+}
 const affordance=el('span','查看詳細資訊 ＋','civ-open-hint');
 trigger.append(hint,unitSummary,affordance);
 const full=el('div',undefined,'civ-full');full.hidden=true;
