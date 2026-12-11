@@ -1,0 +1,3804 @@
+{
+  "scope": "100 distinct ranked land unit production practice scenarios; not professional build orders",
+  "source": "local economy_catalog.json verified game tech tree + unit costs/training time",
+  "limitations": "Baseline models, no full civilization cost discounts; every scenario uses 100% building uptime by default.",
+  "count": 100,
+  "scenarios": [
+    {
+      "id": "u83",
+      "unit": 83,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 2,
+      "building": 109,
+      "buildingName": "城鎮中心",
+      "unitName": "村民",
+      "unitEn": "Villager",
+      "lines": [
+        {
+          "id": 83,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜村民：2 座城鎮中心持續生村民",
+      "startupCost": {
+        "w": 275,
+        "s": 100,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 240.0,
+        "wpm": 82.3,
+        "gpm": 0.0,
+        "farmers": 11,
+        "lumberjacks": 5,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x2"
+    },
+    {
+      "id": "u4",
+      "unit": 4,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 2,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "弓兵",
+      "unitEn": "Archer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 4,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜弓兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 135.4,
+        "gpm": 169.7,
+        "farmers": 6,
+        "lumberjacks": 7,
+        "goldMiners": 8,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=feudal&all=1&upgrades=1&l=83x1%2C4x2"
+    },
+    {
+      "id": "u24",
+      "unit": 24,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 3,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "弩兵",
+      "unitEn": "Crossbowman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 24,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜弩兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 163.4,
+        "gpm": 220.0,
+        "farmers": 6,
+        "lumberjacks": 9,
+        "goldMiners": 10,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C24x2"
+    },
+    {
+      "id": "u7",
+      "unit": 7,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 2,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "矛兵",
+      "unitEn": "Skirmisher",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 7,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜矛兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 235.4,
+        "wpm": 242.2,
+        "gpm": 0.0,
+        "farmers": 11,
+        "lumberjacks": 13,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x1%2C7x2"
+    },
+    {
+      "id": "u6",
+      "unit": 6,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 3,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "精銳矛兵",
+      "unitEn": "Elite Skirmisher",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 6,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜精銳矛兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 256.4,
+        "wpm": 278.8,
+        "gpm": 0.0,
+        "farmers": 12,
+        "lumberjacks": 14,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C6x2"
+    },
+    {
+      "id": "u93",
+      "unit": 93,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 2,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "長槍兵",
+      "unitEn": "Spearman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 93,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜長槍兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 310.9,
+        "wpm": 243.0,
+        "gpm": 0.0,
+        "farmers": 15,
+        "lumberjacks": 13,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x1%2C93x2"
+    },
+    {
+      "id": "u358",
+      "unit": 358,
+      "civ": "44",
+      "civSlug": "armenians",
+      "civName": "亞美尼亞人",
+      "age": 2,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "重裝長槍兵",
+      "unitEn": "Pikeman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 358,
+          "count": 2
+        }
+      ],
+      "description": "亞美尼亞人｜重裝長槍兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 310.9,
+        "wpm": 243.0,
+        "gpm": 0.0,
+        "farmers": 15,
+        "lumberjacks": 13,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=armenians&age=feudal&all=1&upgrades=1&l=83x1%2C358x2"
+    },
+    {
+      "id": "u359",
+      "unit": 359,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 4,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "戟兵",
+      "unitEn": "Halberdier",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 359,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜戟兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 349.1,
+        "wpm": 283.3,
+        "gpm": 0.0,
+        "farmers": 16,
+        "lumberjacks": 15,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C359x2"
+    },
+    {
+      "id": "u74",
+      "unit": 74,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 2,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "民兵",
+      "unitEn": "Militia",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 74,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜民兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 462.9,
+        "wpm": 158.7,
+        "gpm": 137.1,
+        "farmers": 22,
+        "lumberjacks": 8,
+        "goldMiners": 7,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=feudal&all=1&upgrades=1&l=83x1%2C74x2"
+    },
+    {
+      "id": "u75",
+      "unit": 75,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 2,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "裝甲步兵",
+      "unitEn": "Man-at-Arms",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 75,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜裝甲步兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 462.9,
+        "wpm": 158.7,
+        "gpm": 137.1,
+        "farmers": 22,
+        "lumberjacks": 8,
+        "goldMiners": 7,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=feudal&all=1&upgrades=1&l=83x1%2C75x2"
+    },
+    {
+      "id": "u77",
+      "unit": 77,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 3,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "長劍兵",
+      "unitEn": "Long Swordsman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 77,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜長劍兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 462.9,
+        "wpm": 158.7,
+        "gpm": 137.1,
+        "farmers": 22,
+        "lumberjacks": 8,
+        "goldMiners": 7,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C77x2"
+    },
+    {
+      "id": "u473",
+      "unit": 473,
+      "civ": "44",
+      "civSlug": "armenians",
+      "civName": "亞美尼亞人",
+      "age": 3,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "雙手劍兵",
+      "unitEn": "Two-Handed Swordsman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 473,
+          "count": 2
+        }
+      ],
+      "description": "亞美尼亞人｜雙手劍兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 405.7,
+        "wpm": 139.1,
+        "gpm": 114.3,
+        "farmers": 19,
+        "lumberjacks": 7,
+        "goldMiners": 6,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=armenians&age=castle&all=1&upgrades=1&l=83x1%2C473x2"
+    },
+    {
+      "id": "u567",
+      "unit": 567,
+      "civ": "44",
+      "civSlug": "armenians",
+      "civName": "亞美尼亞人",
+      "age": 3,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "劍兵勇士",
+      "unitEn": "Champion",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 567,
+          "count": 2
+        }
+      ],
+      "description": "亞美尼亞人｜劍兵勇士：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 405.7,
+        "wpm": 139.1,
+        "gpm": 114.3,
+        "farmers": 19,
+        "lumberjacks": 7,
+        "goldMiners": 6,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=armenians&age=castle&all=1&upgrades=1&l=83x1%2C567x2"
+    },
+    {
+      "id": "u448",
+      "unit": 448,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 2,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "偵察騎兵",
+      "unitEn": "Scout Cavalry",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 448,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜偵察騎兵：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 440.0,
+        "wpm": 150.9,
+        "gpm": 0.0,
+        "farmers": 20,
+        "lumberjacks": 8,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x1%2C448x2"
+    },
+    {
+      "id": "u546",
+      "unit": 546,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 3,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "輕騎兵",
+      "unitEn": "Light Cavalry",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 546,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜輕騎兵：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 440.0,
+        "wpm": 150.9,
+        "gpm": 0.0,
+        "farmers": 20,
+        "lumberjacks": 8,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C546x2"
+    },
+    {
+      "id": "u441",
+      "unit": 441,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 4,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "匈牙利輕騎兵",
+      "unitEn": "Hussar",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 441,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜匈牙利輕騎兵：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 440.0,
+        "wpm": 150.9,
+        "gpm": 0.0,
+        "farmers": 20,
+        "lumberjacks": 8,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C441x2"
+    },
+    {
+      "id": "u38",
+      "unit": 38,
+      "civ": "2",
+      "civSlug": "franks",
+      "civName": "法蘭克人",
+      "age": 3,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "騎士",
+      "unitEn": "Knight",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 38,
+          "count": 2
+        }
+      ],
+      "description": "法蘭克人｜騎士：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 360.0,
+        "wpm": 123.4,
+        "gpm": 300.0,
+        "farmers": 17,
+        "lumberjacks": 7,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=castle&all=1&upgrades=1&l=83x1%2C38x2"
+    },
+    {
+      "id": "u283",
+      "unit": 283,
+      "civ": "36",
+      "civSlug": "burgundians",
+      "civName": "勃根地人",
+      "age": 3,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "重裝騎士",
+      "unitEn": "Cavalier",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 283,
+          "count": 2
+        }
+      ],
+      "description": "勃根地人｜重裝騎士：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 360.0,
+        "wpm": 123.4,
+        "gpm": 300.0,
+        "farmers": 17,
+        "lumberjacks": 7,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=burgundians&age=castle&all=1&upgrades=1&l=83x1%2C283x2"
+    },
+    {
+      "id": "u569",
+      "unit": 569,
+      "civ": "2",
+      "civSlug": "franks",
+      "civName": "法蘭克人",
+      "age": 4,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "遊俠",
+      "unitEn": "Paladin",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 569,
+          "count": 2
+        }
+      ],
+      "description": "法蘭克人｜遊俠：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 360.0,
+        "wpm": 123.4,
+        "gpm": 300.0,
+        "farmers": 17,
+        "lumberjacks": 7,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=imperial&all=1&upgrades=1&l=83x1%2C569x2"
+    },
+    {
+      "id": "u39",
+      "unit": 39,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 3,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "馬騎弓兵",
+      "unitEn": "Cavalry Archer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 39,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜馬騎弓兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 170.9,
+        "gpm": 194.6,
+        "farmers": 6,
+        "lumberjacks": 9,
+        "goldMiners": 9,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C39x2"
+    },
+    {
+      "id": "u474",
+      "unit": 474,
+      "civ": "53",
+      "civSlug": "khitans",
+      "civName": "契丹人",
+      "age": 3,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "重裝馬騎弓兵",
+      "unitEn": "Heavy Cavalry Archer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 474,
+          "count": 2
+        }
+      ],
+      "description": "契丹人｜重裝馬騎弓兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 201.1,
+        "gpm": 240.0,
+        "farmers": 6,
+        "lumberjacks": 11,
+        "goldMiners": 11,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=khitans&age=castle&all=1&upgrades=1&l=83x1%2C474x2"
+    },
+    {
+      "id": "u492",
+      "unit": 492,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 4,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "強弩兵",
+      "unitEn": "Arbalester",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 492,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜強弩兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 163.4,
+        "gpm": 220.0,
+        "farmers": 6,
+        "lumberjacks": 9,
+        "goldMiners": 10,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C492x2"
+    },
+    {
+      "id": "u5",
+      "unit": 5,
+      "civ": "39",
+      "civSlug": "bohemians",
+      "civName": "波希米亞人",
+      "age": 3,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "火槍兵",
+      "unitEn": "Hand Cannoneer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 5,
+          "count": 2
+        }
+      ],
+      "description": "波希米亞人｜火槍兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 278.8,
+        "wpm": 95.6,
+        "gpm": 176.5,
+        "farmers": 13,
+        "lumberjacks": 5,
+        "goldMiners": 9,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=bohemians&age=castle&all=1&upgrades=1&l=83x1%2C5x2"
+    },
+    {
+      "id": "u329",
+      "unit": 329,
+      "civ": "7",
+      "civSlug": "byzantines",
+      "civName": "拜占庭人",
+      "age": 3,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "駱駝騎兵",
+      "unitEn": "Camel Rider",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 329,
+          "count": 2
+        }
+      ],
+      "description": "拜占庭人｜駱駝騎兵：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 420.0,
+        "wpm": 144.0,
+        "gpm": 327.3,
+        "farmers": 20,
+        "lumberjacks": 8,
+        "goldMiners": 15,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=castle&all=1&upgrades=1&l=83x1%2C329x2"
+    },
+    {
+      "id": "u330",
+      "unit": 330,
+      "civ": "7",
+      "civSlug": "byzantines",
+      "civName": "拜占庭人",
+      "age": 4,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "重裝駱駝騎兵",
+      "unitEn": "Heavy Camel Rider",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 330,
+          "count": 2
+        }
+      ],
+      "description": "拜占庭人｜重裝駱駝騎兵：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 420.0,
+        "wpm": 144.0,
+        "gpm": 327.3,
+        "farmers": 20,
+        "lumberjacks": 8,
+        "goldMiners": 15,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=imperial&all=1&upgrades=1&l=83x1%2C330x2"
+    },
+    {
+      "id": "u331",
+      "unit": 331,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "巨型投石機",
+      "unitEn": "Trebuchet",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 331,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜巨型投石機：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 521.1,
+        "gpm": 480.0,
+        "farmers": 6,
+        "lumberjacks": 27,
+        "goldMiners": 22,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C331x2"
+    },
+    {
+      "id": "u1258",
+      "unit": 1258,
+      "civ": "13",
+      "civSlug": "celts",
+      "civName": "塞爾特人",
+      "age": 3,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "輕型衝撞車",
+      "unitEn": "Battering Ram",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1258,
+          "count": 2
+        }
+      ],
+      "description": "塞爾特人｜輕型衝撞車：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 681.1,
+        "gpm": 300.0,
+        "farmers": 6,
+        "lumberjacks": 35,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C1258x2"
+    },
+    {
+      "id": "u422",
+      "unit": 422,
+      "civ": "34",
+      "civSlug": "cumans",
+      "civName": "庫曼人",
+      "age": 3,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "裝甲衝撞車",
+      "unitEn": "Capped Ram",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 422,
+          "count": 2
+        }
+      ],
+      "description": "庫曼人｜裝甲衝撞車：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 574.5,
+        "gpm": 250.0,
+        "farmers": 6,
+        "lumberjacks": 29,
+        "goldMiners": 12,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=cumans&age=castle&all=1&upgrades=1&l=83x1%2C422x2"
+    },
+    {
+      "id": "u548",
+      "unit": 548,
+      "civ": "6",
+      "civSlug": "chinese",
+      "civName": "中國人",
+      "age": 4,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "重型衝撞車",
+      "unitEn": "Siege Ram",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 548,
+          "count": 2
+        }
+      ],
+      "description": "中國人｜重型衝撞車：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 574.5,
+        "gpm": 250.0,
+        "farmers": 6,
+        "lumberjacks": 29,
+        "goldMiners": 12,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C548x2"
+    },
+    {
+      "id": "u280",
+      "unit": 280,
+      "civ": "13",
+      "civSlug": "celts",
+      "civName": "塞爾特人",
+      "age": 3,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "輕型投石車",
+      "unitEn": "Mangonel",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 280,
+          "count": 2
+        }
+      ],
+      "description": "塞爾特人｜輕型投石車：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 542.0,
+        "gpm": 422.6,
+        "farmers": 6,
+        "lumberjacks": 28,
+        "goldMiners": 20,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C280x2"
+    },
+    {
+      "id": "u550",
+      "unit": 550,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 4,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "中型投石車",
+      "unitEn": "Onager",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 550,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜中型投石車：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 458.5,
+        "gpm": 352.2,
+        "farmers": 6,
+        "lumberjacks": 23,
+        "goldMiners": 17,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C550x2"
+    },
+    {
+      "id": "u588",
+      "unit": 588,
+      "civ": "4",
+      "civSlug": "teutons",
+      "civName": "條頓人",
+      "age": 4,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "重型投石車",
+      "unitEn": "Siege Onager",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 588,
+          "count": 2
+        }
+      ],
+      "description": "條頓人｜重型投石車：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 442.1,
+        "gpm": 352.2,
+        "farmers": 6,
+        "lumberjacks": 23,
+        "goldMiners": 17,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=teutons&age=imperial&all=1&upgrades=1&l=83x1%2C588x2"
+    },
+    {
+      "id": "u279",
+      "unit": 279,
+      "civ": "13",
+      "civSlug": "celts",
+      "civName": "塞爾特人",
+      "age": 3,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "弩砲",
+      "unitEn": "Scorpion",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 279,
+          "count": 2
+        }
+      ],
+      "description": "塞爾特人｜弩砲：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 401.1,
+        "gpm": 360.0,
+        "farmers": 6,
+        "lumberjacks": 21,
+        "goldMiners": 17,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C279x2"
+    },
+    {
+      "id": "u542",
+      "unit": 542,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 4,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "重型弩砲",
+      "unitEn": "Heavy Scorpion",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 542,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜重型弩砲：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 341.1,
+        "gpm": 300.0,
+        "farmers": 6,
+        "lumberjacks": 18,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C542x2"
+    },
+    {
+      "id": "u1944",
+      "unit": 1944,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 3,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "黑光 騎",
+      "unitEn": "Hei Guang Cavalry",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1944,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜黑光 騎：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 398.6,
+        "wpm": 136.7,
+        "gpm": 278.6,
+        "farmers": 19,
+        "lumberjacks": 7,
+        "goldMiners": 13,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C1944x2"
+    },
+    {
+      "id": "u1949",
+      "unit": 1949,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "虎賁 騎",
+      "unitEn": "Tiger Cavalry",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1949,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜虎賁 騎：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 520.0,
+        "wpm": 178.3,
+        "gpm": 533.3,
+        "farmers": 24,
+        "lumberjacks": 9,
+        "goldMiners": 25,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C1949x2"
+    },
+    {
+      "id": "u1952",
+      "unit": 1952,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 3,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "鮮卑 劫掠者",
+      "unitEn": "Xianbei Raider",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1952,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜鮮卑 劫掠者：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 310.1,
+        "gpm": 144.8,
+        "farmers": 6,
+        "lumberjacks": 16,
+        "goldMiners": 7,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C1952x2"
+    },
+    {
+      "id": "u1942",
+      "unit": 1942,
+      "civ": "51",
+      "civSlug": "wei",
+      "civName": "魏國",
+      "age": 4,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "牽引 投石機",
+      "unitEn": "Traction Trebuchet",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1942,
+          "count": 2
+        }
+      ],
+      "description": "魏國｜牽引 投石機：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 341.1,
+        "gpm": 360.0,
+        "farmers": 6,
+        "lumberjacks": 18,
+        "goldMiners": 17,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=imperial&all=1&upgrades=1&l=83x1%2C1942x2"
+    },
+    {
+      "id": "u8",
+      "unit": 8,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "長弓兵",
+      "unitEn": "Longbowman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 8,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜長弓兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 274.5,
+        "gpm": 266.7,
+        "farmers": 6,
+        "lumberjacks": 14,
+        "goldMiners": 13,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C8x2"
+    },
+    {
+      "id": "u41",
+      "unit": 41,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "哥德衛隊",
+      "unitEn": "Huskarl",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 41,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜哥德衛隊：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 812.3,
+        "wpm": 278.5,
+        "gpm": 323.1,
+        "farmers": 37,
+        "lumberjacks": 14,
+        "goldMiners": 15,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C41x2"
+    },
+    {
+      "id": "u759",
+      "unit": 759,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 3,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "哥德衛隊",
+      "unitEn": "Huskarl",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 759,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜哥德衛隊：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 950.8,
+        "wpm": 326.0,
+        "gpm": 387.7,
+        "farmers": 44,
+        "lumberjacks": 17,
+        "goldMiners": 18,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C759x2"
+    },
+    {
+      "id": "u25",
+      "unit": 25,
+      "civ": "4",
+      "civSlug": "teutons",
+      "civName": "條頓人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "條頓騎士",
+      "unitEn": "Teutonic Knight",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 25,
+          "count": 2
+        }
+      ],
+      "description": "條頓人｜條頓騎士：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 970.0,
+        "wpm": 199.5,
+        "gpm": 300.0,
+        "farmers": 45,
+        "lumberjacks": 10,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=teutons&age=castle&all=1&upgrades=1&l=83x1%2C25x2"
+    },
+    {
+      "id": "u73",
+      "unit": 73,
+      "civ": "6",
+      "civSlug": "chinese",
+      "civName": "中國人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "連弩兵",
+      "unitEn": "Chu Ko Nu",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 73,
+          "count": 2
+        }
+      ],
+      "description": "中國人｜連弩兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 341.1,
+        "gpm": 262.5,
+        "farmers": 6,
+        "lumberjacks": 18,
+        "goldMiners": 12,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=castle&all=1&upgrades=1&l=83x1%2C73x2"
+    },
+    {
+      "id": "u11",
+      "unit": 11,
+      "civ": "12",
+      "civSlug": "mongols",
+      "civName": "蒙古人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "蒙古突騎",
+      "unitEn": "Mangudai",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 11,
+          "count": 2
+        }
+      ],
+      "description": "蒙古人｜蒙古突騎：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 295.0,
+        "gpm": 300.0,
+        "farmers": 6,
+        "lumberjacks": 15,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mongols&age=castle&all=1&upgrades=1&l=83x1%2C11x2"
+    },
+    {
+      "id": "u232",
+      "unit": 232,
+      "civ": "13",
+      "civSlug": "celts",
+      "civName": "塞爾特人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "菘藍武士",
+      "unitEn": "Woad Raider",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 232,
+          "count": 2
+        }
+      ],
+      "description": "塞爾特人｜菘藍武士：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 960.0,
+        "wpm": 329.1,
+        "gpm": 300.0,
+        "farmers": 44,
+        "lumberjacks": 17,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C232x2"
+    },
+    {
+      "id": "u771",
+      "unit": 771,
+      "civ": "14",
+      "civSlug": "spanish",
+      "civName": "西班牙人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "西班牙征服者",
+      "unitEn": "Conquistador",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 771,
+          "count": 2
+        }
+      ],
+      "description": "西班牙人｜西班牙征服者：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 466.2,
+        "wpm": 159.8,
+        "gpm": 276.9,
+        "farmers": 22,
+        "lumberjacks": 8,
+        "goldMiners": 13,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=spanish&age=castle&all=1&upgrades=1&l=83x1%2C771x2"
+    },
+    {
+      "id": "u692",
+      "unit": 692,
+      "civ": "11",
+      "civSlug": "vikings",
+      "civName": "維京人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "狂戰士",
+      "unitEn": "Berserk",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 692,
+          "count": 2
+        }
+      ],
+      "description": "維京人｜狂戰士：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 677.1,
+        "wpm": 232.2,
+        "gpm": 171.4,
+        "farmers": 31,
+        "lumberjacks": 12,
+        "goldMiners": 8,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=vikings&age=castle&all=1&upgrades=1&l=83x1%2C692x2"
+    },
+    {
+      "id": "u239",
+      "unit": 239,
+      "civ": "8",
+      "civSlug": "persians",
+      "civName": "波斯人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "戰象",
+      "unitEn": "War Elephant",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 239,
+          "count": 2
+        }
+      ],
+      "description": "波斯人｜戰象：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 954.0,
+        "wpm": 327.1,
+        "gpm": 408.0,
+        "farmers": 44,
+        "lumberjacks": 17,
+        "goldMiners": 19,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=persians&age=castle&all=1&upgrades=1&l=83x1%2C239x2"
+    },
+    {
+      "id": "u282",
+      "unit": 282,
+      "civ": "9",
+      "civSlug": "saracens",
+      "civName": "薩拉森人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "阿拉伯奴隸兵",
+      "unitEn": "Mameluke",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 282,
+          "count": 2
+        }
+      ],
+      "description": "薩拉森人｜阿拉伯奴隸兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 407.0,
+        "wpm": 139.5,
+        "gpm": 443.5,
+        "farmers": 19,
+        "lumberjacks": 7,
+        "goldMiners": 21,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=saracens&age=castle&all=1&upgrades=1&l=83x1%2C282x2"
+    },
+    {
+      "id": "u46",
+      "unit": 46,
+      "civ": "10",
+      "civSlug": "turks",
+      "civName": "土耳其人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "土耳其火槍兵",
+      "unitEn": "Janissary",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 46,
+          "count": 2
+        }
+      ],
+      "description": "土耳其人｜土耳其火槍兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 462.9,
+        "wpm": 158.7,
+        "gpm": 314.3,
+        "farmers": 22,
+        "lumberjacks": 8,
+        "goldMiners": 15,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=turks&age=castle&all=1&upgrades=1&l=83x1%2C46x2"
+    },
+    {
+      "id": "u763",
+      "unit": 763,
+      "civ": "16",
+      "civSlug": "mayans",
+      "civName": "Maya",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "羽毛箭射手",
+      "unitEn": "Plumed Archer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 763,
+          "count": 2
+        }
+      ],
+      "description": "Maya｜羽毛箭射手：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 453.6,
+        "gpm": 412.5,
+        "farmers": 6,
+        "lumberjacks": 23,
+        "goldMiners": 19,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mayans&age=castle&all=1&upgrades=1&l=83x1%2C763x2"
+    },
+    {
+      "id": "u725",
+      "unit": 725,
+      "civ": "15",
+      "civSlug": "aztecs",
+      "civName": "阿茲特克人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "豹勇士",
+      "unitEn": "Jaguar Warrior",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 725,
+          "count": 2
+        }
+      ],
+      "description": "阿茲特克人｜豹勇士：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 720.0,
+        "wpm": 246.9,
+        "gpm": 300.0,
+        "farmers": 33,
+        "lumberjacks": 13,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=aztecs&age=castle&all=1&upgrades=1&l=83x1%2C725x2"
+    },
+    {
+      "id": "u886",
+      "unit": 886,
+      "civ": "17",
+      "civSlug": "huns",
+      "civName": "匈人",
+      "age": 3,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "答剌罕騎兵",
+      "unitEn": "Tarkan",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 886,
+          "count": 2
+        }
+      ],
+      "description": "匈人｜答剌罕騎兵：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 737.1,
+        "wpm": 252.7,
+        "gpm": 617.1,
+        "farmers": 34,
+        "lumberjacks": 13,
+        "goldMiners": 29,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=huns&age=castle&all=1&upgrades=1&l=83x1%2C886x2"
+    },
+    {
+      "id": "u827",
+      "unit": 827,
+      "civ": "18",
+      "civSlug": "koreans",
+      "civName": "朝鮮人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "馬戰車",
+      "unitEn": "War Wagon",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 827,
+          "count": 2
+        }
+      ],
+      "description": "朝鮮人｜馬戰車：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 1184.0,
+        "gpm": 342.9,
+        "farmers": 6,
+        "lumberjacks": 60,
+        "goldMiners": 16,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=koreans&age=castle&all=1&upgrades=1&l=83x1%2C827x2"
+    },
+    {
+      "id": "u1132",
+      "unit": 1132,
+      "civ": "28",
+      "civSlug": "khmer",
+      "civName": "高棉人",
+      "age": 3,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "矛象伕",
+      "unitEn": "Battle Elephant",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1132,
+          "count": 2
+        }
+      ],
+      "description": "高棉人｜矛象伕：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 620.0,
+        "wpm": 212.6,
+        "gpm": 350.0,
+        "farmers": 29,
+        "lumberjacks": 11,
+        "goldMiners": 16,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=khmer&age=castle&all=1&upgrades=1&l=83x1%2C1132x2"
+    },
+    {
+      "id": "u1370",
+      "unit": 1370,
+      "civ": "12",
+      "civSlug": "mongols",
+      "civName": "蒙古人",
+      "age": 3,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "草原騎兵",
+      "unitEn": "Steppe Lancer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1370,
+          "count": 2
+        }
+      ],
+      "description": "蒙古人｜草原騎兵：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 470.0,
+        "wpm": 161.1,
+        "gpm": 200.0,
+        "farmers": 22,
+        "lumberjacks": 9,
+        "goldMiners": 10,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mongols&age=castle&all=1&upgrades=1&l=83x1%2C1370x2"
+    },
+    {
+      "id": "u751",
+      "unit": 751,
+      "civ": "15",
+      "civSlug": "aztecs",
+      "civName": "阿茲特克人",
+      "age": 2,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "鷹斥候",
+      "unitEn": "Eagle Scout",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 751,
+          "count": 2
+        }
+      ],
+      "description": "阿茲特克人｜鷹斥候：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 172.2,
+        "wpm": 59.0,
+        "gpm": 130.4,
+        "farmers": 8,
+        "lumberjacks": 3,
+        "goldMiners": 6,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=aztecs&age=feudal&all=1&upgrades=1&l=83x1%2C751x2"
+    },
+    {
+      "id": "u753",
+      "unit": 753,
+      "civ": "15",
+      "civSlug": "aztecs",
+      "civName": "阿茲特克人",
+      "age": 3,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "鷹勇士",
+      "unitEn": "Eagle Warrior",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 753,
+          "count": 2
+        }
+      ],
+      "description": "阿茲特克人｜鷹勇士：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 188.6,
+        "wpm": 64.7,
+        "gpm": 171.4,
+        "farmers": 9,
+        "lumberjacks": 4,
+        "goldMiners": 8,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=aztecs&age=castle&all=1&upgrades=1&l=83x1%2C753x2"
+    },
+    {
+      "id": "u752",
+      "unit": 752,
+      "civ": "15",
+      "civSlug": "aztecs",
+      "civName": "阿茲特克人",
+      "age": 4,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "精銳鷹勇士",
+      "unitEn": "Elite Eagle Warrior",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 752,
+          "count": 2
+        }
+      ],
+      "description": "阿茲特克人｜精銳鷹勇士：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 240.0,
+        "wpm": 82.3,
+        "gpm": 300.0,
+        "farmers": 11,
+        "lumberjacks": 5,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=aztecs&age=imperial&all=1&upgrades=1&l=83x1%2C752x2"
+    },
+    {
+      "id": "u1744",
+      "unit": 1744,
+      "civ": "20",
+      "civSlug": "indians",
+      "civName": "印度斯坦人",
+      "age": 3,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "裝甲戰象",
+      "unitEn": "Armored Elephant",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1744,
+          "count": 2
+        }
+      ],
+      "description": "印度斯坦人｜裝甲戰象：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 520.0,
+        "wpm": 178.3,
+        "gpm": 316.7,
+        "farmers": 24,
+        "lumberjacks": 9,
+        "goldMiners": 15,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=indians&age=castle&all=1&upgrades=1&l=83x1%2C1744x2"
+    },
+    {
+      "id": "u1901",
+      "unit": 1901,
+      "civ": "6",
+      "civSlug": "chinese",
+      "civName": "中國人",
+      "age": 3,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "火長矛騎兵",
+      "unitEn": "Fire Lancer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1901,
+          "count": 2
+        }
+      ],
+      "description": "中國人｜火長矛騎兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 195.4,
+        "gpm": 154.3,
+        "farmers": 6,
+        "lumberjacks": 10,
+        "goldMiners": 8,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=castle&all=1&upgrades=1&l=83x1%2C1901x2"
+    },
+    {
+      "id": "u2703",
+      "unit": 2703,
+      "civ": "7",
+      "civSlug": "byzantines",
+      "civName": "拜占庭人",
+      "age": 3,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "瓦蘭吉衛隊",
+      "unitEn": "Varangian Guard",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 2703,
+          "count": 2
+        }
+      ],
+      "description": "拜占庭人｜瓦蘭吉衛隊：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 380.0,
+        "wpm": 130.3,
+        "gpm": 180.0,
+        "farmers": 18,
+        "lumberjacks": 7,
+        "goldMiners": 9,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=castle&all=1&upgrades=1&l=83x1%2C2703x2"
+    },
+    {
+      "id": "u2700",
+      "unit": 2700,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 3,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "騎射弩兵",
+      "unitEn": "Mounted Crossbowman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 2700,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜騎射弩兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 173.1,
+        "gpm": 214.5,
+        "farmers": 6,
+        "lumberjacks": 9,
+        "goldMiners": 10,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C2700x2"
+    },
+    {
+      "id": "u1105",
+      "unit": 1105,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 3,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "攻城塔",
+      "unitEn": "Siege Tower",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1105,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜攻城塔：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 374.5,
+        "gpm": 400.0,
+        "farmers": 6,
+        "lumberjacks": 19,
+        "goldMiners": 19,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C1105x2"
+    },
+    {
+      "id": "u440",
+      "unit": 440,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "炸藥桶",
+      "unitEn": "Petard",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 440,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜炸藥桶：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 432.0,
+        "wpm": 148.1,
+        "gpm": 96.0,
+        "farmers": 20,
+        "lumberjacks": 8,
+        "goldMiners": 5,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C440x2"
+    },
+    {
+      "id": "u36",
+      "unit": 36,
+      "civ": "2",
+      "civSlug": "franks",
+      "civName": "法蘭克人",
+      "age": 4,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "火砲",
+      "unitEn": "Bombard Cannon",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 36,
+          "count": 2
+        }
+      ],
+      "description": "法蘭克人｜火砲：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 523.3,
+        "gpm": 482.1,
+        "farmers": 6,
+        "lumberjacks": 27,
+        "goldMiners": 22,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=imperial&all=1&upgrades=1&l=83x1%2C36x2"
+    },
+    {
+      "id": "u2701",
+      "unit": 2701,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 4,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "重裝 騎射弩兵",
+      "unitEn": "H. Mounted Crossbowman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 2701,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜重裝 騎射弩兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 217.1,
+        "gpm": 286.0,
+        "farmers": 6,
+        "lumberjacks": 11,
+        "goldMiners": 13,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C2701x2"
+    },
+    {
+      "id": "u1903",
+      "unit": 1903,
+      "civ": "6",
+      "civSlug": "chinese",
+      "civName": "中國人",
+      "age": 4,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "精銳 火長矛兵",
+      "unitEn": "Elite Fire Lancer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1903,
+          "count": 2
+        }
+      ],
+      "description": "中國人｜精銳 火長矛兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 257.1,
+        "gpm": 216.0,
+        "farmers": 6,
+        "lumberjacks": 13,
+        "goldMiners": 10,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C1903x2"
+    },
+    {
+      "id": "u2704",
+      "unit": 2704,
+      "civ": "7",
+      "civSlug": "byzantines",
+      "civName": "拜占庭人",
+      "age": 4,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "精銳瓦蘭吉 衛隊",
+      "unitEn": "E. Varangian Guard",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 2704,
+          "count": 2
+        }
+      ],
+      "description": "拜占庭人｜精銳瓦蘭吉 衛隊：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 380.0,
+        "wpm": 130.3,
+        "gpm": 180.0,
+        "farmers": 18,
+        "lumberjacks": 7,
+        "goldMiners": 9,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=imperial&all=1&upgrades=1&l=83x1%2C2704x2"
+    },
+    {
+      "id": "u1372",
+      "unit": 1372,
+      "civ": "12",
+      "civSlug": "mongols",
+      "civName": "蒙古人",
+      "age": 4,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "精銳草原騎兵",
+      "unitEn": "Elite Steppe Lancer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1372,
+          "count": 2
+        }
+      ],
+      "description": "蒙古人｜精銳草原騎兵：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 540.0,
+        "wpm": 185.1,
+        "gpm": 240.0,
+        "farmers": 25,
+        "lumberjacks": 10,
+        "goldMiners": 11,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mongols&age=imperial&all=1&upgrades=1&l=83x1%2C1372x2"
+    },
+    {
+      "id": "u1134",
+      "unit": 1134,
+      "civ": "28",
+      "civSlug": "khmer",
+      "civName": "高棉人",
+      "age": 4,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "精銳矛象伕",
+      "unitEn": "Elite Battle Elephant",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1134,
+          "count": 2
+        }
+      ],
+      "description": "高棉人｜精銳矛象伕：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 620.0,
+        "wpm": 212.6,
+        "gpm": 350.0,
+        "farmers": 29,
+        "lumberjacks": 11,
+        "goldMiners": 16,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=khmer&age=imperial&all=1&upgrades=1&l=83x1%2C1134x2"
+    },
+    {
+      "id": "u1904",
+      "unit": 1904,
+      "civ": "6",
+      "civSlug": "chinese",
+      "civName": "中國人",
+      "age": 3,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "火箭 車",
+      "unitEn": "Rocket Cart",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1904,
+          "count": 2
+        }
+      ],
+      "description": "中國人｜火箭 車：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 446.1,
+        "gpm": 465.0,
+        "farmers": 6,
+        "lumberjacks": 23,
+        "goldMiners": 22,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=castle&all=1&upgrades=1&l=83x1%2C1904x2"
+    },
+    {
+      "id": "u1907",
+      "unit": 1907,
+      "civ": "6",
+      "civSlug": "chinese",
+      "civName": "中國人",
+      "age": 4,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "重型 火箭車",
+      "unitEn": "Heavy Rocket Cart",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1907,
+          "count": 2
+        }
+      ],
+      "description": "中國人｜重型 火箭車：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 446.1,
+        "gpm": 465.0,
+        "farmers": 6,
+        "lumberjacks": 23,
+        "goldMiners": 22,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C1907x2"
+    },
+    {
+      "id": "u1746",
+      "unit": 1746,
+      "civ": "20",
+      "civSlug": "indians",
+      "civName": "印度斯坦人",
+      "age": 4,
+      "building": 49,
+      "buildingName": "攻城器製造所",
+      "unitName": "攻城戰象",
+      "unitEn": "Siege Elephant",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1746,
+          "count": 2
+        }
+      ],
+      "description": "印度斯坦人｜攻城戰象：2 座攻城器製造所持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 400,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 520.0,
+        "wpm": 178.3,
+        "gpm": 316.7,
+        "farmers": 24,
+        "lumberjacks": 9,
+        "goldMiners": 15,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=indians&age=imperial&all=1&upgrades=1&l=83x1%2C1746x2"
+    },
+    {
+      "id": "u185",
+      "unit": 185,
+      "civ": "21",
+      "civSlug": "incas",
+      "civName": "印加",
+      "age": 3,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "投石手",
+      "unitEn": "Slinger",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 185,
+          "count": 2
+        }
+      ],
+      "description": "印加｜投石手：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 360.0,
+        "wpm": 243.4,
+        "gpm": 0.0,
+        "farmers": 17,
+        "lumberjacks": 13,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=castle&all=1&upgrades=1&l=83x1%2C185x2"
+    },
+    {
+      "id": "u2550",
+      "unit": 2550,
+      "civ": "21",
+      "civSlug": "incas",
+      "civName": "印加",
+      "age": 2,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "贊皮 斥候",
+      "unitEn": "Champi Scout",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 2550,
+          "count": 2
+        }
+      ],
+      "description": "印加｜贊皮 斥候：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 262.9,
+        "wpm": 90.1,
+        "gpm": 71.4,
+        "farmers": 12,
+        "lumberjacks": 5,
+        "goldMiners": 4,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=feudal&all=1&upgrades=1&l=83x1%2C2550x2"
+    },
+    {
+      "id": "u2588",
+      "unit": 2588,
+      "civ": "21",
+      "civSlug": "incas",
+      "civName": "印加",
+      "age": 2,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "贊皮 游擊兵",
+      "unitEn": "Champi Runner",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 2588,
+          "count": 2
+        }
+      ],
+      "description": "印加｜贊皮 游擊兵：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 296.5,
+        "wpm": 101.6,
+        "gpm": 88.2,
+        "farmers": 14,
+        "lumberjacks": 6,
+        "goldMiners": 5,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=feudal&all=1&upgrades=1&l=83x1%2C2588x2"
+    },
+    {
+      "id": "u2552",
+      "unit": 2552,
+      "civ": "21",
+      "civSlug": "incas",
+      "civName": "印加",
+      "age": 3,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "贊皮 戰士",
+      "unitEn": "Champi Warrior",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 2552,
+          "count": 2
+        }
+      ],
+      "description": "印加｜贊皮 戰士：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 350.8,
+        "wpm": 120.3,
+        "gpm": 115.4,
+        "farmers": 16,
+        "lumberjacks": 7,
+        "goldMiners": 6,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=castle&all=1&upgrades=1&l=83x1%2C2552x2"
+    },
+    {
+      "id": "u2554",
+      "unit": 2554,
+      "civ": "21",
+      "civSlug": "incas",
+      "civName": "印加",
+      "age": 4,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "精銳贊皮 戰士",
+      "unitEn": "Elite Champi Warrior",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 2554,
+          "count": 2
+        }
+      ],
+      "description": "印加｜精銳贊皮 戰士：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 405.7,
+        "wpm": 139.1,
+        "gpm": 142.9,
+        "farmers": 19,
+        "lumberjacks": 7,
+        "goldMiners": 7,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=imperial&all=1&upgrades=1&l=83x1%2C2554x2"
+    },
+    {
+      "id": "u873",
+      "unit": 873,
+      "civ": "40",
+      "civSlug": "dravidians",
+      "civName": "達羅毗荼人",
+      "age": 3,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "象弓騎兵",
+      "unitEn": "Elephant Archer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 873,
+          "count": 2
+        }
+      ],
+      "description": "達羅毗荼人｜象弓騎兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 382.5,
+        "wpm": 131.1,
+        "gpm": 300.0,
+        "farmers": 18,
+        "lumberjacks": 7,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=dravidians&age=castle&all=1&upgrades=1&l=83x1%2C873x2"
+    },
+    {
+      "id": "u875",
+      "unit": 875,
+      "civ": "40",
+      "civSlug": "dravidians",
+      "civName": "達羅毗荼人",
+      "age": 4,
+      "building": 87,
+      "buildingName": "射箭場",
+      "unitName": "精銳象弓騎兵",
+      "unitEn": "Elite Elephant Archer",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 875,
+          "count": 2
+        }
+      ],
+      "description": "達羅毗荼人｜精銳象弓騎兵：2 座射箭場持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 382.5,
+        "wpm": 131.1,
+        "gpm": 300.0,
+        "farmers": 18,
+        "lumberjacks": 7,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=dravidians&age=imperial&all=1&upgrades=1&l=83x1%2C875x2"
+    },
+    {
+      "id": "u1946",
+      "unit": 1946,
+      "civ": "49",
+      "civSlug": "shu",
+      "civName": "蜀國",
+      "age": 4,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "重裝黑光 騎",
+      "unitEn": "Heavy Hei Guang Cavalry",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1946,
+          "count": 2
+        }
+      ],
+      "description": "蜀國｜重裝黑光 騎：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 398.6,
+        "wpm": 136.7,
+        "gpm": 278.6,
+        "farmers": 19,
+        "lumberjacks": 7,
+        "goldMiners": 13,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=shu&age=imperial&all=1&upgrades=1&l=83x1%2C1946x2"
+    },
+    {
+      "id": "u1707",
+      "unit": 1707,
+      "civ": "35",
+      "civSlug": "lithuanians",
+      "civName": "立陶宛人",
+      "age": 4,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "波蘭 翼騎兵",
+      "unitEn": "Winged Hussar",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1707,
+          "count": 2
+        }
+      ],
+      "description": "立陶宛人｜波蘭 翼騎兵：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 440.0,
+        "wpm": 150.9,
+        "gpm": 0.0,
+        "farmers": 20,
+        "lumberjacks": 8,
+        "goldMiners": 0,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=lithuanians&age=imperial&all=1&upgrades=1&l=83x1%2C1707x2"
+    },
+    {
+      "id": "u530",
+      "unit": 530,
+      "civ": "1",
+      "civSlug": "britons",
+      "civName": "不列顛人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳長弓兵",
+      "unitEn": "Elite Longbowman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 530,
+          "count": 2
+        }
+      ],
+      "description": "不列顛人｜精銳長弓兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 274.5,
+        "gpm": 266.7,
+        "farmers": 6,
+        "lumberjacks": 14,
+        "goldMiners": 13,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C530x2"
+    },
+    {
+      "id": "u281",
+      "unit": 281,
+      "civ": "2",
+      "civSlug": "franks",
+      "civName": "法蘭克人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "擲斧兵",
+      "unitEn": "Throwing Axeman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 281,
+          "count": 2
+        }
+      ],
+      "description": "法蘭克人｜擲斧兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 627.7,
+        "wpm": 215.2,
+        "gpm": 230.8,
+        "farmers": 29,
+        "lumberjacks": 11,
+        "goldMiners": 11,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=castle&all=1&upgrades=1&l=83x1%2C281x2"
+    },
+    {
+      "id": "u531",
+      "unit": 531,
+      "civ": "2",
+      "civSlug": "franks",
+      "civName": "法蘭克人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳擲斧兵",
+      "unitEn": "Elite Throwing Axeman",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 531,
+          "count": 2
+        }
+      ],
+      "description": "法蘭克人｜精銳擲斧兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 627.7,
+        "wpm": 215.2,
+        "gpm": 230.8,
+        "farmers": 29,
+        "lumberjacks": 11,
+        "goldMiners": 11,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=imperial&all=1&upgrades=1&l=83x1%2C531x2"
+    },
+    {
+      "id": "u761",
+      "unit": 761,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 4,
+      "building": 12,
+      "buildingName": "兵營",
+      "unitName": "精銳哥德衛隊",
+      "unitEn": "Elite Huskarl",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 761,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜精銳哥德衛隊：2 座兵營持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 950.8,
+        "wpm": 326.0,
+        "gpm": 387.7,
+        "farmers": 44,
+        "lumberjacks": 17,
+        "goldMiners": 18,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C761x2"
+    },
+    {
+      "id": "u555",
+      "unit": 555,
+      "civ": "3",
+      "civSlug": "goths",
+      "civName": "哥德人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳哥德衛隊",
+      "unitEn": "Elite Huskarl",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 555,
+          "count": 2
+        }
+      ],
+      "description": "哥德人｜精銳哥德衛隊：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 812.3,
+        "wpm": 278.5,
+        "gpm": 323.1,
+        "farmers": 37,
+        "lumberjacks": 14,
+        "goldMiners": 15,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C555x2"
+    },
+    {
+      "id": "u554",
+      "unit": 554,
+      "civ": "4",
+      "civSlug": "teutons",
+      "civName": "條頓人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳條頓騎士",
+      "unitEn": "Elite Teutonic Knight",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 554,
+          "count": 2
+        }
+      ],
+      "description": "條頓人｜精銳條頓騎士：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 970.0,
+        "wpm": 199.5,
+        "gpm": 300.0,
+        "farmers": 45,
+        "lumberjacks": 10,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=teutons&age=imperial&all=1&upgrades=1&l=83x1%2C554x2"
+    },
+    {
+      "id": "u291",
+      "unit": 291,
+      "civ": "5",
+      "civSlug": "japanese",
+      "civName": "日本人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "日本武士",
+      "unitEn": "Samurai",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 291,
+          "count": 2
+        }
+      ],
+      "description": "日本人｜日本武士：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 720.0,
+        "wpm": 246.9,
+        "gpm": 400.0,
+        "farmers": 33,
+        "lumberjacks": 13,
+        "goldMiners": 19,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=japanese&age=castle&all=1&upgrades=1&l=83x1%2C291x2"
+    },
+    {
+      "id": "u560",
+      "unit": 560,
+      "civ": "5",
+      "civSlug": "japanese",
+      "civName": "日本人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳日本武士",
+      "unitEn": "Elite Samurai",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 560,
+          "count": 2
+        }
+      ],
+      "description": "日本人｜精銳日本武士：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 720.0,
+        "wpm": 246.9,
+        "gpm": 400.0,
+        "farmers": 33,
+        "lumberjacks": 13,
+        "goldMiners": 19,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=japanese&age=imperial&all=1&upgrades=1&l=83x1%2C560x2"
+    },
+    {
+      "id": "u559",
+      "unit": 559,
+      "civ": "6",
+      "civSlug": "chinese",
+      "civName": "中國人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳連弩兵",
+      "unitEn": "Elite Chu Ko Nu",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 559,
+          "count": 2
+        }
+      ],
+      "description": "中國人｜精銳連弩兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 410.4,
+        "gpm": 323.1,
+        "farmers": 6,
+        "lumberjacks": 21,
+        "goldMiners": 15,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C559x2"
+    },
+    {
+      "id": "u40",
+      "unit": 40,
+      "civ": "7",
+      "civSlug": "byzantines",
+      "civName": "拜占庭人",
+      "age": 3,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "拜占庭聖騎兵",
+      "unitEn": "Cataphract",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 40,
+          "count": 2
+        }
+      ],
+      "description": "拜占庭人｜拜占庭聖騎兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 540.0,
+        "wpm": 185.1,
+        "gpm": 450.0,
+        "farmers": 25,
+        "lumberjacks": 10,
+        "goldMiners": 21,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=castle&all=1&upgrades=1&l=83x1%2C40x2"
+    },
+    {
+      "id": "u553",
+      "unit": 553,
+      "civ": "7",
+      "civSlug": "byzantines",
+      "civName": "拜占庭人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳拜占庭聖騎兵",
+      "unitEn": "Elite Cataphract",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 553,
+          "count": 2
+        }
+      ],
+      "description": "拜占庭人｜精銳拜占庭聖騎兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 540.0,
+        "wpm": 185.1,
+        "gpm": 450.0,
+        "farmers": 25,
+        "lumberjacks": 10,
+        "goldMiners": 21,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=imperial&all=1&upgrades=1&l=83x1%2C553x2"
+    },
+    {
+      "id": "u1813",
+      "unit": 1813,
+      "civ": "8",
+      "civSlug": "persians",
+      "civName": "波斯人",
+      "age": 4,
+      "building": 101,
+      "buildingName": "馬廄",
+      "unitName": "薩瓦爾",
+      "unitEn": "Savar",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 1813,
+          "count": 2
+        }
+      ],
+      "description": "波斯人｜薩瓦爾：2 座馬廄持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 350,
+        "s": 0,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 384.0,
+        "wpm": 131.7,
+        "gpm": 300.0,
+        "farmers": 18,
+        "lumberjacks": 7,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=persians&age=imperial&all=1&upgrades=1&l=83x1%2C1813x2"
+    },
+    {
+      "id": "u558",
+      "unit": 558,
+      "civ": "8",
+      "civSlug": "persians",
+      "civName": "波斯人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳戰象",
+      "unitEn": "Elite War Elephant",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 558,
+          "count": 2
+        }
+      ],
+      "description": "波斯人｜精銳戰象：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 960.0,
+        "wpm": 329.1,
+        "gpm": 408.0,
+        "farmers": 44,
+        "lumberjacks": 17,
+        "goldMiners": 19,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=persians&age=imperial&all=1&upgrades=1&l=83x1%2C558x2"
+    },
+    {
+      "id": "u556",
+      "unit": 556,
+      "civ": "9",
+      "civSlug": "saracens",
+      "civName": "薩拉森人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳阿拉伯奴隸兵",
+      "unitEn": "Elite Mameluke",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 556,
+          "count": 2
+        }
+      ],
+      "description": "薩拉森人｜精銳阿拉伯奴隸兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 407.0,
+        "wpm": 139.5,
+        "gpm": 443.5,
+        "farmers": 19,
+        "lumberjacks": 7,
+        "goldMiners": 21,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=saracens&age=imperial&all=1&upgrades=1&l=83x1%2C556x2"
+    },
+    {
+      "id": "u557",
+      "unit": 557,
+      "civ": "10",
+      "civSlug": "turks",
+      "civName": "土耳其人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳土耳其火槍兵",
+      "unitEn": "Elite Janissary",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 557,
+          "count": 2
+        }
+      ],
+      "description": "土耳其人｜精銳土耳其火槍兵：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 462.9,
+        "wpm": 158.7,
+        "gpm": 314.3,
+        "farmers": 22,
+        "lumberjacks": 8,
+        "goldMiners": 15,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=turks&age=imperial&all=1&upgrades=1&l=83x1%2C557x2"
+    },
+    {
+      "id": "u694",
+      "unit": 694,
+      "civ": "11",
+      "civSlug": "vikings",
+      "civName": "維京人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳狂戰士",
+      "unitEn": "Elite Berserk",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 694,
+          "count": 2
+        }
+      ],
+      "description": "維京人｜精銳狂戰士：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 770.0,
+        "wpm": 264.0,
+        "gpm": 200.0,
+        "farmers": 35,
+        "lumberjacks": 14,
+        "goldMiners": 10,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=vikings&age=imperial&all=1&upgrades=1&l=83x1%2C694x2"
+    },
+    {
+      "id": "u561",
+      "unit": 561,
+      "civ": "12",
+      "civSlug": "mongols",
+      "civName": "蒙古人",
+      "age": 4,
+      "building": 82,
+      "buildingName": "城堡",
+      "unitName": "精銳蒙古突騎",
+      "unitEn": "Elite Mangudai",
+      "lines": [
+        {
+          "id": 83,
+          "count": 1
+        },
+        {
+          "id": 561,
+          "count": 2
+        }
+      ],
+      "description": "蒙古人｜精銳蒙古突騎：2 座城堡持續出兵 + 1 TC 生村民",
+      "startupCost": {
+        "w": 0,
+        "s": 1300,
+        "g": 0
+      },
+      "estimate": {
+        "fpm": 120.0,
+        "wpm": 295.0,
+        "gpm": 300.0,
+        "farmers": 6,
+        "lumberjacks": 15,
+        "goldMiners": 14,
+        "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
+      },
+      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mongols&age=imperial&all=1&upgrades=1&l=83x1%2C561x2"
+    }
+  ]
+}

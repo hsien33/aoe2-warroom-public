@@ -1,0 +1,275 @@
+{
+  "source": "local AoE2DE original 256x256 DDS + verified SiegeEngineers snapshot",
+  "units": [
+    {
+      "id": 83,
+      "name": "村民",
+      "en": "Villager",
+      "f": 50,
+      "w": 0,
+      "g": 0,
+      "s": 25,
+      "image": "./aoe_hd_icons/units/83.png"
+    },
+    {
+      "id": 74,
+      "name": "民兵",
+      "en": "Militia",
+      "f": 50,
+      "w": 0,
+      "g": 20,
+      "s": 21,
+      "image": "./aoe_hd_icons/units/74.png"
+    },
+    {
+      "id": 75,
+      "name": "裝甲步兵",
+      "en": "Man-at-Arms",
+      "f": 50,
+      "w": 0,
+      "g": 20,
+      "s": 21,
+      "image": "./aoe_hd_icons/units/75.png"
+    },
+    {
+      "id": 93,
+      "name": "長槍兵",
+      "en": "Spearman",
+      "f": 35,
+      "w": 25,
+      "g": 0,
+      "s": 22,
+      "image": "./aoe_hd_icons/units/93.png"
+    },
+    {
+      "id": 7,
+      "name": "矛兵",
+      "en": "Skirmisher",
+      "f": 25,
+      "w": 35,
+      "g": 0,
+      "s": 26,
+      "image": "./aoe_hd_icons/units/7.png"
+    },
+    {
+      "id": 6,
+      "name": "精銳矛兵",
+      "en": "Elite Skirmisher",
+      "f": 25,
+      "w": 35,
+      "g": 0,
+      "s": 22,
+      "image": "./aoe_hd_icons/units/6.png"
+    },
+    {
+      "id": 448,
+      "name": "偵察騎兵",
+      "en": "Scout Cavalry",
+      "f": 80,
+      "w": 0,
+      "g": 0,
+      "s": 30,
+      "image": "./aoe_hd_icons/units/448.png"
+    },
+    {
+      "id": 546,
+      "name": "輕騎兵",
+      "en": "Light Cavalry",
+      "f": 80,
+      "w": 0,
+      "g": 0,
+      "s": 30,
+      "image": "./aoe_hd_icons/units/546.png"
+    },
+    {
+      "id": 4,
+      "name": "弓兵",
+      "en": "Archer",
+      "f": 0,
+      "w": 25,
+      "g": 45,
+      "s": 35,
+      "image": "./aoe_hd_icons/units/4.png"
+    },
+    {
+      "id": 24,
+      "name": "弩兵",
+      "en": "Crossbowman",
+      "f": 0,
+      "w": 25,
+      "g": 45,
+      "s": 27,
+      "image": "./aoe_hd_icons/units/24.png"
+    },
+    {
+      "id": 38,
+      "name": "騎士",
+      "en": "Knight",
+      "f": 60,
+      "w": 0,
+      "g": 75,
+      "s": 30,
+      "image": "./aoe_hd_icons/units/38.png"
+    },
+    {
+      "id": 329,
+      "name": "駱駝騎兵",
+      "en": "Camel Rider",
+      "f": 55,
+      "w": 0,
+      "g": 60,
+      "s": 22,
+      "image": "./aoe_hd_icons/units/329.png"
+    },
+    {
+      "id": 39,
+      "name": "馬騎弓兵",
+      "en": "Cavalry Archer",
+      "f": 0,
+      "w": 40,
+      "g": 60,
+      "s": 37,
+      "image": "./aoe_hd_icons/units/39.png"
+    },
+    {
+      "id": 753,
+      "name": "鷹勇士",
+      "en": "Eagle Warrior",
+      "f": 20,
+      "w": 0,
+      "g": 50,
+      "s": 35,
+      "image": "./aoe_hd_icons/units/753.png"
+    },
+    {
+      "id": 5,
+      "name": "火槍兵",
+      "en": "Hand Cannoneer",
+      "f": 45,
+      "w": 0,
+      "g": 50,
+      "s": 34,
+      "image": "./aoe_hd_icons/units/5.png"
+    },
+    {
+      "id": 1258,
+      "name": "輕型衝撞車",
+      "en": "Battering Ram",
+      "f": 0,
+      "w": 160,
+      "g": 75,
+      "s": 36,
+      "image": "./aoe_hd_icons/units/1258.png"
+    },
+    {
+      "id": 279,
+      "name": "弩砲",
+      "en": "Scorpion",
+      "f": 0,
+      "w": 75,
+      "g": 75,
+      "s": 30,
+      "image": "./aoe_hd_icons/units/279.png"
+    },
+    {
+      "id": 331,
+      "name": "巨型投石機",
+      "en": "Trebuchet",
+      "f": 0,
+      "w": 200,
+      "g": 200,
+      "s": 50,
+      "image": "./aoe_hd_icons/units/331.png"
+    },
+    {
+      "id": 1949,
+      "name": "虎賁 騎",
+      "en": "Tiger Cavalry",
+      "f": 60,
+      "w": 0,
+      "g": 80,
+      "s": 18,
+      "image": "./aoe_hd_icons/units/1949.png"
+    },
+    {
+      "id": 1952,
+      "name": "鮮卑 劫掠者",
+      "en": "Xianbei Raider",
+      "f": 0,
+      "w": 65,
+      "g": 35,
+      "s": 29,
+      "image": "./aoe_hd_icons/units/1952.png"
+    },
+    {
+      "id": 1951,
+      "name": "精銳虎賁 騎",
+      "en": "Elite Tiger Cavalry",
+      "f": 60,
+      "w": 0,
+      "g": 80,
+      "s": 18,
+      "image": "./aoe_hd_icons/units/1951.png"
+    },
+    {
+      "id": 77,
+      "name": "長劍兵",
+      "en": "Long Swordsman",
+      "f": 50,
+      "w": 0,
+      "g": 20,
+      "s": 21,
+      "image": "./aoe_hd_icons/units/77.png"
+    },
+    {
+      "id": 440,
+      "name": "炸藥桶",
+      "en": "Petard",
+      "f": 65,
+      "w": 0,
+      "g": 20,
+      "s": 25,
+      "image": "./aoe_hd_icons/units/440.png"
+    },
+    {
+      "id": 542,
+      "name": "重型弩砲",
+      "en": "Heavy Scorpion",
+      "f": 0,
+      "w": 75,
+      "g": 75,
+      "s": 30,
+      "image": "./aoe_hd_icons/units/542.png"
+    },
+    {
+      "id": 474,
+      "name": "重裝馬騎弓兵",
+      "en": "Heavy Cavalry Archer",
+      "f": 0,
+      "w": 40,
+      "g": 60,
+      "s": 30,
+      "image": "./aoe_hd_icons/units/474.png"
+    },
+    {
+      "id": 330,
+      "name": "重裝駱駝騎兵",
+      "en": "Heavy Camel Rider",
+      "f": 55,
+      "w": 0,
+      "g": 60,
+      "s": 22,
+      "image": "./aoe_hd_icons/units/330.png"
+    },
+    {
+      "id": 752,
+      "name": "精銳鷹勇士",
+      "en": "Elite Eagle Warrior",
+      "f": 20,
+      "w": 0,
+      "g": 50,
+      "s": 20,
+      "image": "./aoe_hd_icons/units/752.png"
+    }
+  ]
+}
