@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id);
-let data=null,section='civs',visible=18,unitCategory='弓兵';
+let data=null,section='civs',visible=18,unitCategory='弓兵',counterCivChoices=null;
 const UNIT_GROUPS=['弓兵','騎兵','步兵','堡兵','攻城器','海上單位','其他'];
 const UNIT_IDS={
  '弓兵':[4,5,6,7,8,11,24,39,46,73,185,474,492,530,557,559,561,763,765,827,829,866,868,873,875,1007,1009,1126,1128,1129,1131,1155,1231,1233,1260,1759,1761,1800,1802,1911,1952,1959,1961,1968,1970,2579,2581,2700,2701],
@@ -16,6 +16,128 @@ function isCivilizationUnit(item){return !UNIT_COMMON.has(Number(item.id))&&unit
 function el(tag,text,cls){const out=document.createElement(tag);if(text!==undefined)out.textContent=String(text);if(cls)out.className=cls;return out;}
 function image(url,name){if(!url)return null;const node=document.createElement('img');node.src=url;node.alt=name+' 圖示';node.loading='lazy';node.decoding='async';node.width=60;node.height=60;node.addEventListener('error',()=>{node.remove();},{once:true});return node;}
 function list(items){const ul=el('ul');for(const entry of items||[]){if(typeof entry==='string'&&entry.trim())ul.append(el('li',entry));}return ul;}
+// Select counter units from the ranked civilization's actual age-specific tech tree.
+const COUNTER_MIN_AGE={scouts_against_spears:2,archers_against_skirmishers:2,
+ knights_against_pikes:3,knights_against_camels:3,crossbows_against_mangonel:3,
+ enemy_castle_trebuchets:4,goth_huskarls:3,monks_against_knights:3,
+ elephants_and_expensive_units:3,raids_while_booming:3,team_2v2_unit_mix:2,trebuchet_timing:4};
+// Stable POV labels: never make a reader infer who owns which army.
+const COUNTER_SIDES={
+ scouts_against_spears:['斥候騎兵（肉馬）','長槍兵'],
+ archers_against_skirmishers:['弓兵／弩兵','矛兵／精銳矛兵'],
+ knights_against_pikes:['騎士／黑光騎','長槍兵／重裝長槍兵'],
+ knights_against_camels:['騎士','駱駝騎兵'],
+ crossbows_against_mangonel:['弩兵','輕型投石車'],
+ enemy_castle_trebuchets:['城堡防守軍','敵方巨型投石機'],
+ goth_huskarls:['弓兵為主的軍隊','哥德衛隊'],
+ monks_against_knights:['騎士','僧侶'],
+ elephants_and_expensive_units:['一般主力軍','戰象／高成本兵'],
+ raids_while_booming:['採集村民與守軍','襲擊經濟的騎兵'],
+ team_2v2_unit_mix:['我方與隊友聯軍','敵方兩人聯軍'],
+ trebuchet_timing:['城堡與前線守軍','帝王時代巨型投石機']
+};
+const COUNTER_SOURCES={
+ official:{name:'AoE2 官方：軍事與經濟教學',url:'https://www.ageofempires.com/learn-to-play/military-and-economy-aoe2/',what:'兵種生產建築、一般兵種定位與相剋原則'},
+ math:{name:'AOE Scout：封建／城堡兵種傷害計算',url:'https://aoescout.com/blog/age-of-empires-2-de/aoe2-counter-units-by-the-numbers',what:'基礎攻擊、額外傷害、未升級單位的每次命中傷害'},
+ opening:{name:'AoE2 Guide：Hera 斥候轉矛兵開局',url:'https://aoe2.guide/19-pop-scouts-into-skirmishers/',what:'當斥候不再能有效突入時，轉為其他產線的開局案例'},
+ discussion:{name:'Age of Empires 論壇：斥候是否續出與轉兵',url:'https://forums.ageofempires.com/t/help-me-creating-my-own-playstyle/197976',what:'依敵方長槍、圍牆、傷害決定加斥候或上城的玩家討論'},
+ strategy:{name:'AoE2 Guide：兵種相剋指南',url:'https://aoe2.guide/counter-guide/',what:'各類兵種的基本剋制和常見反制配置'}
+};
+function counterRoles(item){
+ const sides=COUNTER_SIDES[item.key];if(!sides)return null;
+ const row=el('div',undefined,'counter-roles');
+ for(const [label,text] of [['我方（假設目前使用）',sides[0]],['敵方（假設已偵查）',sides[1]]]){
+  const side=el('div',undefined,'counter-side');side.append(el('strong',label),el('span',text));row.append(side);
+ }
+ return row;
+}
+function counterSourcePanel(item){
+ const details=el('details',undefined,'counter-sources');details.append(el('summary','這些建議根據什麼資料？'));
+ const sources=item.key==='scouts_against_spears'?['official','math','opening','discussion']:['official','strategy','math'];
+ const intro=el('p','單位基本相剋與數值來自下列資料；「首選／次選」的排序及兵量情境是本站整理的戰術判斷，不是原作者逐字推薦，也不是實戰勝率或模擬結果。');details.append(intro);
+ const ul=el('ul');for(const id of sources){const entry=COUNTER_SOURCES[id],li=el('li');const link=el('a',entry.name);link.href=entry.url;link.target='_blank';link.rel='noopener noreferrer';li.append(link,el('small',' — '+entry.what));ul.append(li);}
+ details.append(ul);return details;
+}
+function scoutSituationDecision(scouts,spears,health,covered){
+ if(covered)return ['先繞開或退後，不直接衝','長槍旁有弓兵、TC 火力或其他護衛，斥候很容易換虧。先找另一側沒有長槍的伐木／果樹區。','只有對方多處都有防線、斥候長時間摸不到村民，才考慮補射箭場弓兵或直接存資源升城。'];
+ if(health==='wounded')return ['不要硬圍長槍，先保住殘血斥候','長槍有反騎兵額外傷害。讓殘血斥候退到安全地點探路，健康斥候找其他外露村民。','若敵人持續用長槍封死騷擾路線，再考慮轉弓或升城。'];
+ if(spears===1 && scouts>=3)return ['可評估用現有肉馬包圍單隻長槍，不必立刻蓋射箭場','選健康斥候分兩側接近 → 讓斥候同時攻擊同一隻長槍 → 盯住被打的肉馬，快殘血就往後拉。這不是保證無損的交換。','若對方有援軍、地形不利，立即撤走；對方長槍越補越多或封死資源時，再轉弓兵／升城。'];
+ if(spears===2 && scouts>=5)return ['只有明顯兵力與血量優勢時，才考慮先集火一隻長槍','試著引開兩隻長槍，不要直接正面同時吃兩隻的反騎兵傷害。能單獨包到一隻才短打，出現損血過快就撤。','更穩定的方法是繞去無長槍的資源點；若被全面封住，才考慮轉弓兵。'];
+ if(spears>=3)return ['長槍已成群：斥候避開，不要硬打','讓斥候保持視野並繞去另一邊騷擾，優先保住現有騎兵與村民生產。','如果敵方長槍／圍牆持續封住所有外露資源，補射箭場弓兵清槍，或把食物用於升城。'];
+ return ['先用現有斥候繞開長槍，找外露村民','斥候不足以穩定交換長槍；不為了打一隻長槍而冒險送馬。保持斥候活動，查看其他木材與金礦。','當敵方長槍數量增加、斥候無法騷擾時，再補射箭場弓兵或準備升城。'];
+}
+function scoutScenarioPanel(){
+ const panel=el('section',undefined,'scout-scenario');panel.append(el('h3','我方肉馬與敵方長槍各有幾隻？'));
+ const chosenCiv=$('counter-civ').value,chosenAge=$('counter-age').value;
+ if(chosenCiv&&counterCivChoices?.civs?.[chosenCiv]?.scoutCavalryAvailable===false){
+  panel.append(el('p','你選的文明沒有一般斥候騎兵（肉馬）產線。請改查這個文明能生產的兵種，或換成有斥候騎兵的文明。','counter-missing'));
+  return panel;
+ }
+ if(chosenAge!=='2'&&chosenCiv){panel.append(el('p','這張情境卡討論封建時代的肉馬開局。若你已經上城，請重新比較輕騎兵／特殊騎兵與敵方升級後的兵種。','counter-missing'));}
+ const controls=el('div',undefined,'scout-input-grid');
+ function choose(label,options,selected){
+  const wrap=el('label');wrap.append(el('span',label));const select=el('select');
+  for(const [value,text] of options){const opt=el('option',text);opt.value=String(value);if(String(value)===String(selected))opt.selected=true;select.append(opt);}
+  wrap.append(select);controls.append(wrap);return select;
+ }
+ const ours=choose('我方肉馬數量',[[1,'1 隻'],[2,'2 隻'],[3,'3 隻'],[4,'4 隻'],[5,'5 隻'],[6,'6 隻以上']],3);
+ const theirs=choose('敵方長槍數量',[[1,'1 隻'],[2,'2 隻'],[3,'3 隻'],[4,'4 隻以上']],1);
+ const health=choose('我方肉馬血量',[['healthy','大多健康'],['wounded','至少一隻殘血']], 'healthy');
+ const covered=choose('敵方有無其他保護',[['open','沒有，空地交戰'],['covered','有弓兵／TC／其他護衛']], 'open');
+ panel.append(controls);const result=el('div',undefined,'scout-decision');panel.append(result);
+ const update=()=>{const [title,steps,backup]=scoutSituationDecision(Number(ours.value),Number(theirs.value),health.value,covered.value==='covered');
+  result.replaceChildren();for(const [label,msg] of [['當下首選',title],['實際操作',steps],['什麼時候才轉兵',backup]]){const block=el('div',undefined,'scout-result-line');block.append(el('strong',label),el('p',msg));result.append(block);}};
+ for(const select of [ours,theirs,health,covered])select.addEventListener('change',update);update();return panel;
+}
+function civCounterOptions(key){
+ const civ=$('counter-civ').value,age=$('counter-age').value;
+ if(!civ||!counterCivChoices)return null;
+ return counterCivChoices.civs?.[civ]?.ages?.[age]?.[key]||[];
+}
+function renderCounterSpecific(item,article){
+ const panel=el('div',undefined,'counter-specific');
+ const age=Number($('counter-age').value);
+ if(age<(COUNTER_MIN_AGE[item.key]||2)){
+  panel.append(el('p','這種戰況主要出現在'+({3:'城堡',4:'帝王'}[COUNTER_MIN_AGE[item.key]]||'後期')+'時代。請切換到對應時代，再查看能生產的反制兵。','counter-missing'));
+  article.append(panel);return;
+ }
+ if(!counterCivChoices){panel.append(el('p','正在載入文明科技樹…','counter-missing'));article.append(panel);return;}
+ const options=civCounterOptions(item.key);
+ if(!options?.length){
+  panel.append(el('p','此文明在目前時代沒有可確認的反制生產方案。先撤離受攻擊的村民或主力，避免硬換，並檢查時代與科技樹。','counter-missing'));
+  article.append(panel);return;
+ }
+ for(let i=0;i<options.length;i++){
+  const choice=options[i],block=el('div',undefined,'practical-choice '+(i===0?'is-best':''));
+  block.append(el('h3',i===0?'首選做法':'次選做法'));
+  const heading=el('div',undefined,'counter-unit-title');
+  if(choice.image){const thumb=image(choice.image,choice.unitName);if(thumb)heading.append(thumb);}
+  const text=el('span');text.append(el('b',choice.unitName),el('small','｜'+choice.building));heading.append(text);block.append(heading);
+  block.append(el('p',choice.action));
+  const link=el('a','查看這個兵種需要多少農田、木材與黃金','counter-economy-link');
+  const params=new URLSearchParams({civ:$('counter-civ').value,age:{2:'feudal',3:'castle',4:'imperial'}[$('counter-age').value],all:'1',l:`83x1,${choice.unitId}x1`});
+  link.href='./economy_lab.html?'+params.toString();
+  block.append(link);panel.append(block);
+ }
+ if(options.length<2)panel.append(el('p','目前科技樹只找到一種符合此戰況的生產選擇，不會另列無法生產的兵種。','counter-missing'));
+ article.append(panel);
+}
+function setupCounterCivs(){
+ const select=$('counter-civ');if(!select||!counterCivChoices)return;
+ const entries=Object.entries(counterCivChoices.civs).sort((a,b)=>a[1].name.localeCompare(b[1].name,'zh-Hant'));
+ for(const [slug,c] of entries){const opt=el('option',c.name);opt.value=slug;select.append(opt);}
+ const query=new URLSearchParams(location.search);
+ const civ=query.get('counterCiv');if(civ&&counterCivChoices.civs[civ]){select.value=civ;section='counters';}
+ const age=query.get('counterAge');if(['2','3','4'].includes(age))$('counter-age').value=age;
+ if(section==='counters')render();
+}
+function counterControlsChanged(){
+ const query=new URLSearchParams(location.search);
+ if($('counter-civ').value){query.set('counterCiv',$('counter-civ').value);query.set('counterAge',$('counter-age').value);}
+ else{query.delete('counterCiv');query.delete('counterAge');}
+ history.replaceState(null,'',location.pathname+(query.toString()?'?'+query.toString():'')+location.hash);
+ visible=18;render();
+}
 function civNames(items){const ul=el('ul');for(const raw of items||[]){if(typeof raw!=='string'||!raw.trim())continue;const split=raw.indexOf(String.fromCharCode(10));const li=el('li');li.append(el('span',split<0?raw:raw.slice(0,split),'civ-item-zh'));li.append(el('span',split<0?'—':raw.slice(split+1),'civ-item-en'));ul.append(li);}return ul;}
 // Raw combat facts are extracted from the game's attack and armour classes.
 // A positive bonus is NOT a guaranteed counter or total HP damage.
@@ -202,12 +324,17 @@ article.append(el('p',item.beginner));article.append(el('small',item.advanced));
 const icons=el('div',undefined,'counter-icons');
 for(const url of item.images||[]){if(url){const node=image(url,item.enemy);if(node)icons.append(node);}}
 if(icons.childNodes.length)article.append(icons);
-article.append(el('small',item.stage||''));
+const sideRow=counterRoles(item);if(sideRow)article.append(sideRow);
+article.append(el('small','適用時代：'+(item.stage||'')));
+if(item.key==='scouts_against_spears')article.append(scoutScenarioPanel());
+else if($('counter-civ').value){renderCounterSpecific(item,article);}else{
 for(const [heading,value] of [['首選做法',item.best||item.response],['次選做法',item.second||item.check],['實際操作順序',item.steps||item.practice]]){
  if(!value)continue;
  const block=el('div',undefined,'practical-choice '+(heading==='首選做法'?'is-best':''));
  block.append(el('h3',heading),el('p',value));article.append(block);
 }
+} // General tips replaced when a civilization is selected.
+article.append(counterSourcePanel(item));
 if(item.problem){const more=el('details',undefined,'practical-extra');more.append(el('summary','常見錯誤'));more.append(el('p',item.problem));article.append(more);}
 if(typeof item.practice_drill_id==='string' && /^[a-z][a-z0-9-]{0,60}$/.test(item.practice_drill_id)){
  const link=el('a','用這個兵種情境練習決策 →','counter-drill-link');
@@ -272,6 +399,8 @@ $('catalog-section').hidden=comparison||section==='drills'||section==='study_pat
 $('drill-section').hidden=section!=='drills';
 $('study-paths-section').hidden=section!=='study_paths';
 $('tactics-controls').hidden=section!=='tactics100';
+$('counter-civ-controls').hidden=section!=='counters';
+if(section==='counters')$('counter-civ-note').textContent=$('counter-civ').value?'已依文明與時代篩選可生產的首選與次選兵種。':'先選你的文明與時代，查看能實際生產的反制兵種。';
 renderUnitFilters();
 for(const btn of document.querySelectorAll('[data-section]'))btn.setAttribute('aria-pressed',String(btn.dataset.section===section));
 for(const goal of document.querySelectorAll('[data-goal]'))goal.setAttribute('aria-pressed',String(goal.dataset.goal===section));
@@ -300,9 +429,12 @@ for(const goal of document.querySelectorAll('[data-goal]'))goal.addEventListener
  if(target){target.click();document.getElementById('search').focus({preventScroll:true});}
 });
 for(const btn of document.querySelectorAll('[data-section]'))btn.addEventListener('click',()=>{if(section!==btn.dataset.section && ( /^decision-\d{3}$/.test($('search').value) || $('search').value===new URLSearchParams(location.search).get('manual')))$('search').value='';section=btn.dataset.section;visible=18;render();});
+$('counter-civ').addEventListener('change',counterControlsChanged);
+$('counter-age').addEventListener('change',counterControlsChanged);
 $('tactics-category').addEventListener('change',()=>{visible=18;render();});
 $('search').addEventListener('input',()=>{visible=18;render();});
 $('load-more').addEventListener('click',()=>{visible+=18;render();});
+fetch('./counter_civ_choices.json').then(x=>{if(!x.ok)throw Error('HTTP '+x.status);return x.json();}).then(x=>{counterCivChoices=x;setupCounterCivs();}).catch(()=>{$('counter-civ-note').textContent='文明資料未載入，請重新整理。';});
 fetch('./api/knowledge.json').then(x=>{if(!x.ok)throw Error('HTTP '+x.status);return x.json();}).then(x=>{data=x;if($('patch-notice'))$('patch-notice').textContent='';
 if($('reference-notice'))$('reference-notice').textContent='';
 const categories=Array.isArray(data.tactics_categories)?data.tactics_categories:[];
