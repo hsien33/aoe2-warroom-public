@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AoE2 玩家百科｜文明、兵種、科技與進階操作</title>
-<link rel="icon" href="./brand.png"><link rel="stylesheet" href="./knowledge.css?v=20261210-learning32"><link rel="stylesheet" href="./design_system.css?v=1"></head>
+<link rel="icon" href="./brand.png"><link rel="stylesheet" href="./knowledge.css?v=20261210-learning32"><link rel="stylesheet" href="./design_system.css?v=2"></head>
 <body>
 <header class="top"><a href="./">← 返回戰情室</a><strong>AoE2 玩家百科</strong></header>
 <main>
@@ -11,6 +11,11 @@
 <p>查文明、兵種、科技、建築與克制關係，練習開局、轉型和對戰決策。</p>
 <label for="search">搜尋文明、兵種、科技、建築與戰術</label>
 <input type="search" id="search" placeholder="例如：魏國、騎士、長槍、巨投、開局、2v2…" autocomplete="off">
+<div class="quick-goals" role="group" aria-label="你想做什麼">
+<button type="button" data-goal="units" aria-pressed="false"><strong>查兵種</strong><span>成本、屬性與特色</span></button>
+<button type="button" data-goal="counters" aria-pressed="false"><strong>找反制</strong><span>遇到兵種怎麼應對</span></button>
+<button type="button" data-goal="build_orders" aria-pressed="false"><strong>學打法</strong><span>開局與轉型流程</span></button></div>
+<details class="all-categories" id="all-categories"><summary>全部分類與進階工具</summary>
 <div class="tabs" role="group" aria-label="內容類別">
 <button data-section="civs" aria-pressed="true">文明</button>
 <button data-section="units">兵種</button>
@@ -23,7 +28,7 @@
 <button data-section="drills">實戰決策訓練</button>
 <button data-section="manual">城堡到帝王戰術手冊</button>
 <button data-section="study_paths">五場爬分訓練營</button>
-<button data-section="tactics100">100 項戰況決策百科</button></div>
+<button data-section="tactics100">100 項戰況決策百科</button></div></details>
 <p id="count" class="muted" role="status">正在載入資料…</p>
 <p class="muted" id="patch-notice">戰術建議為一般原則，請以當前遊戲文明科技樹核對可用兵種。</p>
 <p class="muted" id="reference-notice"></p>

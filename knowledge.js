@@ -266,6 +266,7 @@ $('study-paths-section').hidden=section!=='study_paths';
 $('tactics-controls').hidden=section!=='tactics100';
 renderUnitFilters();
 for(const btn of document.querySelectorAll('[data-section]'))btn.setAttribute('aria-pressed',String(btn.dataset.section===section));
+for(const goal of document.querySelectorAll('[data-goal]'))goal.setAttribute('aria-pressed',String(goal.dataset.goal===section));
 if(comparison){$('count').textContent='文明對位：先選我方與對手文明，再選地圖及模式。';return;}
 if(section==='drills'){$('count').textContent='11 個實戰決策情境：先選擇，再看理由。';return;}
 if(section==='study_paths'){$('count').textContent='6 條五場爬分路線；勾選不會修改你的真實戰績。';return;}const filter=$('search').value.trim().toLocaleLowerCase();
@@ -284,7 +285,12 @@ $('load-more').hidden=shown>=total;
 $('load-more').textContent='再顯示 '+Math.min(18,total-shown)+' 筆';
 $('empty').hidden=items.length>0;
 for(const btn of document.querySelectorAll('[data-section]'))btn.setAttribute('aria-pressed',String(btn.dataset.section===section));
+for(const goal of document.querySelectorAll('[data-goal]'))goal.setAttribute('aria-pressed',String(goal.dataset.goal===section));
 }
+for(const goal of document.querySelectorAll('[data-goal]'))goal.addEventListener('click',()=>{
+ const target=document.querySelector(`[data-section="${goal.dataset.goal}"]`);
+ if(target){target.click();document.getElementById('search').focus({preventScroll:true});}
+});
 for(const btn of document.querySelectorAll('[data-section]'))btn.addEventListener('click',()=>{if(section!==btn.dataset.section && ( /^decision-\d{3}$/.test($('search').value) || $('search').value===new URLSearchParams(location.search).get('manual')))$('search').value='';section=btn.dataset.section;visible=18;render();});
 $('tactics-category').addEventListener('change',()=>{visible=18;render();});
 $('search').addEventListener('input',()=>{visible=18;render();});
