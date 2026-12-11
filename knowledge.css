@@ -209,3 +209,14 @@
 @media(max-width:1000px){.unit-picker-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:700px){.unit-picker-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.unit-pick-tile{min-height:111px;padding:9px 3px}.unit-pick-tile img{width:55px;height:55px}.unit-pick-name{font-size:.83rem}}
 @media(max-width:390px){.unit-picker-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Civilization gallery: equal-height cards in every desktop row.
+   The old align-self:start made each card end at its own text height. */
+.civ-overview-grid{align-items:stretch;grid-auto-flow:row;grid-auto-rows:minmax(164px,auto)}
+.civ-overview-grid .civilization-card:not(.is-expanded){align-self:stretch;height:100%;min-height:0;display:flex;flex-direction:column}
+.civ-overview-grid .civilization-card:not(.is-expanded) .civ-trigger{flex:1;min-height:164px;height:100%;display:flex;flex-direction:column}
+.civ-overview-grid .civilization-card:not(.is-expanded) .civ-brief{min-height:2.8em}
+.civ-overview-grid .civilization-card:not(.is-expanded) .civ-unit-brief{min-height:2.84em}
+.civ-overview-grid .civilization-card:not(.is-expanded) .civ-open-hint{margin-top:auto}
+.civ-overview-grid .civilization-card .civ-heading{min-height:52px}
+@media(max-width:600px){.civ-overview-grid{grid-auto-rows:minmax(170px,auto)}.civ-overview-grid .civilization-card:not(.is-expanded) .civ-trigger{min-height:170px}.civ-overview-grid .civilization-card .civ-heading{min-height:45px}}
