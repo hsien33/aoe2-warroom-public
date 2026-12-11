@@ -98,3 +98,21 @@
 @media(max-width:520px){.drill-question{padding:12px}.drill-question h3{font-size:1.06rem}}
 .guide-jump{min-height:44px;padding:9px 13px;margin:8px 8px 0 0;border:1px solid #8dc8a2;border-radius:9px;background:#314d3b;color:#eff7ee;cursor:pointer}
 @media(max-width:580px){.matchup-lab{padding:12px}.matchup-guide-grid{grid-template-columns:1fr}.matchup-hero{font-size:1.06rem}.matchup-hero img{width:43px;height:43px}}.entry ul{padding-left:19px;margin:8px 0}.entry li{margin:4px 0}.entry details{margin:8px 0}.entry summary{cursor:pointer;color:#aee0bb}.costs{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.costs span{background:#2b4940;padding:3px 7px;border-radius:5px;font-size:.85rem}.sources{margin-top:40px;padding:20px;border:1px solid #476256;border-radius:12px;background:#172822}.sources h2{margin-top:0;font-size:1.2rem}@media(max-width:530px){.top{padding:12px 16px}.top span{display:none}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.entry{padding:10px}.heading{gap:7px;align-items:flex-start}.heading img{height:40px;width:40px}.entry h2{font-size:.93rem}.entry details{font-size:.86rem}.entry small{font-size:.72rem}.hero{padding-top:17px}}
+/* Practical action hierarchy: answer first, explanatory detail second. */
+.entry h3{margin-top:17px;font-size:1.02rem}
+.entry h3:first-of-type{color:#d8bf8f}
+.entry p{line-height:1.66}
+.tactic-evidence{margin-top:14px;border-top:1px solid #46535d;padding-top:9px}
+.tactic-evidence summary{cursor:pointer;font-size:.88rem;color:#a8b7c0;min-height:40px}
+
+/* First-best choice, fallback, and actual sequence — visible without opening details. */
+.practical-choice{margin:11px 0 0;padding:12px 0;border-top:1px solid #43515b}
+.practical-choice.is-best{border-top:2px solid #c3a16a}
+.practical-choice h3{font-size:.87rem;letter-spacing:.03em;margin:0 0 5px;color:#c3a16a}
+.practical-choice p{font-size:1rem;line-height:1.65;margin:0;color:#f0eee8}
+.practical-extra{margin-top:12px;padding-top:9px;border-top:1px solid #43515b}
+.practical-extra summary{cursor:pointer;color:#b5c3ca;font-size:.9rem;min-height:42px}
+.tactic-situation{margin:9px 0 10px;color:#ced6d8;line-height:1.65}
+@media(max-width:650px){.practical-choice{padding-top:11px;margin-top:10px}.practical-choice p{font-size:.96rem}}
+
+.source-meta{margin:12px 0;color:#b6c2c7}.source-meta summary{cursor:pointer;font-size:.88rem;min-height:42px}.source-meta p{font-size:.86rem}

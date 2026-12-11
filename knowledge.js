@@ -126,12 +126,17 @@ label.append(headingTitle);
 if(item.type && key!=='civs')label.append(el('small',item.type));
 heading.append(label);article.append(heading);
 if(key==='tactics100'){
-article.append(el('span','第 '+item.number+' 項 · '+item.category,'tactics-index'));
-const focusButton=el('button','把這項戰況變成下一場訓練','tactic-focus-button');
+article.append(el('span','第 '+item.number+' 項 · '+(item.category_display||item.category),'tactics-index'));
+const focusButton=el('button','加入下一場練習','tactic-focus-button');
 focusButton.type='button';focusButton.dataset.tacticFocus=item.id;article.append(focusButton);
-for(const [heading,value] of [['何時遇到？',item.situation],['該怎麼做？',item.action],['不要犯的錯',item.avoid],['回播證據怎麼核對？',item.evidence]]){
- if(value){article.append(el('h3',heading));article.append(el('p',value));}
+article.append(el('p',item.situation,'tactic-situation'));
+for(const [heading,value] of [['首選做法',item.best||item.action],['次選做法',item.second],['立即操作',item.steps]]){
+ if(!value)continue;
+ const block=el('div',undefined,'practical-choice '+(heading==='首選做法'?'is-best':''));
+ block.append(el('h3',heading),el('p',value));article.append(block);
 }
+if(item.avoid){const details=el('details',undefined,'practical-extra');details.append(el('summary','不要這樣做'));details.append(el('p',item.avoid));article.append(details);}
+if(item.evidence){const details=el('details',undefined,'tactic-evidence');details.append(el('summary','賽後怎麼檢查'));details.append(el('p',item.evidence));article.append(details);}
 const related=item.related_learning||{};
 const relatedItems=[
  ['path','五場循序訓練','path'],
@@ -150,7 +155,7 @@ if(relatedBox.childNodes.length){
  article.append(el('h3','相關學習｜從這項戰況繼續練'));
  article.append(relatedBox);
 }
-article.append(el('small','條件式教學；相關課程為同主題延伸，不表示這場已發生相同情況，也不是當場戰場數據。'));
+article.append(el('small','查看同主題練習，熟悉實戰時的操作順序。'));
 }else if(key==='manual'){
 article.append(el('small',(item.level||'')+' · '+(item.stage||'')+' · '+(item.map||'')));
 for(const [heading,value] of [['什麼時候用？',item.trigger],['第一步做什麼？',item.first],['下一個決策',item.decision],['不要犯的錯',item.dont],['復盤可核對的證據',item.evidence],['五場驗收',item.five]]){
@@ -197,10 +202,13 @@ article.append(el('p',item.beginner));article.append(el('small',item.advanced));
 const icons=el('div',undefined,'counter-icons');
 for(const url of item.images||[]){if(url){const node=image(url,item.enemy);if(node)icons.append(node);}}
 if(icons.childNodes.length)article.append(icons);
-for(const [heading,value] of [['常見錯誤',item.problem],['比較好的做法',item.response],
-['對局中先確認',item.check],['下一場練習',item.practice],['適用時代',item.stage]]){
-if(value){article.append(el('h3',heading));article.append(el('p',value));}
+article.append(el('small',item.stage||''));
+for(const [heading,value] of [['首選做法',item.best||item.response],['次選做法',item.second||item.check],['實際操作順序',item.steps||item.practice]]){
+ if(!value)continue;
+ const block=el('div',undefined,'practical-choice '+(heading==='首選做法'?'is-best':''));
+ block.append(el('h3',heading),el('p',value));article.append(block);
 }
+if(item.problem){const more=el('details',undefined,'practical-extra');more.append(el('summary','常見錯誤'));more.append(el('p',item.problem));article.append(more);}
 if(typeof item.practice_drill_id==='string' && /^[a-z][a-z0-9-]{0,60}$/.test(item.practice_drill_id)){
  const link=el('a','用這個兵種情境練習決策 →','counter-drill-link');
  link.href='./knowledge.html?drill='+encodeURIComponent(item.practice_drill_id);
