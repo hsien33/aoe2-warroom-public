@@ -28,8 +28,8 @@ const COUNTER_SIDES={
  enemy_castle_trebuchets:['城堡防守軍','敵方巨型投石機'],
  goth_huskarls:['弓兵為主的軍隊','哥德衛隊'],
  monks_against_knights:['騎士','僧侶'],
- elephants_and_expensive_units:['一般主力軍','戰象／高成本兵'],
- raids_while_booming:['採集村民與守軍','襲擊經濟的騎兵'],
+ elephants_and_expensive_units:['基地村民與守軍（可補長槍兵、僧侶）','戰象（近戰象兵）'],
+ raids_while_booming:['我方採金村民與防守軍','敵方騎士'],
  team_2v2_unit_mix:['我方與隊友聯軍','敵方兩人聯軍'],
  trebuchet_timing:['城堡與前線守軍','帝王時代巨型投石機']
 };
@@ -44,7 +44,7 @@ const COUNTER_SOURCES={
 function counterRoles(item){
  const sides=COUNTER_SIDES[item.key];if(!sides)return null;
  const row=el('div',undefined,'counter-roles');
- for(const [label,text] of [['我方（假設目前使用）',sides[0]],['敵方（假設已偵查）',sides[1]]]){
+ for(const [label,text] of [['我方｜使用／防守',sides[0]],['敵方｜來襲／對戰',sides[1]]]){
   const side=el('div',undefined,'counter-side');side.append(el('strong',label),el('span',text));row.append(side);
  }
  return row;
@@ -113,9 +113,9 @@ const COUNTER_SCENARIOS={
  ['僧侶與長槍／城堡混編','騎兵先躲長槍，弩兵清長槍與僧侶，再由騎兵繞側翼；避免直接正面送騎士。']
  ],
  elephants_and_expensive_units:[
- ['少量象兵','優先讓僧侶找安全招降位置，兵營長槍掩護，不用騎士正面硬換高血量象兵。'],
+ ['少量敵方戰象','優先讓僧侶找安全招降位置，兵營長槍掩護，不用騎士正面硬換高血量象兵。'],
  ['我方兵力優勢','不要只按兵數決定；象兵血量和傷害很高。槍兵站前、僧侶在後方招降更划算。'],
- ['象兵已成群','補重裝長槍／戟兵形成前排，僧侶找空間招降，城牆可協助拖慢象兵。'],
+ ['敵方戰象已成群','城堡時代補重裝長槍兵形成前排，僧侶在後方找機會招降；戟兵是帝王時代的升級，不能在城堡時代就要求生產。'],
  ['象兵搭配遠程兵或攻城','先偵查敵方支援，槍兵防象兵、另一組主力處理敵方遠程；別讓僧侶裸露在弓兵火力下。']
  ],
  raids_while_booming:[
@@ -320,7 +320,7 @@ for(const [heading,value] of [['首選做法',item.best||item.action],['次選�
  const block=el('div',undefined,'practical-choice '+(heading==='首選做法'?'is-best':''));
  block.append(el('h3',heading),el('p',value));article.append(block);
 }
-if(item.avoid){const details=el('details',undefined,'practical-extra');details.append(el('summary','不要這樣做'));details.append(el('p',item.avoid));article.append(details);}
+if(item.avoid){const details=el('div',undefined,'practical-extra always-visible-mistake');details.append(el('h3','常見錯誤'),el('p',item.avoid));article.append(details);}
 if(item.evidence){const details=el('details',undefined,'tactic-evidence');details.append(el('summary','賽後怎麼檢查'));details.append(el('p',item.evidence));article.append(details);}
 const related=item.related_learning||{};
 const relatedItems=[
@@ -398,7 +398,7 @@ if($('counter-civ').value){
  else renderCounterSpecific(item,article);
 }
 article.append(counterSourcePanel(item));
-if(item.problem){const more=el('details',undefined,'practical-extra');more.append(el('summary','常見錯誤'));more.append(el('p',item.problem));article.append(more);}
+if(item.problem){const more=el('div',undefined,'practical-extra always-visible-mistake');more.append(el('h3','常見錯誤'),el('p',item.problem));article.append(more);}
 if(typeof item.practice_drill_id==='string' && /^[a-z][a-z0-9-]{0,60}$/.test(item.practice_drill_id)){
  const link=el('a','用這個兵種情境練習決策 →','counter-drill-link');
  link.href='./knowledge.html?drill='+encodeURIComponent(item.practice_drill_id);

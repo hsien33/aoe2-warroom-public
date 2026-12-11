@@ -170,3 +170,8 @@
 .counter-situation-row p{font-size:.96rem;line-height:1.68;margin:0;color:#ebeeed}
 .counter-specific{margin-top:20px}
 @media(max-width:650px){.counter-situation-row{padding:13px 0}.counter-situation-row h4{font-size:.98rem}.counter-situation-row p{font-size:.94rem}}
+
+/* Tactical cautions visible without tapping disclosure arrows. */
+.always-visible-mistake{margin-top:15px;padding:13px 0;border-top:1px solid #51606b}
+.always-visible-mistake h3{margin:0 0 7px;color:#d5b57e;font-size:.94rem}
+.always-visible-mistake p{margin:0;line-height:1.65;color:#d5dedc;font-size:.94rem}
