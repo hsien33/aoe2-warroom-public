@@ -250,7 +250,7 @@
 }
 
 /* Responsive split encyclopedia: upgrade lines left, full details right. */
-#unit-workspace.unit-mode{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start;gap:24px}
+#unit-workspace.unit-mode{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:start;gap:20px}
 #unit-workspace:not(.unit-mode){display:contents}
 #unit-workspace.unit-mode #unit-browser{min-width:0}
 #unit-workspace.unit-mode .unit-picker-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:11px;align-items:start}
