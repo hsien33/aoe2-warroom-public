@@ -175,3 +175,9 @@
 .always-visible-mistake{margin-top:15px;padding:13px 0;border-top:1px solid #51606b}
 .always-visible-mistake h3{margin:0 0 7px;color:#d5b57e;font-size:.94rem}
 .always-visible-mistake p{margin:0;line-height:1.65;color:#d5dedc;font-size:.94rem}
+
+/* Unit portraits belong to their own army column; no unlabeled mixed icon strip. */
+.counter-side-unit{display:flex;align-items:center;gap:10px;margin-top:7px;min-width:0}
+.counter-side-unit img{width:52px;height:52px;object-fit:contain;flex:0 0 52px;border-radius:7px;background:#0e161c}
+.counter-side-unit .counter-unit-name{font-weight:700;font-size:.97rem;line-height:1.4;min-width:0;overflow-wrap:anywhere}
+@media(max-width:440px){.counter-side-unit{display:grid;justify-items:start;gap:5px}.counter-side-unit img{width:50px;height:50px}.counter-side-unit .counter-unit-name{font-size:.89rem}}

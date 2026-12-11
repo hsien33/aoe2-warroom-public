@@ -18,21 +18,38 @@ function image(url,name){if(!url)return null;const node=document.createElement('
 function list(items){const ul=el('ul');for(const entry of items||[]){if(typeof entry==='string'&&entry.trim())ul.append(el('li',entry));}return ul;}
 // Select counter units from the ranked civilization's actual age-specific tech tree.
 // Stable POV labels: never make a reader infer who owns which army.
+// Explicit *side-owned* icons, validated against SiegeEngineers AoE2 DE unit IDs.
+// Never infer perspective from the deprecated mixed item.icons array.
 const COUNTER_SIDES={
- scouts_against_spears:['斥候騎兵（肉馬）','長槍兵'],
- archers_against_skirmishers:['弓兵／弩兵','矛兵／精銳矛兵'],
- knights_against_pikes:['騎士／黑光騎','長槍兵／重裝長槍兵'],
- knights_against_camels:['騎士','駱駝騎兵'],
- imperial_cavalry_vs_halberdiers:['帝王重裝騎士／遊俠','戟兵'],
- crossbows_against_mangonel:['弩兵','輕型投石車'],
- enemy_castle_trebuchets:['城堡防守軍','敵方巨型投石機'],
- goth_huskarls:['弓兵為主的軍隊','哥德衛隊'],
- monks_against_knights:['騎士','僧侶'],
- elephants_and_expensive_units:['基地村民與守軍（可補長槍兵、僧侶）','戰象（近戰象兵）'],
- raids_while_booming:['我方採金村民與防守軍','敵方騎士'],
- team_2v2_unit_mix:['我方與隊友聯軍','敵方兩人聯軍'],
- trebuchet_timing:['城堡與前線守軍','帝王時代巨型投石機']
+ scouts_against_spears:[[['unit',448,'斥候騎兵（肉馬）']],[['unit',93,'長槍兵']]],
+ archers_against_skirmishers:[[['unit',4,'弓兵']],[['unit',7,'矛兵']]],
+ knights_against_pikes:[[['unit',38,'騎士']],[['unit',358,'重裝長槍兵']]],
+ knights_against_camels:[[['unit',38,'騎士']],[['unit',329,'駱駝騎兵']]],
+ imperial_cavalry_vs_halberdiers:[[['unit',283,'重裝騎士']],[['unit',359,'戟兵']]],
+ crossbows_against_mangonel:[[['unit',24,'弩兵']],[['unit',280,'輕型投石車']]],
+ enemy_castle_trebuchets:[[['building',82,'我方城堡']],[['unit',331,'敵方巨型投石機']]],
+ goth_huskarls:[[['unit',4,'弓兵']],[['unit',41,'哥德衛隊']]],
+ monks_against_knights:[[['unit',38,'騎士']],[['unit',125,'僧侶']]],
+ elephants_and_expensive_units:[[['unit',358,'重裝長槍兵（守軍）']],[['unit',1132,'戰象']]],
+ raids_while_booming:[[['unit',83,'採金村民']],[['unit',38,'敵方騎士']]],
+ team_2v2_unit_mix:[[['unit',38,'我方騎士'],['unit',4,'隊友弓兵']],[['unit',93,'敵方長槍兵'],['unit',7,'敵方矛兵']]],
+ trebuchet_timing:[[['building',82,'我方城堡']],[['unit',331,'敵方巨型投石機']]]
 };
+function counterRoles(item){
+ const sides=COUNTER_SIDES[item.key];if(!sides)return null;
+ const row=el('div',undefined,'counter-roles');
+ for(const [index,label] of [[0,'我方｜使用／防守'],[1,'敵方｜來襲／對戰']]){
+  const side=el('div',undefined,'counter-side');side.append(el('strong',label));
+  for(const [type,id,name] of sides[index]){
+   const unit=el('div',undefined,'counter-side-unit');
+   const url='./aoe_verified_icons/'+(type==='building'?'buildings':'units')+'/'+id+'.png';
+   const portrait=image(url,name);if(portrait)unit.append(portrait);
+   unit.append(el('span',name,'counter-unit-name'));side.append(unit);
+  }
+  row.append(side);
+ }
+ return row;
+}
 const COUNTER_SOURCES={
  official:{name:'AoE2 官方：軍事與經濟教學',url:'https://www.ageofempires.com/learn-to-play/military-and-economy-aoe2/',what:'兵種生產建築、一般兵種定位與相剋原則'},
  math:{name:'AOE Scout：封建／城堡兵種傷害計算',url:'https://aoescout.com/blog/age-of-empires-2-de/aoe2-counter-units-by-the-numbers',what:'基礎攻擊、額外傷害、未升級單位的每次命中傷害'},
@@ -41,14 +58,6 @@ const COUNTER_SOURCES={
  strategy:{name:'AoE2 Guide：兵種相剋指南',url:'https://aoe2guide.com/en/counters/',what:'各類兵種的基本剋制及常見反制配置'},
  detailed:{name:'AoE2 Guide：封建與城堡相剋原理',url:'https://aoe2guide.com/en/blog/unit-counters-explained/',what:'兵種護甲、傷害與速度之間的關係'}
 };
-function counterRoles(item){
- const sides=COUNTER_SIDES[item.key];if(!sides)return null;
- const row=el('div',undefined,'counter-roles');
- for(const [label,text] of [['我方｜使用／防守',sides[0]],['敵方｜來襲／對戰',sides[1]]]){
-  const side=el('div',undefined,'counter-side');side.append(el('strong',label),el('span',text));row.append(side);
- }
- return row;
-}
 function counterSourcePanel(item){
  const details=el('details',undefined,'counter-sources');details.append(el('summary','這些建議根據什麼資料？'));
  const sources=item.key==='scouts_against_spears'?['official','math','opening','discussion']:['official','strategy','detailed','math'];
@@ -384,9 +393,6 @@ trigger.addEventListener('click',()=>{
 }else if(key==='playbook'){
 article.append(el('p',item.beginner));article.append(el('small',item.advanced));
 }else if(key==='counters'){
-const icons=el('div',undefined,'counter-icons');
-for(const url of item.images||[]){if(url){const node=image(url,item.enemy);if(node)icons.append(node);}}
-if(icons.childNodes.length)article.append(icons);
 const sideRow=counterRoles(item);if(sideRow)article.append(sideRow);
 article.append(el('small','本題時代：'+counterAgeLabel(item.key)+'（自動設定）'));
 article.append(counterSituationPanel(item));
