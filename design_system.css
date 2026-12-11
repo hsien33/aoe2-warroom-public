@@ -1,0 +1,123 @@
+/* Strategic Atlas design language — shared by the public and private warrooms.
+   Visual tokens: graphite / slate / warm-white / antique brass / muted sage.
+   Only presentation styles: no data or interaction contracts are changed. */
+:root {
+  color-scheme: dark;
+  --atlas-bg: #151b20;
+  --atlas-surface: #202a32;
+  --atlas-elevated: #28343d;
+  --atlas-border: #43505a;
+  --atlas-text: #f0eee8;
+  --atlas-muted: #bbc4c9;
+  --atlas-gold: #c3a16a;
+  --atlas-sage: #8bafa4;
+  --atlas-font: 'Aptos','Segoe UI','Noto Sans TC','Microsoft JhengHei',system-ui,sans-serif;
+  --atlas-display: 'Bahnschrift','Aptos Display','Segoe UI','Noto Sans TC',sans-serif;
+  --atlas-num: 'Cascadia Code','SFMono-Regular',Consolas,monospace;
+}
+html { scroll-behavior: smooth; text-size-adjust: 100%; }
+body { background:var(--atlas-bg); color:var(--atlas-text); font-family:var(--atlas-font); line-height:1.65; -webkit-font-smoothing:antialiased; }
+body, button, input, select, textarea { font-family:var(--atlas-font); }
+h1,h2,h3,h4 { font-family:var(--atlas-display); letter-spacing:-.015em; line-height:1.28; text-wrap:balance; }
+h1 { font-weight:750; letter-spacing:-.035em; }
+h2 { font-weight:700; }
+p,li { overflow-wrap:break-word; }
+small,.muted,.note { line-height:1.6; }
+button,a,summary,select,input { -webkit-tap-highlight-color:transparent; }
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible { outline:3px solid var(--atlas-gold); outline-offset:3px; }
+button { transition:background-color .14s ease,border-color .14s ease,color .14s ease; }
+button:active { transform:translateY(1px); }
+input,select,textarea { accent-color:var(--atlas-gold); }
+[hidden] { display:none!important; }
+
+/* Public homepage: deliberately editorial rather than a template-like dashboard. */
+body .hero { background:var(--atlas-bg); }
+body .hero h1 { max-width:850px; color:var(--atlas-text); }
+body .hero .kicker { color:var(--atlas-gold); }
+body .hero p { color:var(--atlas-muted); max-width:59ch; }
+body .hero .stats { border-color:var(--atlas-border); }
+body .hero .stats strong { font-family:var(--atlas-display); font-variant-numeric:tabular-nums; }
+body .bar,body header { border-color:var(--atlas-border); }
+body .card { border-color:var(--atlas-border); background:var(--atlas-surface); border-radius:10px; }
+body .card:hover { background:var(--atlas-elevated); border-color:var(--atlas-gold); }
+body .btn:not(.alt) { background:var(--atlas-gold); color:#10171c; }
+body .btn.alt { border-color:var(--atlas-border); color:var(--atlas-text); }
+body .nav a { color:var(--atlas-muted); }
+
+/* Personal analysis dashboard: improve scanning without altering its controls. */
+body:has(.masthead) { --ink:var(--atlas-bg); --panel:var(--atlas-surface); --raised:var(--atlas-elevated); --line:var(--atlas-border); --paper:var(--atlas-text); --muted:var(--atlas-muted); --accent:var(--atlas-gold); --teal:var(--atlas-sage); --display:var(--atlas-display); --body:var(--atlas-font); }
+.masthead { background:#1b252c; border-bottom-color:var(--atlas-border); }
+.masthead .brand strong { letter-spacing:0; font-size:1.09rem; }
+.masthead nav a { font-size:.88rem; line-height:1.4; }
+.masthead nav a:hover,.masthead nav a[aria-current="page"] { color:var(--atlas-gold); }
+.shell { max-width:1320px; }
+body:has(.masthead) .button.primary { background:var(--atlas-gold); color:#131b21; border-color:var(--atlas-gold); }
+body:has(.masthead) .footer { color:var(--atlas-muted); }
+
+/* Civilization + economy lab: an instrument panel with a calm hierarchy. */
+body:has(#production) { max-width:1240px; padding:28px clamp(16px,3vw,38px) 72px; }
+body:has(#production) h1 { font-size:clamp(2rem,4.3vw,3.25rem); margin:.2em 0; }
+body:has(#production) h2 { font-size:clamp(1.3rem,2vw,1.7rem); }
+body:has(#production) h3 { font-size:1.08rem; }
+body:has(#production) section { background:var(--atlas-surface); border:1px solid var(--atlas-border); border-radius:12px; padding:clamp(18px,2.8vw,30px); margin:22px 0; }
+body:has(#production) .lab { background:#1d2830; }
+body:has(#production) .scenario-section { background:#202b33; }
+body:has(#production) a { color:var(--atlas-gold); }
+body:has(#production) .note,body:has(#production) small { color:var(--atlas-muted); }
+body:has(#production) .note { font-size:.92rem; }
+body:has(#production) select,body:has(#production) input:not([type=checkbox]):not([type=range]),body:has(#production) button { background:#172129; border:1px solid #56636d; border-radius:7px; min-height:44px; color:var(--atlas-text); }
+body:has(#production) button { padding:9px 13px; }
+body:has(#production) .age-tabs button,body:has(#production) .building-tabs button { font-weight:650; }
+body:has(#production) .age-tabs button[aria-pressed="true"],body:has(#production) .building-tabs button[aria-pressed="true"] { background:var(--atlas-gold); color:#172026; border-color:var(--atlas-gold); }
+body:has(#production) .unit-tile { background:#172129; border-color:var(--atlas-border); border-radius:9px; }
+body:has(#production) .unit-tile:hover { background:#293944; border-color:var(--atlas-gold); }
+body:has(#production) .unit-tile img { width:66px; height:66px; }
+body:has(#production) .production-line { background:#18222a; border:1px solid var(--atlas-border); border-radius:9px; }
+body:has(#production) .stat { background:#172129; border:1px solid var(--atlas-border); border-radius:9px; padding:20px; }
+body:has(#production) .stat strong { font-family:var(--atlas-display); font-size:clamp(2rem,4.2vw,3rem); color:var(--atlas-text); font-variant-numeric:tabular-nums; }
+body:has(#production) .stat small { font-size:.84rem; }
+body:has(#production) .scenario-card { background:#18242c; border-color:var(--atlas-border); border-radius:8px; }
+body:has(#production) .scenario-card:hover { background:#2a3b46; border-color:var(--atlas-gold); }
+body:has(#production) .farm-setup,body:has(#production) .uptime-row,body:has(#production) .startup-cost { background:#172129; border-color:var(--atlas-border); }
+body:has(#production) input[type=range] { accent-color:var(--atlas-gold); }
+body:has(#production) summary { cursor:pointer; color:var(--atlas-text); }
+body:has(#production) .breakdown summary,body:has(#production) .advanced-details summary { color:var(--atlas-gold); }
+body:has(#production) .resource-table th,body:has(#production) .resource-table td { border-bottom-color:var(--atlas-border); }
+
+/* Encyclopedia: easy-to-scan editorial catalogue. */
+body:has(#catalog-section) .top { background:#1b252c; border-color:var(--atlas-border); padding-block:18px; }
+body:has(#catalog-section) main { max-width:1240px; padding:22px clamp(16px,3vw,34px) 80px; }
+body:has(#catalog-section) .hero { background:transparent; padding:28px 0 18px; }
+body:has(#catalog-section) .hero h1 { font-size:clamp(2rem,4.2vw,3.2rem); }
+body:has(#catalog-section) .hero p { font-size:1rem; max-width:70ch; }
+body:has(#catalog-section) a { color:var(--atlas-gold); }
+body:has(#catalog-section) .tabs { gap:7px; margin:23px 0 14px; }
+body:has(#catalog-section) .tabs button { border:1px solid var(--atlas-border); border-radius:7px; background:var(--atlas-surface); color:var(--atlas-text); min-height:44px; }
+body:has(#catalog-section) .tabs button[aria-pressed=true] { background:var(--atlas-gold); color:#101820; border-color:var(--atlas-gold); }
+body:has(#catalog-section) input[type=search] { max-width:760px; min-height:50px; background:#202a32; color:var(--atlas-text); border:1px solid #64717a; }
+body:has(#catalog-section) .cards { gap:16px; }
+body:has(#catalog-section) .entry { background:var(--atlas-surface); border:1px solid var(--atlas-border); border-radius:9px; padding:18px; }
+body:has(#catalog-section) .entry h2 { font-size:1.14rem; }
+body:has(#catalog-section) .entry h3 { color:#d9c299; }
+body:has(#catalog-section) .entry small { color:var(--atlas-muted); }
+body:has(#catalog-section) .heading img { background:#34414b; border-radius:7px; }
+body:has(#catalog-section) .matchup-lab { background:var(--atlas-surface); border-color:var(--atlas-border); }
+
+@media(max-width:760px) {
+  .shell { width:calc(100% - 30px); }
+  .masthead-inner { gap:12px; }
+  .masthead nav { max-width:100%; overflow-x:auto; scroll-snap-type:x proximity; flex-wrap:nowrap; scrollbar-width:thin; }
+  .masthead nav a { white-space:nowrap; scroll-snap-align:start; }
+  body:has(#production) { padding:15px 14px 60px; }
+  body:has(#production) section { padding:18px 14px; }
+  body:has(#production) .stat { padding:12px; }
+  body:has(#production) .stat strong { font-size:2rem; }
+  body:has(#catalog-section) .tabs { flex-wrap:nowrap; overflow-x:auto; padding-bottom:8px; scroll-snap-type:x mandatory; }
+  body:has(#catalog-section) .tabs button { flex:0 0 auto; white-space:nowrap; scroll-snap-align:start; }
+  body:has(#catalog-section) .cards { grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); }
+}
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } button { transition:none; } button:active { transform:none; } }
+
+/* Page identity: game-inspired typographic marks, no stock emoji tiles. */
+body .card .icon { display:inline-grid;place-items:center;width:48px;height:48px;border:1px solid var(--atlas-border);border-radius:7px;font-family:var(--atlas-display);font-size:22px;font-weight:750;color:var(--atlas-gold); }
+body .card h3 { font-family:var(--atlas-display); }
