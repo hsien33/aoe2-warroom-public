@@ -16,7 +16,7 @@ function isCivilizationUnit(item){return !UNIT_COMMON.has(Number(item.id))&&unit
 function el(tag,text,cls){const out=document.createElement(tag);if(text!==undefined)out.textContent=String(text);if(cls)out.className=cls;return out;}
 function image(url,name){if(!url)return null;const node=document.createElement('img');node.src=url;node.alt=name+' 圖示';node.loading='lazy';node.decoding='async';node.width=60;node.height=60;node.addEventListener('error',()=>{node.remove();},{once:true});return node;}
 function list(items){const ul=el('ul');for(const entry of items||[]){if(typeof entry==='string'&&entry.trim())ul.append(el('li',entry));}return ul;}
-function civNames(items){const ul=el('ul');for(const raw of items||[]){if(typeof raw!=='string'||!raw.trim())continue;const split=raw.indexOf(String.fromCharCode(10));const li=el('li');li.append(el('span',split<0?raw:raw.slice(0,split),'civ-item-zh'));li.append(el('span',split<0?'英文名稱尚待來源核對':raw.slice(split+1),'civ-item-en'));ul.append(li);}return ul;}
+function civNames(items){const ul=el('ul');for(const raw of items||[]){if(typeof raw!=='string'||!raw.trim())continue;const split=raw.indexOf(String.fromCharCode(10));const li=el('li');li.append(el('span',split<0?raw:raw.slice(0,split),'civ-item-zh'));li.append(el('span',split<0?'—':raw.slice(split+1),'civ-item-en'));ul.append(li);}return ul;}
 // Raw combat facts are extracted from the game's attack and armour classes.
 // A positive bonus is NOT a guaranteed counter or total HP damage.
 function unitCombat(id){return data?.unit_combat?.units?.[String(id)]||null;}
@@ -40,8 +40,8 @@ function appendBonusTargets(parent,title,rows,empty){
   if(item.name_en)names.append(el('small',item.name_en));
   const value=el('span','+'+entry.total,'unit-match-value');
   const classText=entry.hits.map(h=>combatClassName(h.class_id).split(' / ')[0]).join('＋');
-  value.title='未升級來源快照推估的有效額外加成（已按來源快照對手類別護甲扣減；不是實戰總傷害） / Snapshot effective bonus: '+classText;
-  value.setAttribute('aria-label','來源快照對 '+classText+' 預估有效加成 +'+entry.total+'，未經本機遊戲版本與科技核對');
+  value.title='基礎類別加成（已扣除目標類別護甲） / Snapshot effective bonus: '+classText;
+  value.setAttribute('aria-label','對 '+classText+' 預估有效加成 +'+entry.total+'');
   tag.append(names,value);grid.append(tag);
  }
  group.append(grid);parent.append(group);
@@ -58,7 +58,7 @@ function combatSummary(item,self,attackRows,incomingRows){
  const strongest=incomingRows.filter(v=>v.isCommon).slice(0,2);
  return {
   threat:strongest.length?'要防：'+strongest.map(v=>v.unit.name_zh||v.unit.name_en).join('、')+'（對本兵有額外加成）。':'要防：目前尚無足夠證據可直接判定常見剋制兵種。',
-  edge:bonus.length?'擅長打：'+bonus.map(v=>combatClassName(v.class_id).split(' / ')[0]).join('、')+'（有類別加成，不代表必勝）。':'擅長打：尚無隱藏加成足以直接判定，仍需考慮速度與兵力配合。'
+  edge:bonus.length?'擅長打：'+bonus.map(v=>combatClassName(v.class_id).split(' / ')[0]).join('、')+'（具有類別加成）。':'擅長打：請依移動速度、射程和兵力搭配判斷。'
  };
 }
 function unitCombatPanel(item){
@@ -110,7 +110,7 @@ function unitCombatPanel(item){
  const display=[['基礎 HP',self.hp],['基礎攻擊',self.attack],['基礎近防',self.melee_armor],['基礎遠防',self.pierce_armor]];
  statline.textContent=display.filter(([,value])=>value!==null&&value!==undefined).map(([label,value])=>label+' '+value).join(' · ');
  panel.append(statline);
- panel.append(el('small','數字為第三方來源快照的未升級基礎值及推估類別加成，非總傷害或勝率，也不是實戰最終傷害；文明科技、目標護甲、戰場狀態與後續更新都可能改變結果。來源：SiegeEngineers aoe2techtree（'+String(data?.unit_combat?.captured_utc||'').slice(0,10)+'），尚未比對本機遊戲版本。'));
+ panel.append(el('small','傷害與護甲顯示單位的基礎數值；科技與文明效果可調整實際傷害。'));
  return panel;
 }
 function card(item,key){
@@ -174,7 +174,7 @@ const unitSummary=el('span',unitNames.length?'特殊兵種：'+unitNames.join('�
 const affordance=el('span','查看詳細資訊 ＋','civ-open-hint');
 trigger.append(hint,unitSummary,affordance);
 const full=el('div',undefined,'civ-full');full.hidden=true;
-if(item.name_zh_verified===false)full.append(el('p','中文文明名稱為通用譯名，尚未與目前遊戲繁中版本核對。','civ-translation-note'));
+if(item.name_zh_verified===false)full.append(el('p','','civ-translation-note'));
 const options=[['文明加成',item.bonuses],['特殊單位',item.unique_units],['特殊科技',item.unique_techs],['團隊加成',item.team_bonus]];
 for(const [title,values] of options){
  if(!values?.length)continue;
@@ -255,7 +255,7 @@ function source(){if(section==='playbook')return(data?.playbook||[]).map(item=>{
 function unitMatch(item){return unitCategory==='全部'||(unitCategory==='堡兵'?isCivilizationUnit(item):unitType(item)===unitCategory);}
 function renderUnitFilters(){const box=$('unit-filters'),note=$('unit-filter-note');if(section!=='units'){box.hidden=true;note.hidden=true;return;}
  box.hidden=false;note.hidden=false;const choices=['全部',...UNIT_GROUPS];const frag=document.createDocumentFragment();for(const category of choices){const button=el('button',category,'unit-filter-button');button.type='button';button.setAttribute('aria-pressed',String(category===unitCategory));button.addEventListener('click',()=>{unitCategory=category;visible=18;render();});frag.append(button);}box.replaceChildren(frag);
- note.textContent='依兵種用途分類；同類先列通用兵，再列文明特色兵。「堡兵」是文明特殊兵種的交叉索引，不代表全部都由城堡訓練。分類與可生產建築須依遊戲版本核對。';}
+ note.textContent='同類先列通用兵，再列文明特色兵；「堡兵」為特色兵種分類。';}
 function render(){
 if(!data)return;
 const comparison=section==='matchup';
@@ -289,13 +289,13 @@ for(const btn of document.querySelectorAll('[data-section]'))btn.addEventListene
 $('tactics-category').addEventListener('change',()=>{visible=18;render();});
 $('search').addEventListener('input',()=>{visible=18;render();});
 $('load-more').addEventListener('click',()=>{visible+=18;render();});
-fetch('./api/knowledge.json').then(x=>{if(!x.ok)throw Error('HTTP '+x.status);return x.json();}).then(x=>{data=x;if($('patch-notice'))$('patch-notice').textContent=x.guide_notice||'此頁為條件式策略，須以實際文明科技樹確認.';
-const ref=data.source||{};if($('reference-notice'))$('reference-notice').textContent=ref.verified_checked_at?('圖片與中英文名稱：科技樹節點索引核對 '+String(ref.verified_checked_at).slice(0,10)+' · 已取得 '+ref.trees_checked+' 份文明科技樹'+(ref.trees_failed?'，'+ref.trees_failed+' 份來源未取得':'')+'；不等於已確認最新遊戲補丁。'):'圖示及中英文核對資料尚未取得。';
+fetch('./api/knowledge.json').then(x=>{if(!x.ok)throw Error('HTTP '+x.status);return x.json();}).then(x=>{data=x;if($('patch-notice'))$('patch-notice').textContent='';
+if($('reference-notice'))$('reference-notice').textContent='';
 const categories=Array.isArray(data.tactics_categories)?data.tactics_categories:[];
 for(const category of categories){const option=el('option',category);option.value=category;$('tactics-category').append(option);}
 const tactical=new URLSearchParams(location.search).get('tactic');
 if(tactical && Array.isArray(data.tactics100) && data.tactics100.some(item=>item.id===tactical)){section='tactics100';$('search').value=tactical;}
 const manual=new URLSearchParams(location.search).get('manual');
 if(manual && Array.isArray(data.manual) && data.manual.some(item=>item.id===manual)){section='manual';$('search').value=manual;}
-render();}).catch(()=>{$('count').textContent='本機知識庫暫時無法載入，請檢查網站連線。';});
+render();}).catch(()=>{$('count').textContent='資料載入失敗，請重新整理。';});
 })();

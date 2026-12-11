@@ -45,7 +45,7 @@ async function refresh(civs){
   const nonce=++requestId;
   const our=$('matchup-ours').value,enemy=$('matchup-rival').value;
   const map=$('matchup-map').value,mode=$('matchup-mode').value;
-  $('matchup-status').textContent='正在建立公開版文明資料比較…';
+  $('matchup-status').textContent='正在比較文明…';
   try{
     if(!/^\d+$/.test(our)||!/^\d+$/.test(enemy))throw Error('文明編號無效');
     const current=civs.find(x=>String(x.id)===our);
@@ -56,7 +56,7 @@ async function refresh(civs){
     const hero=make('div',undefined,'matchup-hero');
     addIcon(hero,our,civs);hero.append(make('strong',(data.ours?.name||'我方')+' VS '+(data.enemy?.name||'對手')));
     addIcon(hero,enemy,civs);frag.append(hero);
-    const status=make('p',data.coverage==='curated'?'本站有此配對的專門撰寫內容，仍需查核當前遊戲版本與真實出兵。':'公開版僅比較兩文明的靜態資料與地圖決策框架；不提供伺服器對位評分或即時勝率。','muted');
+    const status=make('p',data.coverage==='curated'?'本站有此配對的專門撰寫內容，仍需查核當前遊戲版本與真實出兵。':'比較文明特色與地圖上的常見決策。','muted');
     frag.append(status);
     const summary=make('article',undefined,'matchup-guide-card');
     summary.append(make('h3','文明定位與地圖決策'));
@@ -105,8 +105,7 @@ async function refresh(civs){
     linkToGuide(action,'查看實戰反制卡','counters','長槍');
     linkToGuide(action,'查看開局與轉型','build_orders','');
     frag.append(action);
-    const warning=make('p','資料界線：本機文明文字／既有對位教學與條件式地圖建議；不代表最新版本勝率、實際戰場人口、實際可生兵種、敵方當時可見資訊。','muted');
-    frag.append(warning);root.replaceChildren(frag);
+    root.replaceChildren(frag);
     $('matchup-status').textContent='已建立 '+(contexts[map]?.label||'')+'、'+mode+' 的條件式對位教學。';
   }catch(error){
     if(nonce!==requestId)return;
@@ -117,7 +116,7 @@ async function refresh(civs){
 async function init(){
   if(!$('matchup-ours')||!$('matchup-rival'))return;
   try{
-    const res=await fetch('./api/knowledge.json');if(!res.ok)throw Error('無法載入本機文明');
+    const res=await fetch('./api/knowledge.json');if(!res.ok)throw Error('無法載入文明資料');
     const data=await res.json(),civs=data.civs||[];
     if(!civs.length)throw Error('文明資料為空');
     for(const name of ['matchup-ours','matchup-rival']){

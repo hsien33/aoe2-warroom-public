@@ -35,7 +35,7 @@ function render(){
    result.append(el('p',item.explain));
    const evidence=el('p');evidence.append(el('strong','賽後怎麼核對：'),document.createTextNode(item.replay_check));result.append(evidence);
    const task=el('p');task.append(el('strong','下場一件練習：'),document.createTextNode(item.practice));result.append(task);
-   result.append(el('p','資料界線：這是虛構情境的判斷練習，不是 AI 讀過你這場的真實兵力或人口。','muted'));
+   
    const redo=el('button','重新作答此題','drill-reset');redo.type='button';redo.addEventListener('click',()=>{answers.delete(item.id);render();});result.append(redo);
    wrap.append(result);
  }
@@ -53,7 +53,7 @@ async function init(){
    if(tab)tab.click();jump(requested);
  }
  render();
- }catch{ $('drill-card').replaceChildren(el('p','無法讀取本機訓練題庫，請檢查連線。')); }
+ }catch{ $('drill-card').replaceChildren(el('p','題目載入失敗，請重新整理。')); }
 }
 $('drill-previous')?.addEventListener('click',()=>{index=Math.max(0,index-1);render();});
 $('drill-next')?.addEventListener('click',()=>{index=Math.min(exercises.length-1,index+1);render();});

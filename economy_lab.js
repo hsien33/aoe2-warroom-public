@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 let language=['zh','en','both'].includes(localStorage.getItem('aoe2_language'))?localStorage.getItem('aoe2_language'):'zh';
 let catalog=null,civs={},civ='51',age=3,building=101,lines=[],upgrades=true,farmLevel=0,woodTech=0,goldTech=0,carryTech=0,lastFarmCiv=null,allTiers=false,scenarioCatalog=[],scenarioShown=12;
-const STR={back:['返回戰情室','Back to War Room'],title:['文明與經濟實驗室','Civilization & Economy Lab'],farmRate:['每片田每分鐘食物（估算）','Food / farm / min (estimate)'],woodRate:['伐木每人每分鐘（估算）','Wood / worker / min (estimate)'],goldRate:['採金每人每分鐘（估算）','Gold / worker / min (estimate)'],civ:['文明優勢索引','Civilization bonuses'],chooseCiv:['選擇文明','Select civilization'],sources:['來源與驗證限制','Sources & limits'],rates:['兵種可用性依本機科技樹；基礎採集率可調，僅所列科技效果部分計入，未全面模擬文明與實戰效率。','Unit availability is from local game trees. Gathering rates are adjustable estimates; only listed technology effects are modeled, not all civilization or pathing modifiers.'],food:['農田 / Farmers','Farmers'],wood:['伐木 / Lumberjacks','Lumberjacks'],gold:['採金 / Gold miners','Gold miners'],bonuses:['文明加成','Civilization bonuses'],team:['團隊加成','Team bonus'],unique:['特色單位','Unique units'],tech:['特色科技','Unique technologies'],unverified:['尚未核對最新線上補丁','Not verified against latest online patch'],load:['文明資料載入失敗','Failed to load civilization data']};
+const STR={back:['返回戰情室','Back to War Room'],title:['文明與經濟實驗室','Civilization & Economy Lab'],farmRate:['每片田每分鐘食物','Food / farm / min'],woodRate:['每人每分鐘伐木','Wood / worker / min'],goldRate:['每人每分鐘採金','Gold / worker / min'],civ:['文明優勢索引','Civilization bonuses'],chooseCiv:['選擇文明','Select civilization'],sources:['資料來源','Sources'],rates:['選擇文明、時代與科技，查看生產資源需求。','Select a civilization, age and technologies to see production resource needs.'],food:['農田 / Farmers','Farmers'],wood:['伐木 / Lumberjacks','Lumberjacks'],gold:['採金 / Gold miners','Gold miners'],bonuses:['文明加成','Civilization bonuses'],team:['團隊加成','Team bonus'],unique:['特色單位','Unique units'],tech:['特色科技','Unique technologies'],unverified:['',''],load:['文明資料載入失敗','Failed to load civilization data']};
 const txt=k=>{const x=STR[k];return x?(language==='both'?x.join(' / '):x[language==='en'?1:0]):k;};
 const name=u=>language==='en'?u.en:(language==='both'?u.name+' / '+u.en:u.name);
 const el=(tag,value)=>{const e=document.createElement(tag);e.textContent=value;return e;};
@@ -21,13 +21,13 @@ function renderProductionBonus(){
  const slug=catalog?.civs[civ]?.slug,notice=$('production-bonus-note');
  const messages={
    huns:'匈人：馬廄工作速度 +20%（團隊加成）。',
-   britons:'不列顛人：射箭場工作速度 +10%（目前版本；不是舊版 +20%）。',
+   britons:'不列顛人：射箭場工作速度 +10%。',
    goths:'哥德人：兵營工作速度 +20%（團隊加成）。',
    celts:'塞爾特人：攻城器製造所工作速度 +20%（團隊加成）。'
  };
- if(slug==='persians')notice.textContent=`已計入：波斯人城鎮中心與碼頭工作速度 +${Math.round((productionSpeed(109)-1)*100)}%（依時代）。其他加成尚未完整計算。`;
- else if(messages[slug])notice.textContent='已計入：'+messages[slug]+' 其他文明與隊友提供的加成尚未完整計算。';
- else notice.textContent='使用一般建築基礎生產時間；其他文明及隊友帶來的工作速度、單位成本折扣尚未全面計入。';
+ if(slug==='persians')notice.textContent=`已計入：波斯人城鎮中心與碼頭工作速度 +${Math.round((productionSpeed(109)-1)*100)}%（依時代）。`;
+ else if(messages[slug])notice.textContent='已計入：'+messages[slug]+' ';
+ else notice.textContent='基礎生產時間';
 }
 function options(){
  if(!catalog)return[];
@@ -75,7 +75,7 @@ function renderEcoTechs(){
  const select=$(group.control),level=type==='carry'?carryTech:(type==='wood'?woodTech:goldTech);
  [...select.options].forEach(o=>o.disabled=Number(o.value)>maxTechLevel(type));select.value=String(level);
  }
- $('eco-tech-note').textContent=`農田搬運估計效率 ×${TECH_GROUPS.carry.rates[carryTech].toFixed(2)}（社群測量近似）；伐木理論速率 ×${TECH_GROUPS.wood.rates[woodTech].toFixed(2)}、採金 ×${TECH_GROUPS.gold.rates[goldTech].toFixed(2)}。未模擬全部文明、走位、存放點與搬運對伐木／採金的效率影響。`;
+ $('eco-tech-note').textContent=`農田搬運估計效率 ×${TECH_GROUPS.carry.rates[carryTech].toFixed(2)}；伐木理論速率 ×${TECH_GROUPS.wood.rates[woodTech].toFixed(2)}、採金 ×${TECH_GROUPS.gold.rates[goldTech].toFixed(2)}。`;
 }
 const FARM_FOOD=[175,250,375,550];
 const FARM_TECH_IDS=[null,14,13,12];
@@ -97,7 +97,7 @@ function renderFarmTech(){
  const civSlug=catalog?.civs[civ]?.slug;
  const cost=civSlug==='teutons'?36:60;
  if(lastFarmCiv!==civ){$('farmWoodCost').value=String(cost);lastFarmCiv=civ;}
- $('farm-tech-note').textContent=`新農田容量 ${FARM_FOOD[farmLevel]} 食物；文明預設農田 ${cost} 木（可在進階欄調整；已建農田不一定取得完整容量）。`;
+ $('farm-tech-note').textContent=`新農田容量 ${FARM_FOOD[farmLevel]} 食物；文明預設農田 ${cost} 木（可在進階設定調整）。`;
 }
 function renderStartupCost(){
  if(!catalog)return;
@@ -113,7 +113,7 @@ function renderStartupCost(){
    for(const type of ['w','s','g'])total[type]+=(tcCost[type]||0)*(tcBuildings-1);
  }
  const note=$('startup-cost');
- note.textContent=`另需一次性建造資源：木材 ${total.w}、石頭 ${total.s}、黃金 ${total.g}。預設第一座 TC 已存在；只計新增建築的基礎成本，不含房屋、建築折扣及科技成本。`;
+ note.textContent=`另需一次性建造資源：木材 ${total.w}、石頭 ${total.s}、黃金 ${total.g}。第一座 TC 視為已建成；其他建築以基礎成本計算。`;
 }
 function number(id){const e=$(id);if(!e.value.trim())return NaN;const n=Number(e.value);return Number.isFinite(n)&&n>0?n:NaN;}
 function calculate(){if(!catalog)return;renderStartupCost();let r={f:number('farmRate'),w:number('woodRate'),g:number('goldRate')},cap=FARM_FOOD[farmLevel],farmWood=number('farmWoodCost');let error=Object.values(r).some(v=>!Number.isFinite(v))||!Number.isFinite(farmWood)?'採集速度及農田木材必須為正數 / Enter positive gathering rates and farm wood cost.':'';

@@ -4,11 +4,11 @@
 <title>AoE2 玩家百科｜文明、兵種、科技與進階操作</title>
 <link rel="icon" href="./brand.png"><link rel="stylesheet" href="./knowledge.css?v=20261210-learning32"></head>
 <body>
-<header class="top"><a href="./#review">← 返回戰情室</a><strong>AoE2 玩家百科</strong><a href="./casebook.html">公開首頁</a></header>
+<header class="top"><a href="./">← 返回戰情室</a><strong>AoE2 玩家百科</strong><a href="./">公開首頁</a></header>
 <main>
 <section class="hero">
 <h1>文明、兵種與科技，一頁掌握</h1>
-<p>快速查閱 56 個標準天梯文明、已按節點核對的兵種／科技／建築圖示、12 個實戰反制問題、8 套開局與轉型流程、10 張城堡到帝王的決策手冊、6 條五場爬分練習路線，以及新增 100 張具體戰況決策卡；兵種與科技參考資料。此頁僅顯示標準排名賽可使用的 56 個文明，不混入僅供劇情或特殊模式使用的文明與其專屬機制。圖示與名稱只用有來源的資料；完整科技樹可用性仍以實際遊戲版本為準。</p>
+<p>查文明、兵種、科技、建築與克制關係，練習開局、轉型和對戰決策。</p>
 <label for="search">搜尋文明、兵種、科技、建築與戰術</label>
 <input type="search" id="search" placeholder="例如：魏國、騎士、長槍、巨投、開局、2v2…" autocomplete="off">
 <div class="tabs" role="group" aria-label="內容類別">
@@ -24,14 +24,14 @@
 <button data-section="manual">城堡到帝王戰術手冊</button>
 <button data-section="study_paths">五場爬分訓練營</button>
 <button data-section="tactics100">100 項戰況決策百科</button></div>
-<p id="count" class="muted" role="status">正在讀取本機遊戲資料…</p>
+<p id="count" class="muted" role="status">正在載入資料…</p>
 <p class="muted" id="patch-notice">戰術建議為一般原則，請以當前遊戲文明科技樹核對可用兵種。</p>
-<p class="muted" id="reference-notice">兵種、科技與建築的圖片與中英文名稱，僅展示已核對的科技樹來源。</p>
-<details class="source-accuracy"><summary>查看 2026/12/11 資料正確性稽核與未核實範圍</summary><p>已逐項比對網站保存的 Siege Engineers 科技樹來源快照：56 個標準天梯文明、246 筆兵種基礎攻防資料、199 筆科技與 13 筆建築；與該份快照的數字及圖示索引沒有發現差異。這<strong>不是</strong>你目前安裝遊戲版本的實際傷害驗證，也不保證 100 張情境卡的每一條建議都適合所有文明。</p><p>2026/9/22 鮮卑劫掠者為 65 木／35 金；普通／精銳虎賁騎基礎血量為 110／125，另與已公布的官方更新核對。所有加成與反制仍需考慮文明科技、實際護甲與已安裝版本。<a href="https://github.com/hsien33/aoe2-warroom/blob/main/DATA_ACCURACY_AUDIT_2026-12-11.md">查看完整稽核範圍</a>。</p></details>
+<p class="muted" id="reference-notice"></p>
+
 </section>
 <section id="matchup-lab" class="matchup-lab" aria-labelledby="matchup-lab-title" hidden>
 <h2 id="matchup-lab-title">文明對位決策教室</h2>
-<p class="muted">選兩個文明及地圖，從本機已建立的文明對位戰術書產生分時代的應對流程。這是依文明加成與兵種特性整理的決策參考，不是補丁即時勝率或這場實際已出兵的證明。</p>
+<p class="muted">選兩個文明及地圖，比較文明特色與分時代策略。</p>
 <div class="matchup-controls">
 <label for="matchup-ours">我方文明<select id="matchup-ours"></select></label>
 <label for="matchup-rival">敵方文明<select id="matchup-rival"></select></label>
@@ -41,14 +41,14 @@
 <p id="matchup-status" role="status" class="muted">載入對位資料中…</p>
 <div id="matchup-guide" aria-live="polite"></div>
 </section>
-<section id="drill-section" hidden aria-labelledby="drill-title"><h2 id="drill-title">實戰決策訓練｜你會怎麼打？</h2><p class="muted">11 個虛構但貼近天梯的情境，先選擇你的決策，再看理由與下一場驗收方法。題目不是你的真實對局結果，也不會自動改寫你的復盤資料。</p><div id="drill-controls" class="drill-controls"><button id="drill-previous" type="button">上一題</button><span id="drill-progress" role="status"></span><button id="drill-next" type="button">下一題</button></div><div id="drill-card" aria-live="polite"></div></section>
-<section id="study-paths-section" hidden aria-labelledby="study-paths-title"><h2 id="study-paths-title">五場爬分訓練營｜選一條專心練</h2><p class="muted">六條原創五場練習路線：每場一個可執行的目標，搭配重播可核對的指令與延伸教學。勾選只在當前開啟頁面有效，不上傳、不保存成真實天梯成果。</p><div class="study-path-controls"><label for="study-path-choice">選擇訓練路線</label><select id="study-path-choice"></select><button type="button" id="study-path-reset">重設本條路線</button></div><div id="study-path-content" aria-live="polite"></div></section>
+<section id="drill-section" hidden aria-labelledby="drill-title"><h2 id="drill-title">實戰決策訓練｜你會怎麼打？</h2><p class="muted">11 道對戰情境題：選擇行動，再查看解釋。</p><div id="drill-controls" class="drill-controls"><button id="drill-previous" type="button">上一題</button><span id="drill-progress" role="status"></span><button id="drill-next" type="button">下一題</button></div><div id="drill-card" aria-live="polite"></div></section>
+<section id="study-paths-section" hidden aria-labelledby="study-paths-title"><h2 id="study-paths-title">五場爬分訓練營｜選一條專心練</h2><p class="muted">六條五場練習路線，每場集中訓練一個技巧。</p><div class="study-path-controls"><label for="study-path-choice">選擇訓練路線</label><select id="study-path-choice"></select><button type="button" id="study-path-reset">重設本條路線</button></div><div id="study-path-content" aria-live="polite"></div></section>
 <div id="tactics-controls" class="tactics-controls" hidden><label for="tactics-category">戰況分類</label><select id="tactics-category"><option value="">全部 10 類</option></select><span id="tactics-note" class="muted">按地圖、兵種或操作關鍵字搜尋；每張卡都有可核對的操作證據。</span></div>
-<section id="tactic-focus-section" class="tactic-focus-panel" hidden aria-labelledby="tactic-focus-title"><h2 id="tactic-focus-title">下一場實戰訓練卡</h2><p class="muted">從 100 項戰況決策中挑一項，拆成五個操作步驟。勾選只在目前頁面有效，不會修改對局資料。</p><div id="tactic-focus-content" aria-live="polite"></div><button id="tactic-focus-clear" type="button">結束這項練習</button></section>
-<section id="catalog-section"><div id="unit-filters" class="unit-filters" role="group" aria-label="兵種類型" hidden></div><p id="unit-filter-note" class="muted" hidden></p><div id="cards" class="cards" aria-live="polite"></div><button id="load-more" class="load-more" type="button" hidden>查看更多內容</button><p id="empty" hidden>目前沒有符合搜尋的項目，或這個圖示尚未有可靠的本機檔案。</p></section>
-<section class="sources"><h2>資料來源與驗證範圍</h2>
-<p>文明加成文字參考專案已保存的 AoE2 DE 繁體中文遊戲字串（尚未核實與目前安裝版本完全一致）；單位、科技及建築的中英文名稱與圖示對應來自 Siege Engineers 的繁中／英文遊戲字串與科技樹節點 picture_index；圖示來自 <a href="https://github.com/SiegeEngineers/aoe2techtree" target="_blank" rel="noopener noreferrer">Siege Engineers 科技樹</a>。遊戲圖示 © Microsoft，依遊戲內容使用規範作玩家社群用途，非微軟官方網站。</p>
-<p>兵種、科技、建築的名稱、成本和圖示依已核對的科技樹節點提供；尚未取得完整來源的條目不以其他圖片代替；<strong>不代表已驗證最新平衡補丁、文明可用科技或實際戰場存活數。</strong> 不具備資料的圖示會省略。</p>
+<section id="tactic-focus-section" class="tactic-focus-panel" hidden aria-labelledby="tactic-focus-title"><h2 id="tactic-focus-title">下一場實戰訓練卡</h2><p class="muted">從 100 項戰況決策中挑一項，拆成五個操作步驟。完成後可重新選擇下一項練習。</p><div id="tactic-focus-content" aria-live="polite"></div><button id="tactic-focus-clear" type="button">結束這項練習</button></section>
+<section id="catalog-section"><div id="unit-filters" class="unit-filters" role="group" aria-label="兵種類型" hidden></div><p id="unit-filter-note" class="muted" hidden></p><div id="cards" class="cards" aria-live="polite"></div><button id="load-more" class="load-more" type="button" hidden>查看更多內容</button><p id="empty" hidden>沒有符合搜尋的項目。</p></section>
+<section class="sources"><h2>資料來源</h2>
+<p>文明與單位資料：AoE2 DE 科技樹、Siege Engineers。圖示 © Microsoft。</p>
+
 <p><a href="https://www.ageofempires.com/learn-to-play/civilizations-game-modes-aoe2/" target="_blank" rel="noopener noreferrer">AoE2 官方文明／科技樹教學</a> · <a href="https://www.ageofempires.com/news/age-of-empires-ii-definitive-edition-update-188329/" target="_blank" rel="noopener noreferrer">官方平衡更新 188329（2026/10/27）</a> · <a href="https://www.aoe2coach.net/builds" target="_blank" rel="noopener noreferrer">開局流程參考</a></p>
 <p><a href="https://aoe2techtree.net/" target="_blank" rel="noopener noreferrer">完整科技樹</a> · <a href="https://captureage.com/cade/docs/cade-latest/match-statistics" target="_blank" rel="noopener noreferrer">CaptureAge 官方統計說明</a></p>
 </section>

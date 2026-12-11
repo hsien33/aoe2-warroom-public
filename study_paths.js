@@ -13,7 +13,7 @@ function render(){
  if(path.image){const img=node('img');img.src=path.image;img.alt='單位圖示';img.loading='lazy';img.decoding='async';img.addEventListener('error',()=>img.remove(),{once:true});heading.append(img);}
  const text=node('div');text.append(node('h3',path.title),node('small',(path.level||'')+' · '+(path.map||'')+' · '+(path.mode||'')));heading.append(text);
  fragment.append(heading,node('p',path.why));
- const status=node('p',undefined,'study-progress');status.textContent='本次頁面勾選 '+checked.size+'／5 場；不會自動保存，也不代表已驗證天梯勝負。';fragment.append(status);
+ const status=node('p',undefined,'study-progress');status.textContent='本次頁面勾選 '+checked.size+'／5 場。';fragment.append(status);
  const items=node('div',undefined,'study-game-list');
  path.games.forEach((game,index)=>{
   const item=node('article',undefined,'study-game');
