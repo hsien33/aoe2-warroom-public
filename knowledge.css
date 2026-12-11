@@ -287,3 +287,9 @@
  #unit-workspace.unit-mode .unit-selected-detail .entry{padding:4px 0 9px}
  #unit-workspace.unit-mode > .unit-selected-detail[hidden]{display:none}
 }
+
+/* A clear doorway to the full original opening-order laboratory. */
+.quick-goals .build-order-goal{border:1px solid #455d50;border-radius:9px;background:#202e28;color:#e8f1e8;padding:13px 17px;text-align:left;display:flex;flex-direction:column;text-decoration:none;gap:3px}
+.quick-goals .build-order-goal strong{font-size:1rem}
+.quick-goals .build-order-goal span{font-size:.78rem;color:#b3c7b8}
+.quick-goals .build-order-goal:hover{border-color:#b3d3b1}

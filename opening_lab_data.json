@@ -1,0 +1,566 @@
+{
+  "meta": {
+    "title": "戰情室原創開局練習庫",
+    "version": "2026-12-12",
+    "source": "本站原創逐步指引，參考常見對戰機制；非 AoE Buddy 教材複製。",
+    "reference": "https://aoebuddy.com/zh-hant/build-orders"
+  },
+  "builds": [
+    {
+      "id": "scout21",
+      "title": "21p 肉馬開局",
+      "category": "封建",
+      "maps": "開放陸圖",
+      "level": "入門",
+      "pop": "21p／20 村",
+      "timing": "9:30–10:00",
+      "goal": "斥候騷擾外露資源，保留升城選項",
+      "icon": "./aoe_original_hd/units/448.png",
+      "source": "https://aoebuddy.com/zh-hant/build-orders/02-1-stable-scouts",
+      "steps": [
+        {
+          "era": "黑暗",
+          "villagers": 6,
+          "action": "先保持 TC 持續生村，前六位採集羊或其他安全食物。",
+          "tip": "確保住房足夠，不要卡人口。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 9,
+          "action": "接下來安排三位伐木，建立第一座伐木場。",
+          "tip": "木材為兵營、馬廄與農田準備。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 10,
+          "action": "偵查後安全引第一頭野豬，將 TC 下食物採集接續好。",
+          "tip": "注意野豬引導路線，勿讓村民死亡。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 12,
+          "action": "補充 TC 下的食物採集，保持村民訓練不中斷。",
+          "tip": "偵察敵方木材與金礦位置。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 16,
+          "action": "安排漿果村民並蓋磨坊，開始讓食物來源分散。",
+          "tip": "不要一次讓太多人走到遠處。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 20,
+          "action": "第二頭野豬與食物安排好；補木材、房屋和必要農田。",
+          "tip": "準備點封前先確認 500 食物與織布。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 20,
+          "action": "以 20 村加偵察騎兵（21 人口）點封建。",
+          "tip": "若受到偷豬干擾，優先保持經濟不斷。"
+        },
+        {
+          "era": "升級中",
+          "villagers": 20,
+          "action": "利用升級時間建兵營，調整伐木與食物村民。",
+          "tip": "預留馬廄木材，別漏住房。"
+        },
+        {
+          "era": "封建",
+          "villagers": 22,
+          "action": "抵達封建先蓋馬廄，持續出村與斥候。",
+          "tip": "若敵方正攻擊，先保住 TC 及採集區。"
+        },
+        {
+          "era": "封建",
+          "villagers": 24,
+          "action": "用第一波斥候偵查對方沒有長槍兵的木材或金礦。",
+          "tip": "不要在 TC 火力下硬換。"
+        },
+        {
+          "era": "封建",
+          "villagers": 26,
+          "action": "敵人只有落單長槍時，優先繞路；健康斥候有包圍條件再評估短打。",
+          "tip": "不能把斥候兵數優勢當作必勝保證。"
+        },
+        {
+          "era": "封建",
+          "villagers": 28,
+          "action": "持續補農田、調整金礦；沒騷擾機會就停加斥候準備上城。",
+          "tip": "對方大量長槍才考慮配弓兵清長槍。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "上城後依敵人兵線決定騎士、輕騎兵或遠程配合。",
+          "tip": "檢查 TC 生村與馬廄出兵是否都持續。"
+        }
+      ]
+    },
+    {
+      "id": "archer20",
+      "title": "20p 單射箭場弓兵",
+      "category": "封建",
+      "maps": "開放陸圖",
+      "level": "入門",
+      "pop": "20p／19 村",
+      "timing": "8:50–9:30",
+      "goal": "以集結弓兵壓制經濟，避免被矛兵或斥候逐一抓掉",
+      "icon": "./aoe_original_hd/units/4.png",
+      "source": "https://aoebuddy.com/zh-hant/build-orders",
+      "steps": [
+        {
+          "era": "黑暗",
+          "villagers": 6,
+          "action": "前六位村民穩定採羊並不停生村。",
+          "tip": "早期住房和 TC 產村優先。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 9,
+          "action": "補伐木村民，為兵營與射箭場準備木材。",
+          "tip": "先偵查敵方資源區入口。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 12,
+          "action": "野豬食物接續後補 TC 下採食物村民。",
+          "tip": "務必避免 TC 閒置。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 16,
+          "action": "安排磨坊漿果與木材，開始準備採金。",
+          "tip": "木金雙線持續出弓。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 19,
+          "action": "完成住房與資源安排，點封建時保留木材。",
+          "tip": "實際時機依文明加成和地圖調整。"
+        },
+        {
+          "era": "升級中",
+          "villagers": 19,
+          "action": "升級期間建兵營，提前部署採金與射箭場木材。",
+          "tip": "封建到達前確認住房。"
+        },
+        {
+          "era": "封建",
+          "villagers": 21,
+          "action": "先蓋一座射箭場，開始連續生弓兵。",
+          "tip": "兵未集結前避免孤軍深入。"
+        },
+        {
+          "era": "封建",
+          "villagers": 24,
+          "action": "弓兵在安全位置集結，偵查敵方矛兵與馬廄。",
+          "tip": "遇斥候先用長槍兵守護。"
+        },
+        {
+          "era": "封建",
+          "villagers": 27,
+          "action": "弓兵與護衛一起向敵方外露資源施壓。",
+          "tip": "不要站在敵方 TC 下對射。"
+        },
+        {
+          "era": "封建",
+          "villagers": 30,
+          "action": "若矛兵成群，停止硬打；已有肉馬可切矛兵，弓兵打長槍。",
+          "tip": "勿只為少量矛兵盲目多蓋馬廄。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "有弩兵線的文明上城後優先檢查弩兵升級和攻城支援。",
+          "tip": "遇投石車時分散弩兵並留意防禦。"
+        }
+      ]
+    },
+    {
+      "id": "fc27",
+      "title": "27+2p 快速上城 Boom",
+      "category": "城堡",
+      "maps": "競技場／黑森林",
+      "level": "入門",
+      "pop": "27+2p",
+      "timing": "依圖與文明",
+      "goal": "封閉地圖發展經濟，確保城堡後農田與 TC 可持續運作",
+      "icon": "./aoe_original_hd/units/83.png",
+      "source": "https://aoebuddy.com/zh-hant/build-orders",
+      "steps": [
+        {
+          "era": "黑暗",
+          "villagers": 6,
+          "action": "先穩定 TC 食物採集，維持村民不斷生產。",
+          "tip": "封閉圖仍需留意前置壓力。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 11,
+          "action": "逐步增加伐木村民，準備房屋與磨坊。",
+          "tip": "留足木材給之後的封建建築。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 17,
+          "action": "安排野豬、羊和漿果食物線，農田視資源接續。",
+          "tip": "不要同時把食物村民全拉去遠處。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 23,
+          "action": "穩定食物與木材，開始準備上城需要的黃金。",
+          "tip": "偵查是否有早期壓牆可能。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 26,
+          "action": "達成準備的村民人口後點封建；不急著出封建快攻兵。",
+          "tip": "人口與時間依文明、地圖調整。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "蓋升城需要的建築並累積 800 食物、200 黃金。",
+          "tip": "資源不足時先修正農田和採金。"
+        },
+        {
+          "era": "升級中",
+          "villagers": null,
+          "action": "升城期間檢查房屋、木材配置和敵方前壓。",
+          "tip": "前置城堡可能改變後續優先順序。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "安全時規劃第二座 TC 或修道院，先處理木材和食物供應。",
+          "tip": "不能一次蓋太多 TC 卻沒有村民可生。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "必要時先出防禦兵處理敵方騷擾，再展開經濟。",
+          "tip": "能否安全設第三 TC 要看地圖。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "持續生村、補農田與經濟科技，留意對手升帝時間。",
+          "tip": "避免單純追 TC 數量而錯過守城。"
+        }
+      ]
+    },
+    {
+      "id": "scout_fc",
+      "title": "肉馬騷擾後轉城堡騎士",
+      "category": "城堡",
+      "maps": "阿拉伯／開放陸圖",
+      "level": "中階",
+      "pop": "19–21p 斥候開",
+      "timing": "視開局而定",
+      "goal": "封建少量斥候建立視野，將資源接到城堡騎士",
+      "icon": "./aoe_original_hd/units/38.png",
+      "source": "https://aoebuddy.com/zh-hant/build-orders",
+      "steps": [
+        {
+          "era": "黑暗",
+          "villagers": 6,
+          "action": "食物採集與 TC 生村持續運作。",
+          "tip": "先確保羊、野豬路線安全。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 9,
+          "action": "三位早期村民投入木材，為馬廄與農田存木。",
+          "tip": "排房屋避免卡人口。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": null,
+          "action": "繼續以食物為核心，準備封建點時代。",
+          "tip": "別因追求過快點封犧牲大量村民。"
+        },
+        {
+          "era": "升級中",
+          "villagers": null,
+          "action": "建兵營，預留馬廄木材。",
+          "tip": "敵方如果先快攻，優先守經濟。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "抵達封建蓋馬廄，少量斥候偵查及騷擾外露村民。",
+          "tip": "不要用斥候正面持續換長槍。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "建農田、維持 TC 生村，保留城堡經濟骨架。",
+          "tip": "沒有實際騷擾收益就停加斥候。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "補採金並準備升城建築，逐步儲存升城資源。",
+          "tip": "若正遭大量壓制，先補防守兵。"
+        },
+        {
+          "era": "升級中",
+          "villagers": null,
+          "action": "確認馬廄與金礦安全，規劃上城第一波騎士路線。",
+          "tip": "預先偵查敵長槍／駱駝與僧侶。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "第一批騎士先找外露經濟，避免在槍兵前排硬撞。",
+          "tip": "記得同時在 TC 排村。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "如果騎士被重裝長槍守死，已有弩兵可先清槍；需要時再建遠程產線。",
+          "tip": "別一股腦只補騎士。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "騎士打不進去時可轉控圖、攻城或升帝，而不是一直無效消耗。",
+          "tip": "觀察對方是否準備巨投。"
+        }
+      ]
+    },
+    {
+      "id": "maa",
+      "title": "封建裝甲步兵轉弓兵",
+      "category": "封建",
+      "maps": "阿拉伯／開放陸圖",
+      "level": "中階",
+      "pop": "20–22p",
+      "timing": "依文明而定",
+      "goal": "用早期步兵牽制，接弓兵成為後續火力",
+      "icon": "./aoe_original_hd/units/75.png",
+      "source": "https://aoebuddy.com/zh-hant/build-orders",
+      "steps": [
+        {
+          "era": "黑暗",
+          "villagers": 6,
+          "action": "穩定 TC 食物，保持村民持續生產。",
+          "tip": "需要更早預留兵營時間。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": 10,
+          "action": "補木材與野豬食物，評估是否能支付早期民兵成本。",
+          "tip": "不可犧牲住房與農田。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": null,
+          "action": "在合適位置建兵營，開始準備步兵升級與前線偵查。",
+          "tip": "偵查對方是否有後牆或早期矛兵。"
+        },
+        {
+          "era": "升級中",
+          "villagers": null,
+          "action": "研究步兵升級所需科技，安排封建射箭場資源。",
+          "tip": "不同文明可能有成本和升級差異。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "裝甲步兵先牽制對方木材或漿果，避免追進 TC。",
+          "tip": "能造成村民停工就已有效。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "射箭場完成後開始集結弓兵，把步兵當作先期擾亂。",
+          "tip": "不要讓少量弓兵孤立。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "敵方若有矛兵防線，尋找側路或搭配近戰兵處理。",
+          "tip": "不要在敵長槍旁送肉馬。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "上城後依文明科技樹決定弩兵或轉其他兵線。",
+          "tip": "先確認敵方投石車與騎兵。"
+        }
+      ]
+    },
+    {
+      "id": "arena_relic",
+      "title": "競技場快城搶聖物",
+      "category": "城堡",
+      "maps": "競技場",
+      "level": "中階",
+      "pop": "27+2p 參考",
+      "timing": "依文明而定",
+      "goal": "搶聖物前先確保僧侶與護衛能活著返回",
+      "icon": "./aoe_verified_icons/units/125.png",
+      "source": "https://aoebuddy.com/zh-hant/build-orders",
+      "steps": [
+        {
+          "era": "黑暗",
+          "villagers": null,
+          "action": "黑暗期以安全的食物與木材經濟準備快城。",
+          "tip": "競技場牆外仍要偵查。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "建升城建築，累積 800 食物與 200 黃金。",
+          "tip": "不要超量蓋不必要的建築。"
+        },
+        {
+          "era": "升級中",
+          "villagers": null,
+          "action": "準備修道院木材並規劃第一個聖物位置。",
+          "tip": "留意敵方快城堡兵。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "修道院完成後出僧侶，搭配輕騎兵或其他安全護衛。",
+          "tip": "無護衛僧侶容易被騎兵切掉。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "第一趟優先拿距離近而安全的聖物。",
+          "tip": "不要為了遠處聖物送掉僧侶。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "持續監看敵方搶聖物部隊與前置建築。",
+          "tip": "敵快帝時要調整僧侶投資。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "根據聖物控制與敵方兵種決定轉 TC 或帝王攻城。",
+          "tip": "勝負不只由聖物數決定。"
+        }
+      ]
+    },
+    {
+      "id": "team_archer",
+      "title": "2v2 外家弓兵配騎兵",
+      "category": "封建",
+      "maps": "2v2 開放圖",
+      "level": "中階",
+      "pop": "19–21p",
+      "timing": "團戰首波",
+      "goal": "隊友騎兵清矛兵，我方弓兵射長槍，兩人同時到場",
+      "icon": "./aoe_original_hd/units/4.png",
+      "source": "https://aoebuddy.com/zh-hant/build-orders",
+      "steps": [
+        {
+          "era": "黑暗",
+          "villagers": null,
+          "action": "與隊友確定誰負責遠程、誰負責騎兵，彼此交換對方文明情報。",
+          "tip": "不要兩人都只出被同一兵種剋制的軍隊。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": null,
+          "action": "遠程位準備木材與黃金，騎兵位準備食物與馬廄。",
+          "tip": "保持 TC 生村。"
+        },
+        {
+          "era": "升級中",
+          "villagers": null,
+          "action": "安排兵營／射箭場時點，預先確認首攻集合位置。",
+          "tip": "讓隊友知道你何時能出兵。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "弓兵和隊友騎兵一起向同一敵方資源區壓制。",
+          "tip": "分散各打各的容易被逐一擊破。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "對方有矛兵時騎兵處理，遇長槍時弓兵先射長槍。",
+          "tip": "戰鬥時兩人不要互相阻擋走位。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "上城後一起安排騎士、弩兵和攻城器的到場節奏。",
+          "tip": "兵力集中但經濟仍要持續。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "對方雙城堡或攻城前壓時，兩人共同決定防守或推進。",
+          "tip": "先找攻城護衛，別直接硬換。"
+        }
+      ]
+    },
+    {
+      "id": "blackforest",
+      "title": "黑森林經濟發展",
+      "category": "城堡",
+      "maps": "黑森林／封閉陸圖",
+      "level": "入門",
+      "pop": "安全經濟",
+      "timing": "依圖而定",
+      "goal": "封閉地圖的經濟發展與缺口防守同步進行",
+      "icon": "./aoe_original_hd/units/83.png",
+      "source": "https://aoebuddy.com/zh-hant/build-orders",
+      "steps": [
+        {
+          "era": "黑暗",
+          "villagers": null,
+          "action": "先以食物採集和 TC 持續生村為核心，必要時建立安全通道。",
+          "tip": "不要忽略通往自己木材的敵方入口。"
+        },
+        {
+          "era": "黑暗",
+          "villagers": null,
+          "action": "地圖有魚則評估是否適合投入碼頭與漁船。",
+          "tip": "無水或水線不安全時不要硬造碼頭。"
+        },
+        {
+          "era": "封建",
+          "villagers": null,
+          "action": "封建期視敵前壓補牆與軍事建築，維持安全經濟。",
+          "tip": "長牆無守軍不代表安全。"
+        },
+        {
+          "era": "升級中",
+          "villagers": null,
+          "action": "準備城堡時代所需木材與農田，留意隊友是否在前線受壓。",
+          "tip": "不為了個人快城放棄隊友。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "安全時逐步增加 TC、農田與採石，持續生村。",
+          "tip": "確保每座 TC 都有足夠食物。"
+        },
+        {
+          "era": "城堡",
+          "villagers": null,
+          "action": "偵查敵方巨投、城堡與弩砲路線，預留轉攻城選項。",
+          "tip": "不要到敵已出巨投才開始想升帝。"
+        },
+        {
+          "era": "帝王",
+          "villagers": null,
+          "action": "準備攻城與主力兵線，配隊友一起穿過狹口推進。",
+          "tip": "重點是合兵時間與補給。"
+        }
+      ]
+    }
+  ]
+}
