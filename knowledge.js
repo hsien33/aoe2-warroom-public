@@ -41,7 +41,8 @@ const COUNTER_SOURCES={
  math:{name:'AOE Scout：封建／城堡兵種傷害計算',url:'https://aoescout.com/blog/age-of-empires-2-de/aoe2-counter-units-by-the-numbers',what:'基礎攻擊、額外傷害、未升級單位的每次命中傷害'},
  opening:{name:'AoE2 Guide：Hera 斥候轉矛兵開局',url:'https://aoe2.guide/19-pop-scouts-into-skirmishers/',what:'當斥候不再能有效突入時，轉為其他產線的開局案例'},
  discussion:{name:'Age of Empires 論壇：斥候是否續出與轉兵',url:'https://forums.ageofempires.com/t/help-me-creating-my-own-playstyle/197976',what:'依敵方長槍、圍牆、傷害決定加斥候或上城的玩家討論'},
- strategy:{name:'AoE2 Guide：兵種相剋指南',url:'https://aoe2.guide/counter-guide/',what:'各類兵種的基本剋制和常見反制配置'}
+ strategy:{name:'AoE2 Guide：兵種相剋指南',url:'https://aoe2guide.com/en/counters/',what:'各類兵種的基本剋制及常見反制配置'},
+ detailed:{name:'AoE2 Guide：封建與城堡相剋原理',url:'https://aoe2guide.com/en/blog/unit-counters-explained/',what:'兵種護甲、傷害與速度之間的關係'}
 };
 function counterRoles(item){
  const sides=COUNTER_SIDES[item.key];if(!sides)return null;
@@ -53,7 +54,7 @@ function counterRoles(item){
 }
 function counterSourcePanel(item){
  const details=el('details',undefined,'counter-sources');details.append(el('summary','這些建議根據什麼資料？'));
- const sources=item.key==='scouts_against_spears'?['official','math','opening','discussion']:['official','strategy','math'];
+ const sources=item.key==='scouts_against_spears'?['official','math','opening','discussion']:['official','strategy','detailed','math'];
  const intro=el('p','單位基本相剋與數值來自下列資料；「首選／次選」的排序及兵量情境是本站整理的戰術判斷，不是原作者逐字推薦，也不是實戰勝率或模擬結果。');details.append(intro);
  const ul=el('ul');for(const id of sources){const entry=COUNTER_SOURCES[id],li=el('li');const link=el('a',entry.name);link.href=entry.url;link.target='_blank';link.rel='noopener noreferrer';li.append(link,el('small',' — '+entry.what));ul.append(li);}
  details.append(ul);return details;
@@ -89,6 +90,35 @@ function scoutScenarioPanel(){
   result.replaceChildren();for(const [label,msg] of [['當下首選',title],['實際操作',steps],['什麼時候才轉兵',backup]]){const block=el('div',undefined,'scout-result-line');block.append(el('strong',label),el('p',msg));result.append(block);}};
  for(const select of [ours,theirs,health,covered])select.addEventListener('change',update);update();return panel;
 }
+// Small-battle decision gates: existing army first, production transition only when needed.
+// Thresholds are coaching heuristics, not a combat simulator or guaranteed engagements.
+function encounterAdvice(key,number,upgrades,protectedEnemy){
+ if(key==='archers_against_skirmishers'){
+  if(protectedEnemy)return ['我方弓兵先撤，不直接讓騎兵衝進長槍護衛','先退到安全地帶，確認敵方護衛兵位置。已有斥候可繞路，沒有就暫時保留弓兵。','對面矛兵與長槍一起守住所有路口時，才補可用的近戰兵或考慮升城後的投石車。'];
+  if(number==='few')return ['敵方只有少量矛兵：先用現有部隊找另一側','弓兵保持距離不要硬換矛兵；已有健康斥候就繞側清矛兵，弓兵繼續找外露村民。','若多處持續增加矛兵再考慮轉肉馬，沒有必要看到第一隻就蓋馬廄。'];
+  return ['敵方矛兵持續增多：用騎兵或近戰兵處理','若已有馬廄，維持斥候／輕騎兵生產壓矛兵；弓兵負責支援和打村民。','沒有馬廄且已上城，可以評估投石車；但別在缺少護衛時單送攻城器。'];
+ }
+ if(key==='knights_against_pikes'){
+  if(protectedEnemy)return ['不要讓我方騎士進入敵長槍與城堡／TC 交叉火力','騎士先退開，改尋找沒有守軍的金礦、木材或落單村民，不正面硬衝。','若敵方處處有槍兵和牆，才加弩兵或弩砲去清槍，再由騎士騷擾。'];
+  if(number==='few'&&upgrades==='healthy')return ['敵方只有一兩隻槍兵：騎士先繞過去找村民','先探槍兵站位；若能分離孤立槍兵、又有明顯兵量與血量優勢，才短打集火。','不要為一兩隻槍兵立刻放棄騎士產線；對面持續補槍或封牆後，再補弩兵／弩砲。'];
+  if(upgrades==='hurt')return ['騎士已經受傷：先退到安全地帶','用健康騎士偵查敵方另一側，殘血騎士不再頂長槍；等待部隊集結。','敵人長槍成群時，出弩兵或弩砲清槍，保留騎士打村民。'];
+  return ['槍兵形成防線：不要正面硬換','騎士先繞開，偵查敵方資源與後方；既有弩兵能打長槍就先利用，不須盲目加建新射箭場。','射箭場已存在就升弩兵；沒有遠程產線而且資源合適時再考慮弩砲。'];
+ }
+ return null;
+}
+function otherEncounterPanel(item){
+ const panel=el('section',undefined,'scout-scenario other-encounter');
+ panel.append(el('h3','先判斷數量與站位，再決定要不要轉兵'));
+ const inputs=el('div',undefined,'scout-input-grid');
+ function select(label,options){const wrapper=el('label');wrapper.append(el('span',label));const control=el('select');for(const [value,name] of options){const option=el('option',name);option.value=value;control.append(option);}wrapper.append(control);inputs.append(wrapper);return control;}
+ const amount=select('敵方兵量',[['few','1–2 隻'],['many','3 隻以上／成群']]);
+ const healthy=select('我方主力血量',[['healthy','大多健康'],['hurt','已有殘血兵']]);
+ const cover=select('敵方有無護衛',[['open','沒有，外露資源旁'],['cover','有長槍／TC／城堡等保護']]);
+ const result=el('div',undefined,'scout-decision');panel.append(inputs,result);
+ const update=()=>{const advice=encounterAdvice(item.key,amount.value,healthy.value,cover.value==='cover');result.replaceChildren();if(!advice)return;
+  for(const [label,content] of [['首選做法',advice[0]],['實際操作',advice[1]],['何時轉兵',advice[2]]]){const block=el('div',undefined,'scout-result-line');block.append(el('strong',label),el('p',content));result.append(block);}};
+ for(const control of [amount,healthy,cover])control.addEventListener('change',update);update();return panel;
+}
 function civCounterOptions(key){
  const civ=$('counter-civ').value,age=$('counter-age').value;
  if(!civ||!counterCivChoices)return null;
@@ -109,7 +139,7 @@ function renderCounterSpecific(item,article){
  }
  for(let i=0;i<options.length;i++){
   const choice=options[i],block=el('div',undefined,'practical-choice '+(i===0?'is-best':''));
-  block.append(el('h3',i===0?'首選做法':'次選做法'));
+  block.append(el('h3',(['archers_against_skirmishers','knights_against_pikes'].includes(item.key)?(i===0?'需要轉兵時：優先選':'需要轉兵時：替代選'):(i===0?'首選做法':'次選做法'))));
   const heading=el('div',undefined,'counter-unit-title');
   if(choice.image){const thumb=image(choice.image,choice.unitName);if(thumb)heading.append(thumb);}
   const text=el('span');text.append(el('b',choice.unitName),el('small','｜'+choice.building));heading.append(text);block.append(heading);
@@ -119,7 +149,8 @@ function renderCounterSpecific(item,article){
   link.href='./economy_lab.html?'+params.toString();
   block.append(link);panel.append(block);
  }
- if(options.length<2)panel.append(el('p','目前科技樹只找到一種符合此戰況的生產選擇，不會另列無法生產的兵種。','counter-missing'));
+ if(['archers_against_skirmishers','knights_against_pikes'].includes(item.key))panel.prepend(el('p','以下是「確定要轉兵時」的文明可用兵種，不表示當下就必須蓋新建築。','counter-missing'));
+if(options.length<2)panel.append(el('p','目前科技樹只找到一種符合此戰況的生產選擇，不會另列無法生產的兵種。','counter-missing'));
  article.append(panel);
 }
 function setupCounterCivs(){
@@ -327,6 +358,7 @@ if(icons.childNodes.length)article.append(icons);
 const sideRow=counterRoles(item);if(sideRow)article.append(sideRow);
 article.append(el('small','適用時代：'+(item.stage||'')));
 if(item.key==='scouts_against_spears')article.append(scoutScenarioPanel());
+else if(['archers_against_skirmishers','knights_against_pikes'].includes(item.key)){article.append(otherEncounterPanel(item));if($('counter-civ').value)renderCounterSpecific(item,article);}
 else if($('counter-civ').value){renderCounterSpecific(item,article);}else{
 for(const [heading,value] of [['首選做法',item.best||item.response],['次選做法',item.second||item.check],['實際操作順序',item.steps||item.practice]]){
  if(!value)continue;
