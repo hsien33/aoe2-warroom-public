@@ -449,30 +449,98 @@ if(typeof item.seconds==='number')article.append(el('small','訓練／研究時�
 return article;
 }
 function source(){if(section==='playbook')return(data?.playbook||[]).map(item=>{const group=item.icon_type==='unit'?'units':item.icon_type==='tech'?'techs':'buildings';return {...item,image:data?.[group]?.find(x=>x.id===item.icon_id)?.image};});return data?.[section]||[];}
+// Upgrade trees are derived from the ranked civilization trees' upgradeFrom
+// edges, not from alphabetical order or guessed similarities.
+const UPGRADE_ROOT_PRIORITY=[4,39,7,5,38,448,329,93,74,280,279,13,17,21];
+function unitUpgradeRoot(id){
+ let current=Number(id),seen=new Set();
+ while(!seen.has(current)){
+  seen.add(current);
+  const parent=Number(data?.unit_upgrade_parent?.[String(current)]||0);
+  if(!parent||parent===current)break;
+  current=parent;
+ }
+ return current;
+}
+function unitUpgradeDepth(id){
+ let current=Number(id),depth=0,seen=new Set();
+ while(!seen.has(current)){
+  seen.add(current);
+  const parent=Number(data?.unit_upgrade_parent?.[String(current)]||0);
+  if(!parent||parent===current)break;
+  depth++;current=parent;
+ }
+ return depth;
+}
+function unitUpgradeGroups(selected){
+ const selectedRoots=new Set(selected.map(u=>unitUpgradeRoot(u.id)));
+ const groups=new Map();
+ for(const unit of data?.units||[]){
+  const root=unitUpgradeRoot(unit.id);
+  if(!selectedRoots.has(root))continue;
+  if(!groups.has(root))groups.set(root,[]);
+  groups.get(root).push(unit);
+ }
+ return [...groups.entries()].sort((a,b)=>{
+  const ai=UPGRADE_ROOT_PRIORITY.indexOf(a[0]),bi=UPGRADE_ROOT_PRIORITY.indexOf(b[0]);
+  if(ai!==-1||bi!==-1)return (ai<0?1000:ai)-(bi<0?1000:bi);
+  const aunit=a[1].find(u=>u.id===a[0])||a[1][0];
+  const bunit=b[1].find(u=>u.id===b[0])||b[1][0];
+  return Number(isCivilizationUnit(aunit))-Number(isCivilizationUnit(bunit))||String(aunit.name_zh).localeCompare(String(bunit.name_zh),'zh-Hant');
+ }).map(([root,units])=>{
+  units.sort((a,b)=>unitUpgradeDepth(a.id)-unitUpgradeDepth(b.id)||Number(a.id)-Number(b.id));
+  return {root,units};
+ });
+}
 function compactUnitTile(item){
  const tile=el('button',undefined,'unit-pick-tile');tile.type='button';
  tile.dataset.unitId=String(item.id);
- tile.setAttribute('aria-label','查看 '+(item.name_zh||item.name)+' 的兵種數據');
+ tile.setAttribute('aria-label','查看 '+(item.name_zh||item.name)+' 完整兵種數據');
  tile.setAttribute('aria-pressed',String(String(selectedUnitId)===String(item.id)));
- const pic=image(item.image,item.name_zh||item.name||'兵種');if(pic)tile.append(pic);
+ const pic=image(item.image,item.name_zh||item.name||'兵種');if(pic){pic.loading='lazy';tile.append(pic);}
  tile.append(el('span',item.name_zh||item.name||item.name_en||'未知單位','unit-pick-name'));
- tile.addEventListener('click',()=>{
-  if(String(selectedUnitId)===String(item.id)){selectedUnitId=null;}else{selectedUnitId=item.id;}
-  showUnitDetail();
- });
+ const age=Number(data?.unit_min_ages?.[String(item.id)]||0);
+ if(age)tile.append(el('small',({1:'黑暗',2:'封建',3:'城堡',4:'帝王'})[age]+'時代','unit-pick-age'));
+ tile.addEventListener('click',()=>{selectedUnitId=item.id;showUnitDetail();});
  return tile;
+}
+function unitUpgradeLine(group){
+ const line=el('section',undefined,'unit-upgrade-line');
+ const root=group.units.find(u=>Number(u.id)===Number(group.root))||group.units[0];
+ line.append(el('h4',(root.name_zh||root.name)+'系','unit-line-title'));
+ const track=el('div',undefined,'unit-upgrade-track');
+ for(const [i,item] of group.units.entries()){
+  if(i)track.append(el('span','→','unit-upgrade-arrow'));
+  track.append(compactUnitTile(item));
+ }
+ line.append(track);return line;
 }
 function showUnitDetail(){
  const detail=$('unit-selected-detail');if(!detail)return;
+ if(section!=='units'){if(detail.parentElement!==$('unit-workspace'))$('unit-workspace').append(detail);detail.hidden=true;detail.replaceChildren();return;}
+ detail.hidden=false;
  const item=(data?.units||[]).find(u=>String(u.id)===String(selectedUnitId));
- if(section!=='units'||!item){detail.hidden=true;detail.replaceChildren();}
- else{
-  detail.hidden=false;detail.replaceChildren();
-  const close=el('button','關閉詳細資料 ×','unit-detail-close');close.type='button';close.addEventListener('click',()=>{selectedUnitId=null;showUnitDetail();});
-  detail.append(close,card(item,'units'));
+ detail.replaceChildren();
+ if(item){
+  const article=card(item,'units');
+  const combat=article.querySelector('.unit-combat-button');
+  if(combat)combat.click(); // Show counters, weakness and damage immediately on selection.
+  detail.append(article);
+ }else{
+  const placeholder=el('div',undefined,'unit-detail-placeholder');
+  placeholder.append(el('h3','兵種詳細介紹'));
+  placeholder.append(el('p','請從左邊的升級路線選擇一隻兵，這裡會立即顯示成本、剋制、弱點與傷害加成。'));
+  detail.append(placeholder);
  }
  document.querySelectorAll('.unit-pick-tile').forEach(tile=>tile.setAttribute('aria-pressed',String(tile.dataset.unitId===String(selectedUnitId))));
- if(!detail.hidden)detail.scrollIntoView({behavior:'auto',block:'start'});
+ const mobile=window.matchMedia('(max-width: 900px)').matches;
+ if(mobile && item){
+  const selectedTile=[...document.querySelectorAll('.unit-pick-tile')].find(t=>t.dataset.unitId===String(item.id));
+  const selectedLine=selectedTile?.closest('.unit-upgrade-line');
+  if(selectedLine)selectedLine.after(detail);
+ }else if(detail.parentElement!==$('unit-workspace'))$('unit-workspace').append(detail);
+ if(mobile && !item)detail.hidden=true;
+ if(item && mobile)detail.scrollIntoView({behavior:'auto',block:'start'});
 }
 function unitMatch(item){return unitCategory==='全部'||(unitCategory==='堡兵'?isCivilizationUnit(item):unitType(item)===unitCategory);}
 function renderUnitFilters(){const box=$('unit-filters'),note=$('unit-filter-note');$('unit-quick-controls').hidden=section!=='units';if(section!=='units'){box.hidden=true;note.hidden=true;return;}
@@ -502,15 +570,19 @@ const filtered=section==='units'&&quickFilter?matches.filter(item=>(String(item.
 const ordered=section==='counters'?[...filtered].sort((a,b)=>counterAgeForCard(a.key)-counterAgeForCard(b.key)):section==='units'?filtered.filter(item=>searchAllUnits||unitMatch(item)).sort((a,b)=>Number(isCivilizationUnit(a))-Number(isCivilizationUnit(b)) || String(a.name_en||'').localeCompare(String(b.name_en||''))):filtered;
 const items=ordered.slice(0,section==='civs'?ordered.length:section==='units'?Math.max(visible,48):visible);
 const frag=document.createDocumentFragment();let lastType='';
-for(const item of items){if(section==='counters'){const age=counterAgeLabel(item.key);if(age!==lastType){frag.append(el('h3',age+'時代常見問題','counter-era-heading'));lastType=age;}}if(section==='units'&&!searchAllUnits){const kind=isCivilizationUnit(item)?'文明特色兵種':'通用兵種';if(kind!==lastType){frag.append(el('h3',kind,'unit-section-heading'));lastType=kind;}}frag.append(section==='units'?compactUnitTile(item):card(item,section));}
+if(section==='units'){
+ for(const group of unitUpgradeGroups(ordered)){frag.append(unitUpgradeLine(group));}
+}else for(const item of items){if(section==='counters'){const age=counterAgeLabel(item.key);if(age!==lastType){frag.append(el('h3',age+'時代常見問題','counter-era-heading'));lastType=age;}}if(section==='units'&&!searchAllUnits){const kind=isCivilizationUnit(item)?'文明特色兵種':'通用兵種';if(kind!==lastType){frag.append(el('h3',kind,'unit-section-heading'));lastType=kind;}}frag.append(card(item,section));}
+if($('unit-selected-detail').parentElement===$('cards'))$('unit-workspace').append($('unit-selected-detail'));
 $('cards').replaceChildren(frag);
-const shown=items.length,total=ordered.length;
+const shown=section==='units'?ordered.length:items.length,total=ordered.length;
 $('cards').classList.toggle('civ-overview-grid',section==='civs');
 $('cards').classList.toggle('counter-cards',section==='counters');
 $('cards').classList.toggle('unit-picker-grid',section==='units');
+$('unit-workspace').classList.toggle('unit-mode',section==='units');
 showUnitDetail();
 $('count').textContent=(section==='units'?(searchAllUnits?'兵種搜尋（跨全部類別）':'兵種分類：'+unitCategory):section==='civs'?'文明總覽（點選文明可一次展開完整資料）':section==='tactics100'?'戰況決策百科':section==='manual'?'實戰手冊':section==='playbook'?'教練觀念':section==='counters'?'實戰反制':section==='build_orders'?'開局流程':'搜尋結果')+'：目前顯示 '+shown+'／'+total+' 筆；圖示依需要逐批載入。';
-$('load-more').hidden=shown>=total;
+$('load-more').hidden=section==='units'||shown>=total;
 $('load-more').textContent='再顯示 '+Math.min(18,total-shown)+' 筆';
 $('empty').hidden=items.length>0;
 for(const btn of document.querySelectorAll('[data-section]'))btn.setAttribute('aria-pressed',String(btn.dataset.section===section));
