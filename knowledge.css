@@ -157,3 +157,16 @@
 .counter-sources a{color:#e0c58c;text-underline-offset:3px}
 .counter-sources ul{padding-left:20px}
 @media(max-width:440px){.scout-scenario{padding:12px}.scout-input-grid{gap:9px}.scout-input-grid select{padding:7px 4px;font-size:.84rem}.counter-side{padding:10px}.counter-side span{font-size:.9rem}}
+
+/* The question defines the era. Group issues by era; no extra era selector. */
+.counter-era-heading{grid-column:1/-1;margin:22px 0 3px;border-bottom:1px solid #4b5963;padding-bottom:10px;color:#e7dec9;font-size:1.25rem}
+
+/* Static scenarios: one glance at familiar battle patterns, no encounter forms. */
+.counter-situation-list{margin:14px 0;padding:2px 0;border-top:1px solid #53636c}
+.counter-situation-list>h3{font-size:1.04rem;color:#d8c092;margin:17px 0 10px}
+.counter-situation-row{padding:15px 0;border-top:1px solid #3f4c55}
+.counter-situation-row:first-of-type{border-top:2px solid #c3a16a}
+.counter-situation-row h4{font-size:1rem;margin:0 0 7px;color:#e5cc9c;line-height:1.45}
+.counter-situation-row p{font-size:.96rem;line-height:1.68;margin:0;color:#ebeeed}
+.counter-specific{margin-top:20px}
+@media(max-width:650px){.counter-situation-row{padding:13px 0}.counter-situation-row h4{font-size:.98rem}.counter-situation-row p{font-size:.94rem}}

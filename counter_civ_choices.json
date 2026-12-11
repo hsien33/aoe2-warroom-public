@@ -11,6 +11,7 @@
       "name": "不列顛人",
       "id": "1",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -51,6 +52,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -192,6 +194,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -410,6 +430,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -582,6 +620,7 @@
       "name": "法蘭克人",
       "id": "2",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -622,6 +661,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -763,6 +803,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -981,6 +1039,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -1153,6 +1229,7 @@
       "name": "哥德人",
       "id": "3",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -1193,6 +1270,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -1334,6 +1412,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -1552,6 +1648,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -1724,6 +1838,7 @@
       "name": "條頓人",
       "id": "4",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -1764,6 +1879,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -1905,6 +2021,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -2107,6 +2241,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -2279,6 +2431,7 @@
       "name": "日本人",
       "id": "5",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -2319,6 +2472,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -2460,6 +2614,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -2678,6 +2850,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -2850,6 +3040,7 @@
       "name": "中國人",
       "id": "6",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -2890,6 +3081,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -3031,6 +3223,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -3249,6 +3459,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -3421,6 +3649,7 @@
       "name": "拜占庭人",
       "id": "7",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -3461,6 +3690,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -3602,6 +3832,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -3820,6 +4068,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -3992,6 +4258,7 @@
       "name": "波斯人",
       "id": "8",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -4032,6 +4299,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -4173,6 +4441,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -4391,6 +4677,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -4563,6 +4867,7 @@
       "name": "薩拉森人",
       "id": "9",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -4603,6 +4908,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -4744,6 +5050,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -4962,6 +5286,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -5134,6 +5476,7 @@
       "name": "土耳其人",
       "id": "10",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -5174,6 +5517,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -5315,6 +5659,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -5533,6 +5895,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -5705,6 +6085,7 @@
       "name": "維京人",
       "id": "11",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -5745,6 +6126,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -5886,6 +6268,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -6104,6 +6504,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -6276,6 +6694,7 @@
       "name": "蒙古人",
       "id": "12",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -6316,6 +6735,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -6457,6 +6877,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -6675,6 +7113,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -6847,6 +7303,7 @@
       "name": "塞爾特人",
       "id": "13",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -6887,6 +7344,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -7028,6 +7486,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -7246,6 +7722,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -7418,6 +7912,7 @@
       "name": "西班牙人",
       "id": "14",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -7458,6 +7953,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -7599,6 +8095,24 @@
               "image": "./aoe_hd_icons/units/77.png",
               "building": "兵營",
               "action": "長劍兵從前線清槍兵，騎士改找村民",
+              "role": "infantry"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 77,
+              "unitName": "長劍兵",
+              "image": "./aoe_hd_icons/units/77.png",
+              "building": "兵營",
+              "action": "劍兵近戰打戟兵，重騎兵找外露村民",
               "role": "infantry"
             }
           ],
@@ -7810,6 +8324,24 @@
               "building": "兵營",
               "action": "長劍兵從前線清槍兵，騎士改找村民",
               "role": "infantry"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
             }
           ],
           "knights_against_camels": [
@@ -7973,6 +8505,7 @@
       "name": "阿茲特克人",
       "id": "15",
       "scoutCavalryAvailable": false,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -8004,6 +8537,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -8120,6 +8654,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -8272,6 +8824,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -8396,6 +8966,7 @@
       "name": "Maya",
       "id": "16",
       "scoutCavalryAvailable": false,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -8427,6 +8998,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -8543,6 +9115,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -8698,6 +9288,24 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
+              "role": "ranged"
+            }
+          ],
           "knights_against_camels": [
             {
               "unitId": 359,
@@ -8819,6 +9427,7 @@
       "name": "匈人",
       "id": "17",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -8859,6 +9468,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -9000,6 +9610,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -9218,6 +9846,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -9390,6 +10036,7 @@
       "name": "朝鮮人",
       "id": "18",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -9430,6 +10077,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -9571,6 +10219,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -9789,6 +10455,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -9961,6 +10645,7 @@
       "name": "義大利人",
       "id": "19",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -10001,6 +10686,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -10142,6 +10828,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -10360,6 +11064,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -10532,6 +11254,7 @@
       "name": "印度斯坦人",
       "id": "20",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -10572,6 +11295,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -10713,6 +11437,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -10907,6 +11649,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -11071,6 +11831,7 @@
       "name": "印加",
       "id": "21",
       "scoutCavalryAvailable": false,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -11094,6 +11855,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -11193,6 +11955,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -11332,6 +12112,24 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
+              "role": "ranged"
+            }
+          ],
           "knights_against_camels": [
             {
               "unitId": 359,
@@ -11445,6 +12243,7 @@
       "name": "馬札爾人",
       "id": "22",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -11485,6 +12284,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -11626,6 +12426,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -11844,6 +12662,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -12016,6 +12852,7 @@
       "name": "斯拉夫人",
       "id": "23",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -12056,6 +12893,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -12197,6 +13035,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -12415,6 +13271,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -12587,6 +13461,7 @@
       "name": "葡萄牙人",
       "id": "24",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -12627,6 +13502,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -12768,6 +13644,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -12986,6 +13880,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -13158,6 +14070,7 @@
       "name": "衣索比亞人",
       "id": "25",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -13198,6 +14111,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -13339,6 +14253,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -13557,6 +14489,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -13729,6 +14679,7 @@
       "name": "馬利人",
       "id": "26",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -13769,6 +14720,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -13910,6 +14862,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -14128,6 +15098,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -14300,6 +15288,7 @@
       "name": "柏柏人",
       "id": "27",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -14340,6 +15329,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -14481,6 +15471,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -14699,6 +15707,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -14871,6 +15897,7 @@
       "name": "高棉人",
       "id": "28",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -14911,6 +15938,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -15052,6 +16080,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -15270,6 +16316,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -15442,6 +16506,7 @@
       "name": "馬來人",
       "id": "29",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -15482,6 +16547,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -15623,6 +16689,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -15841,6 +16925,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -16013,6 +17115,7 @@
       "name": "緬甸人",
       "id": "30",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -16053,6 +17156,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -16194,6 +17298,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -16412,6 +17534,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -16584,6 +17724,7 @@
       "name": "越南人",
       "id": "31",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -16624,6 +17765,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -16765,6 +17907,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -16983,6 +18143,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -17155,6 +18333,7 @@
       "name": "保加利亞人",
       "id": "32",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -17195,6 +18374,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -17336,6 +18516,24 @@
               "image": "./aoe_hd_icons/units/77.png",
               "building": "兵營",
               "action": "長劍兵從前線清槍兵，騎士改找村民",
+              "role": "infantry"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 77,
+              "unitName": "長劍兵",
+              "image": "./aoe_hd_icons/units/77.png",
+              "building": "兵營",
+              "action": "劍兵近戰打戟兵，重騎兵找外露村民",
               "role": "infantry"
             }
           ],
@@ -17549,6 +18747,24 @@
               "role": "infantry"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 77,
+              "unitName": "長劍兵",
+              "image": "./aoe_hd_icons/units/77.png",
+              "building": "兵營",
+              "action": "劍兵近戰打戟兵，重騎兵找外露村民",
+              "role": "infantry"
+            }
+          ],
           "knights_against_camels": [
             {
               "unitId": 359,
@@ -17710,6 +18926,7 @@
       "name": "韃靼人",
       "id": "33",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -17750,6 +18967,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -17891,6 +19109,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -18109,6 +19345,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -18281,6 +19535,7 @@
       "name": "庫曼人",
       "id": "34",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -18321,6 +19576,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -18462,6 +19718,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -18680,6 +19954,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -18852,6 +20144,7 @@
       "name": "立陶宛人",
       "id": "35",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -18892,6 +20185,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -19033,6 +20327,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -19251,6 +20563,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -19423,6 +20753,7 @@
       "name": "勃根地人",
       "id": "36",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -19463,6 +20794,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -19604,6 +20936,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -19822,6 +21172,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -19994,6 +21362,7 @@
       "name": "西西里人",
       "id": "37",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -20034,6 +21403,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -20175,6 +21545,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -20393,6 +21781,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -20565,6 +21971,7 @@
       "name": "波蘭人",
       "id": "38",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -20605,6 +22012,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -20746,6 +22154,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -20964,6 +22390,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -21136,6 +22580,7 @@
       "name": "波希米亞人",
       "id": "39",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -21176,6 +22621,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -21317,6 +22763,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -21535,6 +22999,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -21707,6 +23189,7 @@
       "name": "達羅毗荼人",
       "id": "40",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -21747,6 +23230,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -21888,6 +23372,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -22082,6 +23584,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -22246,6 +23766,7 @@
       "name": "孟加拉人",
       "id": "41",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -22286,6 +23807,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -22427,6 +23949,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -22624,6 +24164,24 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
+              "role": "ranged"
+            }
+          ],
           "knights_against_camels": [
             {
               "unitId": 359,
@@ -22785,6 +24343,7 @@
       "name": "瞿折羅人",
       "id": "42",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -22825,6 +24384,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -22966,6 +24526,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -23163,6 +24741,24 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            }
+          ],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -23324,6 +24920,7 @@
       "name": "羅馬人",
       "id": "43",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -23364,6 +24961,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -23505,6 +25103,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -23723,6 +25339,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -23895,6 +25529,7 @@
       "name": "亞美尼亞人",
       "id": "44",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -23949,6 +25584,16 @@
               "building": "射箭場",
               "action": "弓兵集中射長槍，騎兵先撤開",
               "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 77,
+              "unitName": "長劍兵",
+              "image": "./aoe_hd_icons/units/77.png",
+              "building": "兵營",
+              "action": "劍兵近戰打戟兵，重騎兵找外露村民",
+              "role": "infantry"
             }
           ],
           "knights_against_camels": [
@@ -24100,6 +25745,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -24318,6 +25981,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -24490,6 +26171,7 @@
       "name": "喬治亞人",
       "id": "45",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -24530,6 +26212,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -24671,6 +26354,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -24889,6 +26590,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 5,
+              "unitName": "火槍兵",
+              "image": "./aoe_hd_icons/units/5.png",
+              "building": "射箭場",
+              "action": "火槍兵從遠處射戟兵，遊俠繞側翼",
+              "role": "5"
+            },
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
               "role": "ranged"
             }
           ],
@@ -25061,6 +26780,7 @@
       "name": "蜀國",
       "id": "49",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -25101,6 +26821,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -25242,6 +26963,24 @@
               "image": "./aoe_hd_icons/units/77.png",
               "building": "兵營",
               "action": "長劍兵從前線清槍兵，騎士改找村民",
+              "role": "infantry"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
+              "role": "ranged"
+            },
+            {
+              "unitId": 77,
+              "unitName": "長劍兵",
+              "image": "./aoe_hd_icons/units/77.png",
+              "building": "兵營",
+              "action": "劍兵近戰打戟兵，重騎兵找外露村民",
               "role": "infantry"
             }
           ],
@@ -25455,6 +27194,24 @@
               "role": "infantry"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
+              "role": "ranged"
+            },
+            {
+              "unitId": 77,
+              "unitName": "長劍兵",
+              "image": "./aoe_hd_icons/units/77.png",
+              "building": "兵營",
+              "action": "劍兵近戰打戟兵，重騎兵找外露村民",
+              "role": "infantry"
+            }
+          ],
           "knights_against_camels": [
             {
               "unitId": 359,
@@ -25616,6 +27373,7 @@
       "name": "吳國",
       "id": "50",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -25656,6 +27414,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -25797,6 +27556,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -26015,6 +27792,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -26187,6 +27982,7 @@
       "name": "魏國",
       "id": "51",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -26227,6 +28023,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -26368,6 +28165,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -26586,6 +28401,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -26758,6 +28591,7 @@
       "name": "女真人",
       "id": "52",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -26798,6 +28632,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -26931,6 +28766,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -27109,6 +28962,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -27273,6 +29144,7 @@
       "name": "契丹人",
       "id": "53",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -27313,6 +29185,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -27454,6 +29327,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -27640,6 +29531,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -27796,6 +29705,7 @@
       "name": "穆伊斯卡人",
       "id": "57",
       "scoutCavalryAvailable": false,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -27819,6 +29729,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -27918,6 +29829,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -28054,6 +29983,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -28170,6 +30117,7 @@
       "name": "曼帕契人",
       "id": "58",
       "scoutCavalryAvailable": false,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -28193,6 +30141,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -28292,6 +30241,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -28428,6 +30395,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -28544,6 +30529,7 @@
       "name": "圖皮人",
       "id": "59",
       "scoutCavalryAvailable": false,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -28567,6 +30553,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -28666,6 +30653,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -28805,6 +30810,24 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
+              "role": "ranged"
+            }
+          ],
           "knights_against_camels": [
             {
               "unitId": 359,
@@ -28918,6 +30941,7 @@
       "name": "撒克遜人",
       "id": "60",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -28958,6 +30982,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -29099,6 +31124,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -29317,6 +31360,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -29489,6 +31550,7 @@
       "name": "瓦蘭吉人",
       "id": "61",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": true,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -29529,6 +31591,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -29670,6 +31733,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -29888,6 +31969,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -30060,6 +32159,7 @@
       "name": "丹麥人",
       "id": "62",
       "scoutCavalryAvailable": true,
+      "heavyCavalryAvailable": false,
       "ages": {
         "2": {
           "scouts_against_spears": [
@@ -30100,6 +32200,7 @@
               "role": "ranged"
             }
           ],
+          "imperial_cavalry_vs_halberdiers": [],
           "knights_against_camels": [
             {
               "unitId": 93,
@@ -30241,6 +32342,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
@@ -30459,6 +32578,24 @@
               "image": "./aoe_hd_icons/units/279.png",
               "building": "攻城器製造所",
               "action": "弩砲對密集重裝長槍兵開火，騎兵守側翼",
+              "role": "ranged"
+            }
+          ],
+          "imperial_cavalry_vs_halberdiers": [
+            {
+              "unitId": 279,
+              "unitName": "弩砲",
+              "image": "./aoe_hd_icons/units/279.png",
+              "building": "攻城器製造所",
+              "action": "弩砲射集中戟兵，重騎兵負責護衛",
+              "role": "ranged"
+            },
+            {
+              "unitId": 24,
+              "unitName": "弩兵",
+              "image": "./aoe_hd_icons/units/24.png",
+              "building": "射箭場",
+              "action": "弩兵先射戟兵，重騎兵暫時避開正面",
               "role": "ranged"
             }
           ],
