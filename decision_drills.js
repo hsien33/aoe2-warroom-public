@@ -35,7 +35,7 @@ function render(){
    result.append(el('p',item.explain));
    const evidence=el('p');evidence.append(el('strong','賽後怎麼核對：'),document.createTextNode(item.replay_check));result.append(evidence);
    const task=el('p');task.append(el('strong','下場一件練習：'),document.createTextNode(item.practice));result.append(task);
-   
+
    const redo=el('button','重新作答此題','drill-reset');redo.type='button';redo.addEventListener('click',()=>{answers.delete(item.id);render();});result.append(redo);
    wrap.append(result);
  }
