@@ -50,21 +50,6 @@ function counterRoles(item){
  }
  return row;
 }
-const COUNTER_SOURCES={
- official:{name:'AoE2 官方：軍事與經濟教學',url:'https://www.ageofempires.com/learn-to-play/military-and-economy-aoe2/',what:'兵種生產建築、一般兵種定位與相剋原則'},
- math:{name:'AOE Scout：封建／城堡兵種傷害計算',url:'https://aoescout.com/blog/age-of-empires-2-de/aoe2-counter-units-by-the-numbers',what:'基礎攻擊、額外傷害、未升級單位的每次命中傷害'},
- opening:{name:'AoE2 Guide：Hera 斥候轉矛兵開局',url:'https://aoe2.guide/19-pop-scouts-into-skirmishers/',what:'當斥候不再能有效突入時，轉為其他產線的開局案例'},
- discussion:{name:'Age of Empires 論壇：斥候是否續出與轉兵',url:'https://forums.ageofempires.com/t/help-me-creating-my-own-playstyle/197976',what:'依敵方長槍、圍牆、傷害決定加斥候或上城的玩家討論'},
- strategy:{name:'AoE2 Guide：兵種相剋指南',url:'https://aoe2guide.com/en/counters/',what:'各類兵種的基本剋制及常見反制配置'},
- detailed:{name:'AoE2 Guide：封建與城堡相剋原理',url:'https://aoe2guide.com/en/blog/unit-counters-explained/',what:'兵種護甲、傷害與速度之間的關係'}
-};
-function counterSourcePanel(item){
- const details=el('details',undefined,'counter-sources');details.append(el('summary','這些建議根據什麼資料？'));
- const sources=item.key==='scouts_against_spears'?['official','math','opening','discussion']:['official','strategy','detailed','math'];
- const intro=el('p','單位基本相剋與數值來自下列資料；情境分組與建議是本站整理的戰術判斷，不是原作者逐字推薦，也不是固定勝率、實戰勝負保證或戰鬥模擬結果。');details.append(intro);
- const ul=el('ul');for(const id of sources){const entry=COUNTER_SOURCES[id],li=el('li');const link=el('a',entry.name);link.href=entry.url;link.target='_blank';link.rel='noopener noreferrer';li.append(link,el('small',' — '+entry.what));ul.append(li);}
- details.append(ul);return details;
-}
 // Read-only coaching scenarios. The example unit counts are illustrative, not guaranteed trades.
 const COUNTER_SCENARIOS={
  scouts_against_spears:[
@@ -403,7 +388,6 @@ if($('counter-civ').value){
  if(wrongScout||wrongHeavy){article.append(el('p','所選文明沒有本題的主要騎兵產線，這張情境不適用。請看其他問題或更換文明。','counter-missing'));}
  else renderCounterSpecific(item,article);
 }
-article.append(counterSourcePanel(item));
 if(item.problem){const more=el('div',undefined,'practical-extra always-visible-mistake');more.append(el('h3','常見錯誤'),el('p',item.problem));article.append(more);}
 if(typeof item.practice_drill_id==='string' && /^[a-z][a-z0-9-]{0,60}$/.test(item.practice_drill_id)){
  const link=el('a','用這個兵種情境練習決策 →','counter-drill-link');
@@ -486,6 +470,7 @@ for(const item of items){if(section==='counters'){const age=counterAgeLabel(item
 $('cards').replaceChildren(frag);
 const shown=items.length,total=ordered.length;
 $('cards').classList.toggle('civ-overview-grid',section==='civs');
+$('cards').classList.toggle('counter-cards',section==='counters');
 $('count').textContent=(section==='units'?(searchAllUnits?'兵種搜尋（跨全部類別）':'兵種分類：'+unitCategory):section==='civs'?'文明總覽（點選文明可一次展開完整資料）':section==='tactics100'?'戰況決策百科':section==='manual'?'實戰手冊':section==='playbook'?'教練觀念':section==='counters'?'實戰反制':section==='build_orders'?'開局流程':'搜尋結果')+'：目前顯示 '+shown+'／'+total+' 筆；圖示依需要逐批載入。';
 $('load-more').hidden=shown>=total;
 $('load-more').textContent='再顯示 '+Math.min(18,total-shown)+' 筆';
@@ -495,7 +480,15 @@ for(const goal of document.querySelectorAll('[data-goal]'))goal.setAttribute('ar
 }
 for(const goal of document.querySelectorAll('[data-goal]'))goal.addEventListener('click',()=>{
  const target=document.querySelector(`[data-section="${goal.dataset.goal}"]`);
- if(target){target.click();document.getElementById('search').focus({preventScroll:true});}
+ if(!target)return;
+ // The quick navigation is not a search action: do not focus the search box
+ // or summon the mobile virtual keyboard.
+ const search=$('search');if(document.activeElement===search)search.blur();
+ if(section!==goal.dataset.goal){search.value='';}
+ target.click();
+ const destination=goal.dataset.goal==='counters' ? $('counter-civ-controls')
+  :goal.dataset.goal==='units' ? $('unit-filters') : $('catalog-section');
+ requestAnimationFrame(()=>{(destination&&!destination.hidden?destination:$('cards')).scrollIntoView({behavior:'auto',block:'start'});});
 });
 for(const btn of document.querySelectorAll('[data-section]'))btn.addEventListener('click',()=>{if(section!==btn.dataset.section && ( /^decision-\d{3}$/.test($('search').value) || $('search').value===new URLSearchParams(location.search).get('manual')))$('search').value='';section=btn.dataset.section;visible=18;render();});
 $('counter-civ').addEventListener('change',counterControlsChanged);
