@@ -36,7 +36,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x2"
+      "url": "./economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x2"
     },
     {
       "id": "u4",
@@ -74,7 +74,7 @@
         "goldMiners": 8,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=feudal&all=1&upgrades=1&l=83x1%2C4x2"
+      "url": "./economy_lab.html?civ=britons&age=feudal&all=1&upgrades=1&l=83x1%2C4x2"
     },
     {
       "id": "u24",
@@ -112,7 +112,7 @@
         "goldMiners": 10,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C24x2"
+      "url": "./economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C24x2"
     },
     {
       "id": "u7",
@@ -150,7 +150,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x1%2C7x2"
+      "url": "./economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x1%2C7x2"
     },
     {
       "id": "u6",
@@ -188,7 +188,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C6x2"
+      "url": "./economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C6x2"
     },
     {
       "id": "u93",
@@ -226,7 +226,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x1%2C93x2"
+      "url": "./economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x1%2C93x2"
     },
     {
       "id": "u358",
@@ -264,7 +264,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=armenians&age=feudal&all=1&upgrades=1&l=83x1%2C358x2"
+      "url": "./economy_lab.html?civ=armenians&age=feudal&all=1&upgrades=1&l=83x1%2C358x2"
     },
     {
       "id": "u359",
@@ -302,7 +302,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C359x2"
+      "url": "./economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C359x2"
     },
     {
       "id": "u74",
@@ -340,7 +340,7 @@
         "goldMiners": 7,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=feudal&all=1&upgrades=1&l=83x1%2C74x2"
+      "url": "./economy_lab.html?civ=goths&age=feudal&all=1&upgrades=1&l=83x1%2C74x2"
     },
     {
       "id": "u75",
@@ -378,7 +378,7 @@
         "goldMiners": 7,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=feudal&all=1&upgrades=1&l=83x1%2C75x2"
+      "url": "./economy_lab.html?civ=goths&age=feudal&all=1&upgrades=1&l=83x1%2C75x2"
     },
     {
       "id": "u77",
@@ -416,7 +416,7 @@
         "goldMiners": 7,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C77x2"
+      "url": "./economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C77x2"
     },
     {
       "id": "u473",
@@ -454,7 +454,7 @@
         "goldMiners": 6,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=armenians&age=castle&all=1&upgrades=1&l=83x1%2C473x2"
+      "url": "./economy_lab.html?civ=armenians&age=castle&all=1&upgrades=1&l=83x1%2C473x2"
     },
     {
       "id": "u567",
@@ -492,7 +492,7 @@
         "goldMiners": 6,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=armenians&age=castle&all=1&upgrades=1&l=83x1%2C567x2"
+      "url": "./economy_lab.html?civ=armenians&age=castle&all=1&upgrades=1&l=83x1%2C567x2"
     },
     {
       "id": "u448",
@@ -530,7 +530,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x1%2C448x2"
+      "url": "./economy_lab.html?civ=wei&age=feudal&all=1&upgrades=1&l=83x1%2C448x2"
     },
     {
       "id": "u546",
@@ -568,7 +568,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C546x2"
+      "url": "./economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C546x2"
     },
     {
       "id": "u441",
@@ -606,7 +606,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C441x2"
+      "url": "./economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C441x2"
     },
     {
       "id": "u38",
@@ -644,7 +644,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=castle&all=1&upgrades=1&l=83x1%2C38x2"
+      "url": "./economy_lab.html?civ=franks&age=castle&all=1&upgrades=1&l=83x1%2C38x2"
     },
     {
       "id": "u283",
@@ -682,7 +682,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=burgundians&age=castle&all=1&upgrades=1&l=83x1%2C283x2"
+      "url": "./economy_lab.html?civ=burgundians&age=castle&all=1&upgrades=1&l=83x1%2C283x2"
     },
     {
       "id": "u569",
@@ -720,7 +720,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=imperial&all=1&upgrades=1&l=83x1%2C569x2"
+      "url": "./economy_lab.html?civ=franks&age=imperial&all=1&upgrades=1&l=83x1%2C569x2"
     },
     {
       "id": "u39",
@@ -758,7 +758,7 @@
         "goldMiners": 9,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C39x2"
+      "url": "./economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C39x2"
     },
     {
       "id": "u474",
@@ -796,7 +796,7 @@
         "goldMiners": 11,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=khitans&age=castle&all=1&upgrades=1&l=83x1%2C474x2"
+      "url": "./economy_lab.html?civ=khitans&age=castle&all=1&upgrades=1&l=83x1%2C474x2"
     },
     {
       "id": "u492",
@@ -834,7 +834,7 @@
         "goldMiners": 10,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C492x2"
+      "url": "./economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C492x2"
     },
     {
       "id": "u5",
@@ -872,7 +872,7 @@
         "goldMiners": 9,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=bohemians&age=castle&all=1&upgrades=1&l=83x1%2C5x2"
+      "url": "./economy_lab.html?civ=bohemians&age=castle&all=1&upgrades=1&l=83x1%2C5x2"
     },
     {
       "id": "u329",
@@ -910,7 +910,7 @@
         "goldMiners": 15,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=castle&all=1&upgrades=1&l=83x1%2C329x2"
+      "url": "./economy_lab.html?civ=byzantines&age=castle&all=1&upgrades=1&l=83x1%2C329x2"
     },
     {
       "id": "u330",
@@ -948,7 +948,7 @@
         "goldMiners": 15,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=imperial&all=1&upgrades=1&l=83x1%2C330x2"
+      "url": "./economy_lab.html?civ=byzantines&age=imperial&all=1&upgrades=1&l=83x1%2C330x2"
     },
     {
       "id": "u331",
@@ -986,7 +986,7 @@
         "goldMiners": 22,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C331x2"
+      "url": "./economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C331x2"
     },
     {
       "id": "u1258",
@@ -1024,7 +1024,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C1258x2"
+      "url": "./economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C1258x2"
     },
     {
       "id": "u422",
@@ -1062,7 +1062,7 @@
         "goldMiners": 12,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=cumans&age=castle&all=1&upgrades=1&l=83x1%2C422x2"
+      "url": "./economy_lab.html?civ=cumans&age=castle&all=1&upgrades=1&l=83x1%2C422x2"
     },
     {
       "id": "u548",
@@ -1100,7 +1100,7 @@
         "goldMiners": 12,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C548x2"
+      "url": "./economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C548x2"
     },
     {
       "id": "u280",
@@ -1138,7 +1138,7 @@
         "goldMiners": 20,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C280x2"
+      "url": "./economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C280x2"
     },
     {
       "id": "u550",
@@ -1176,7 +1176,7 @@
         "goldMiners": 17,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C550x2"
+      "url": "./economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C550x2"
     },
     {
       "id": "u588",
@@ -1214,7 +1214,7 @@
         "goldMiners": 17,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=teutons&age=imperial&all=1&upgrades=1&l=83x1%2C588x2"
+      "url": "./economy_lab.html?civ=teutons&age=imperial&all=1&upgrades=1&l=83x1%2C588x2"
     },
     {
       "id": "u279",
@@ -1252,7 +1252,7 @@
         "goldMiners": 17,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C279x2"
+      "url": "./economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C279x2"
     },
     {
       "id": "u542",
@@ -1290,7 +1290,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C542x2"
+      "url": "./economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C542x2"
     },
     {
       "id": "u1944",
@@ -1328,7 +1328,7 @@
         "goldMiners": 13,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C1944x2"
+      "url": "./economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C1944x2"
     },
     {
       "id": "u1949",
@@ -1366,7 +1366,7 @@
         "goldMiners": 25,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C1949x2"
+      "url": "./economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C1949x2"
     },
     {
       "id": "u1952",
@@ -1404,7 +1404,7 @@
         "goldMiners": 7,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C1952x2"
+      "url": "./economy_lab.html?civ=wei&age=castle&all=1&upgrades=1&l=83x1%2C1952x2"
     },
     {
       "id": "u1942",
@@ -1442,7 +1442,7 @@
         "goldMiners": 17,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=wei&age=imperial&all=1&upgrades=1&l=83x1%2C1942x2"
+      "url": "./economy_lab.html?civ=wei&age=imperial&all=1&upgrades=1&l=83x1%2C1942x2"
     },
     {
       "id": "u8",
@@ -1480,7 +1480,7 @@
         "goldMiners": 13,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C8x2"
+      "url": "./economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C8x2"
     },
     {
       "id": "u41",
@@ -1518,7 +1518,7 @@
         "goldMiners": 15,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C41x2"
+      "url": "./economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C41x2"
     },
     {
       "id": "u759",
@@ -1556,7 +1556,7 @@
         "goldMiners": 18,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C759x2"
+      "url": "./economy_lab.html?civ=goths&age=castle&all=1&upgrades=1&l=83x1%2C759x2"
     },
     {
       "id": "u25",
@@ -1594,7 +1594,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=teutons&age=castle&all=1&upgrades=1&l=83x1%2C25x2"
+      "url": "./economy_lab.html?civ=teutons&age=castle&all=1&upgrades=1&l=83x1%2C25x2"
     },
     {
       "id": "u73",
@@ -1632,7 +1632,7 @@
         "goldMiners": 12,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=castle&all=1&upgrades=1&l=83x1%2C73x2"
+      "url": "./economy_lab.html?civ=chinese&age=castle&all=1&upgrades=1&l=83x1%2C73x2"
     },
     {
       "id": "u11",
@@ -1670,7 +1670,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mongols&age=castle&all=1&upgrades=1&l=83x1%2C11x2"
+      "url": "./economy_lab.html?civ=mongols&age=castle&all=1&upgrades=1&l=83x1%2C11x2"
     },
     {
       "id": "u232",
@@ -1708,7 +1708,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C232x2"
+      "url": "./economy_lab.html?civ=celts&age=castle&all=1&upgrades=1&l=83x1%2C232x2"
     },
     {
       "id": "u771",
@@ -1746,7 +1746,7 @@
         "goldMiners": 13,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=spanish&age=castle&all=1&upgrades=1&l=83x1%2C771x2"
+      "url": "./economy_lab.html?civ=spanish&age=castle&all=1&upgrades=1&l=83x1%2C771x2"
     },
     {
       "id": "u692",
@@ -1784,7 +1784,7 @@
         "goldMiners": 8,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=vikings&age=castle&all=1&upgrades=1&l=83x1%2C692x2"
+      "url": "./economy_lab.html?civ=vikings&age=castle&all=1&upgrades=1&l=83x1%2C692x2"
     },
     {
       "id": "u239",
@@ -1822,7 +1822,7 @@
         "goldMiners": 19,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=persians&age=castle&all=1&upgrades=1&l=83x1%2C239x2"
+      "url": "./economy_lab.html?civ=persians&age=castle&all=1&upgrades=1&l=83x1%2C239x2"
     },
     {
       "id": "u282",
@@ -1860,7 +1860,7 @@
         "goldMiners": 21,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=saracens&age=castle&all=1&upgrades=1&l=83x1%2C282x2"
+      "url": "./economy_lab.html?civ=saracens&age=castle&all=1&upgrades=1&l=83x1%2C282x2"
     },
     {
       "id": "u46",
@@ -1898,7 +1898,7 @@
         "goldMiners": 15,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=turks&age=castle&all=1&upgrades=1&l=83x1%2C46x2"
+      "url": "./economy_lab.html?civ=turks&age=castle&all=1&upgrades=1&l=83x1%2C46x2"
     },
     {
       "id": "u763",
@@ -1936,7 +1936,7 @@
         "goldMiners": 19,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mayans&age=castle&all=1&upgrades=1&l=83x1%2C763x2"
+      "url": "./economy_lab.html?civ=mayans&age=castle&all=1&upgrades=1&l=83x1%2C763x2"
     },
     {
       "id": "u725",
@@ -1974,7 +1974,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=aztecs&age=castle&all=1&upgrades=1&l=83x1%2C725x2"
+      "url": "./economy_lab.html?civ=aztecs&age=castle&all=1&upgrades=1&l=83x1%2C725x2"
     },
     {
       "id": "u886",
@@ -2012,7 +2012,7 @@
         "goldMiners": 29,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=huns&age=castle&all=1&upgrades=1&l=83x1%2C886x2"
+      "url": "./economy_lab.html?civ=huns&age=castle&all=1&upgrades=1&l=83x1%2C886x2"
     },
     {
       "id": "u827",
@@ -2050,7 +2050,7 @@
         "goldMiners": 16,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=koreans&age=castle&all=1&upgrades=1&l=83x1%2C827x2"
+      "url": "./economy_lab.html?civ=koreans&age=castle&all=1&upgrades=1&l=83x1%2C827x2"
     },
     {
       "id": "u1132",
@@ -2088,7 +2088,7 @@
         "goldMiners": 16,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=khmer&age=castle&all=1&upgrades=1&l=83x1%2C1132x2"
+      "url": "./economy_lab.html?civ=khmer&age=castle&all=1&upgrades=1&l=83x1%2C1132x2"
     },
     {
       "id": "u1370",
@@ -2126,7 +2126,7 @@
         "goldMiners": 10,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mongols&age=castle&all=1&upgrades=1&l=83x1%2C1370x2"
+      "url": "./economy_lab.html?civ=mongols&age=castle&all=1&upgrades=1&l=83x1%2C1370x2"
     },
     {
       "id": "u751",
@@ -2164,7 +2164,7 @@
         "goldMiners": 6,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=aztecs&age=feudal&all=1&upgrades=1&l=83x1%2C751x2"
+      "url": "./economy_lab.html?civ=aztecs&age=feudal&all=1&upgrades=1&l=83x1%2C751x2"
     },
     {
       "id": "u753",
@@ -2202,7 +2202,7 @@
         "goldMiners": 8,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=aztecs&age=castle&all=1&upgrades=1&l=83x1%2C753x2"
+      "url": "./economy_lab.html?civ=aztecs&age=castle&all=1&upgrades=1&l=83x1%2C753x2"
     },
     {
       "id": "u752",
@@ -2240,7 +2240,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=aztecs&age=imperial&all=1&upgrades=1&l=83x1%2C752x2"
+      "url": "./economy_lab.html?civ=aztecs&age=imperial&all=1&upgrades=1&l=83x1%2C752x2"
     },
     {
       "id": "u1744",
@@ -2278,7 +2278,7 @@
         "goldMiners": 15,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=indians&age=castle&all=1&upgrades=1&l=83x1%2C1744x2"
+      "url": "./economy_lab.html?civ=indians&age=castle&all=1&upgrades=1&l=83x1%2C1744x2"
     },
     {
       "id": "u1901",
@@ -2316,7 +2316,7 @@
         "goldMiners": 8,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=castle&all=1&upgrades=1&l=83x1%2C1901x2"
+      "url": "./economy_lab.html?civ=chinese&age=castle&all=1&upgrades=1&l=83x1%2C1901x2"
     },
     {
       "id": "u2703",
@@ -2354,7 +2354,7 @@
         "goldMiners": 9,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=castle&all=1&upgrades=1&l=83x1%2C2703x2"
+      "url": "./economy_lab.html?civ=byzantines&age=castle&all=1&upgrades=1&l=83x1%2C2703x2"
     },
     {
       "id": "u2700",
@@ -2392,7 +2392,7 @@
         "goldMiners": 10,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C2700x2"
+      "url": "./economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C2700x2"
     },
     {
       "id": "u1105",
@@ -2430,7 +2430,7 @@
         "goldMiners": 19,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C1105x2"
+      "url": "./economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C1105x2"
     },
     {
       "id": "u440",
@@ -2468,7 +2468,7 @@
         "goldMiners": 5,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C440x2"
+      "url": "./economy_lab.html?civ=britons&age=castle&all=1&upgrades=1&l=83x1%2C440x2"
     },
     {
       "id": "u36",
@@ -2506,7 +2506,7 @@
         "goldMiners": 22,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=imperial&all=1&upgrades=1&l=83x1%2C36x2"
+      "url": "./economy_lab.html?civ=franks&age=imperial&all=1&upgrades=1&l=83x1%2C36x2"
     },
     {
       "id": "u2701",
@@ -2544,7 +2544,7 @@
         "goldMiners": 13,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C2701x2"
+      "url": "./economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C2701x2"
     },
     {
       "id": "u1903",
@@ -2582,7 +2582,7 @@
         "goldMiners": 10,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C1903x2"
+      "url": "./economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C1903x2"
     },
     {
       "id": "u2704",
@@ -2620,7 +2620,7 @@
         "goldMiners": 9,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=imperial&all=1&upgrades=1&l=83x1%2C2704x2"
+      "url": "./economy_lab.html?civ=byzantines&age=imperial&all=1&upgrades=1&l=83x1%2C2704x2"
     },
     {
       "id": "u1372",
@@ -2658,7 +2658,7 @@
         "goldMiners": 11,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mongols&age=imperial&all=1&upgrades=1&l=83x1%2C1372x2"
+      "url": "./economy_lab.html?civ=mongols&age=imperial&all=1&upgrades=1&l=83x1%2C1372x2"
     },
     {
       "id": "u1134",
@@ -2696,7 +2696,7 @@
         "goldMiners": 16,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=khmer&age=imperial&all=1&upgrades=1&l=83x1%2C1134x2"
+      "url": "./economy_lab.html?civ=khmer&age=imperial&all=1&upgrades=1&l=83x1%2C1134x2"
     },
     {
       "id": "u1904",
@@ -2734,7 +2734,7 @@
         "goldMiners": 22,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=castle&all=1&upgrades=1&l=83x1%2C1904x2"
+      "url": "./economy_lab.html?civ=chinese&age=castle&all=1&upgrades=1&l=83x1%2C1904x2"
     },
     {
       "id": "u1907",
@@ -2772,7 +2772,7 @@
         "goldMiners": 22,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C1907x2"
+      "url": "./economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C1907x2"
     },
     {
       "id": "u1746",
@@ -2810,7 +2810,7 @@
         "goldMiners": 15,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=indians&age=imperial&all=1&upgrades=1&l=83x1%2C1746x2"
+      "url": "./economy_lab.html?civ=indians&age=imperial&all=1&upgrades=1&l=83x1%2C1746x2"
     },
     {
       "id": "u185",
@@ -2848,7 +2848,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=castle&all=1&upgrades=1&l=83x1%2C185x2"
+      "url": "./economy_lab.html?civ=incas&age=castle&all=1&upgrades=1&l=83x1%2C185x2"
     },
     {
       "id": "u2550",
@@ -2886,7 +2886,7 @@
         "goldMiners": 4,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=feudal&all=1&upgrades=1&l=83x1%2C2550x2"
+      "url": "./economy_lab.html?civ=incas&age=feudal&all=1&upgrades=1&l=83x1%2C2550x2"
     },
     {
       "id": "u2588",
@@ -2924,7 +2924,7 @@
         "goldMiners": 5,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=feudal&all=1&upgrades=1&l=83x1%2C2588x2"
+      "url": "./economy_lab.html?civ=incas&age=feudal&all=1&upgrades=1&l=83x1%2C2588x2"
     },
     {
       "id": "u2552",
@@ -2962,7 +2962,7 @@
         "goldMiners": 6,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=castle&all=1&upgrades=1&l=83x1%2C2552x2"
+      "url": "./economy_lab.html?civ=incas&age=castle&all=1&upgrades=1&l=83x1%2C2552x2"
     },
     {
       "id": "u2554",
@@ -3000,7 +3000,7 @@
         "goldMiners": 7,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=incas&age=imperial&all=1&upgrades=1&l=83x1%2C2554x2"
+      "url": "./economy_lab.html?civ=incas&age=imperial&all=1&upgrades=1&l=83x1%2C2554x2"
     },
     {
       "id": "u873",
@@ -3038,7 +3038,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=dravidians&age=castle&all=1&upgrades=1&l=83x1%2C873x2"
+      "url": "./economy_lab.html?civ=dravidians&age=castle&all=1&upgrades=1&l=83x1%2C873x2"
     },
     {
       "id": "u875",
@@ -3076,7 +3076,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=dravidians&age=imperial&all=1&upgrades=1&l=83x1%2C875x2"
+      "url": "./economy_lab.html?civ=dravidians&age=imperial&all=1&upgrades=1&l=83x1%2C875x2"
     },
     {
       "id": "u1946",
@@ -3114,7 +3114,7 @@
         "goldMiners": 13,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=shu&age=imperial&all=1&upgrades=1&l=83x1%2C1946x2"
+      "url": "./economy_lab.html?civ=shu&age=imperial&all=1&upgrades=1&l=83x1%2C1946x2"
     },
     {
       "id": "u1707",
@@ -3152,7 +3152,7 @@
         "goldMiners": 0,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=lithuanians&age=imperial&all=1&upgrades=1&l=83x1%2C1707x2"
+      "url": "./economy_lab.html?civ=lithuanians&age=imperial&all=1&upgrades=1&l=83x1%2C1707x2"
     },
     {
       "id": "u530",
@@ -3190,7 +3190,7 @@
         "goldMiners": 13,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C530x2"
+      "url": "./economy_lab.html?civ=britons&age=imperial&all=1&upgrades=1&l=83x1%2C530x2"
     },
     {
       "id": "u281",
@@ -3228,7 +3228,7 @@
         "goldMiners": 11,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=castle&all=1&upgrades=1&l=83x1%2C281x2"
+      "url": "./economy_lab.html?civ=franks&age=castle&all=1&upgrades=1&l=83x1%2C281x2"
     },
     {
       "id": "u531",
@@ -3266,7 +3266,7 @@
         "goldMiners": 11,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=franks&age=imperial&all=1&upgrades=1&l=83x1%2C531x2"
+      "url": "./economy_lab.html?civ=franks&age=imperial&all=1&upgrades=1&l=83x1%2C531x2"
     },
     {
       "id": "u761",
@@ -3304,7 +3304,7 @@
         "goldMiners": 18,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C761x2"
+      "url": "./economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C761x2"
     },
     {
       "id": "u555",
@@ -3342,7 +3342,7 @@
         "goldMiners": 15,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C555x2"
+      "url": "./economy_lab.html?civ=goths&age=imperial&all=1&upgrades=1&l=83x1%2C555x2"
     },
     {
       "id": "u554",
@@ -3380,7 +3380,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=teutons&age=imperial&all=1&upgrades=1&l=83x1%2C554x2"
+      "url": "./economy_lab.html?civ=teutons&age=imperial&all=1&upgrades=1&l=83x1%2C554x2"
     },
     {
       "id": "u291",
@@ -3418,7 +3418,7 @@
         "goldMiners": 19,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=japanese&age=castle&all=1&upgrades=1&l=83x1%2C291x2"
+      "url": "./economy_lab.html?civ=japanese&age=castle&all=1&upgrades=1&l=83x1%2C291x2"
     },
     {
       "id": "u560",
@@ -3456,7 +3456,7 @@
         "goldMiners": 19,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=japanese&age=imperial&all=1&upgrades=1&l=83x1%2C560x2"
+      "url": "./economy_lab.html?civ=japanese&age=imperial&all=1&upgrades=1&l=83x1%2C560x2"
     },
     {
       "id": "u559",
@@ -3494,7 +3494,7 @@
         "goldMiners": 15,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C559x2"
+      "url": "./economy_lab.html?civ=chinese&age=imperial&all=1&upgrades=1&l=83x1%2C559x2"
     },
     {
       "id": "u40",
@@ -3532,7 +3532,7 @@
         "goldMiners": 21,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=castle&all=1&upgrades=1&l=83x1%2C40x2"
+      "url": "./economy_lab.html?civ=byzantines&age=castle&all=1&upgrades=1&l=83x1%2C40x2"
     },
     {
       "id": "u553",
@@ -3570,7 +3570,7 @@
         "goldMiners": 21,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=byzantines&age=imperial&all=1&upgrades=1&l=83x1%2C553x2"
+      "url": "./economy_lab.html?civ=byzantines&age=imperial&all=1&upgrades=1&l=83x1%2C553x2"
     },
     {
       "id": "u1813",
@@ -3608,7 +3608,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=persians&age=imperial&all=1&upgrades=1&l=83x1%2C1813x2"
+      "url": "./economy_lab.html?civ=persians&age=imperial&all=1&upgrades=1&l=83x1%2C1813x2"
     },
     {
       "id": "u558",
@@ -3646,7 +3646,7 @@
         "goldMiners": 19,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=persians&age=imperial&all=1&upgrades=1&l=83x1%2C558x2"
+      "url": "./economy_lab.html?civ=persians&age=imperial&all=1&upgrades=1&l=83x1%2C558x2"
     },
     {
       "id": "u556",
@@ -3684,7 +3684,7 @@
         "goldMiners": 21,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=saracens&age=imperial&all=1&upgrades=1&l=83x1%2C556x2"
+      "url": "./economy_lab.html?civ=saracens&age=imperial&all=1&upgrades=1&l=83x1%2C556x2"
     },
     {
       "id": "u557",
@@ -3722,7 +3722,7 @@
         "goldMiners": 15,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=turks&age=imperial&all=1&upgrades=1&l=83x1%2C557x2"
+      "url": "./economy_lab.html?civ=turks&age=imperial&all=1&upgrades=1&l=83x1%2C557x2"
     },
     {
       "id": "u694",
@@ -3760,7 +3760,7 @@
         "goldMiners": 10,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=vikings&age=imperial&all=1&upgrades=1&l=83x1%2C694x2"
+      "url": "./economy_lab.html?civ=vikings&age=imperial&all=1&upgrades=1&l=83x1%2C694x2"
     },
     {
       "id": "u561",
@@ -3798,7 +3798,7 @@
         "goldMiners": 14,
         "assumptions": "100% uptime; 22 food / farm per min; 20 wood / lumberjack per min; 22 gold / miner per min; no economy technologies"
       },
-      "url": "http://127.0.0.1:18765/economy_lab.html?civ=mongols&age=imperial&all=1&upgrades=1&l=83x1%2C561x2"
+      "url": "./economy_lab.html?civ=mongols&age=imperial&all=1&upgrades=1&l=83x1%2C561x2"
     }
   ]
 }
